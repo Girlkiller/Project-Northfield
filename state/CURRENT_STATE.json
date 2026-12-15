@@ -12,7 +12,9 @@
   "lastStudyDate": null,
   "completedDays": [],
   "totalStudyMinutes": 0,
-  "pendingTasks": [],
+  "pendingTasks": [
+    "非学习待办：首次 Git Push 因本机缺少 GitHub HTTPS 凭据未完成；学习者在有凭据环境执行 git push -u origin main，或提供可用认证方式"
+  ],
   "weakKnowledgePoints": [],
   "nextReviewItems": [],
   "nextAction": "开始 Day 001 交互式教学：读取 daily/month-01/day-001/README.md，完成前置检查与轻量诊断，等待学习者亲自回答与动手实验。",
@@ -24,5 +26,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-15T23:55:49+08:00"
+  "lastUpdatedAt": "2026-12-16T00:09:46+08:00"
 }
