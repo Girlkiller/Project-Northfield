@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "projectName": "Project Northfield（北海农耕计划）",
+  "curriculumVersion": "1.0.0",
+  "currentPhase": "阶段一：计算机底层基础（M01～M03）",
+  "currentMonth": "month-01",
+  "currentDay": "day-001",
+  "currentTopic": "计算机系统全景：一行代码的旅程",
+  "currentStatus": "READY",
+  "currentSession": null,
+  "currentStep": "awaiting-learner-start",
+  "lastStudyDate": null,
+  "completedDays": [],
+  "totalStudyMinutes": 0,
+  "pendingTasks": [],
+  "weakKnowledgePoints": [],
+  "nextReviewItems": [],
+  "nextAction": "开始 Day 001 交互式教学：读取 daily/month-01/day-001/README.md，完成前置检查与轻量诊断，等待学习者亲自回答与动手实验。",
+  "blockers": [],
+  "currentDayProgress": {
+    "coursePrepared": true,
+    "learnerStarted": false,
+    "labExecuted": false,
+    "learnerCompleted": false,
+    "assessmentPassed": false
+  },
+  "lastUpdatedAt": "2026-12-15T23:55:49+08:00"
+}

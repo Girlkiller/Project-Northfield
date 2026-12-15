@@ -1,0 +1,80 @@
+# macOS
+.DS_Store
+
+# IDE / editor local state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# General build / temporary artifacts
+*.log
+*.tmp
+*.out
+a.out
+build/
+dist/
+.cache/
+
+# Native compiler intermediates (source and hand-written assembly stay tracked)
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.gcda
+*.gcno
+*.gcov
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+secrets/
+.ssh/
+
+# Large model weights and datasets (small learning artifacts may be kept explicitly)
+models/
+checkpoints/
+*.gguf
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+*.hdf5
+datasets/raw/
+data/raw/
+
+# Downloaded third-party source caches (record upstream URL + commit instead)
+research/source-code/upstream/
+research/source-code/cache/
+third_party/
+vendor/
+
+# Runtime-only local state
+state/runtime/
+*.local
+
+# OS / tool temporary files
+*.swp
+*~
