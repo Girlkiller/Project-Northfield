@@ -21,7 +21,7 @@
 - **中断原因**：不适用（初始化阶段按计划结束，准备进入交互式教学）。
 - **下一步行动**：开始 Day 001 交互式教学；首次交互先做前置检查/轻量诊断并等待学习者回答。
 - **Git 同步真实结果**：
-  - 远程：学习者于 2026-12-16 提供 <https://github.com/Girlkiller/Project-Northfield>，已配置为 `origin`（fetch/push 均指向该 URL）。
+  - 远程：学习者于 2026-12-16 提供 HTTPS 地址 <https://github.com/Girlkiller/Project-Northfield> 并配置为 `origin`；随后学习者要求改用 SSH，远程已改为 `git@github.com:Girlkiller/Project-Northfield.git`（fetch/push 一致）。
   - 本地：已在 `main` 分支创建初始提交（79 个文件；Commit Hash 以 `git log -1` 为准，不写入已提交文件）。`python3 tools/northfield.py check` 通过（398 条本地相对链接 0 断链）。
-  - 首次 Push（2026-12-16）：尝试 `GIT_TERMINAL_PROMPT=0 git push -u origin main`，**失败**，Git 输出 `fatal: could not read Username for 'https://github.com': terminal prompts disabled`（退出码 128）——当前本机环境未配置可用的 GitHub HTTPS 认证凭据（且未检测到 `gh` CLI）。未执行强制推送，未修改远程地址。
-  - 后续人工步骤：在有 GitHub 凭据的环境（配置 PAT/凭据管理器、或学习者确认后改用 SSH）从项目根目录执行 `git push -u origin main`；推送成功前，远程仓库尚未同步本地提交。
+  - HTTPS 首次 Push（2026-12-16）：尝试 `GIT_TERMINAL_PROMPT=0 git push -u origin main`，**失败**，Git 输出 `fatal: could not read Username for 'https://github.com': terminal prompts disabled`（退出码 128）——本机未配置可用的 GitHub HTTPS 凭据（且未检测到 `gh` CLI）。未执行强制推送，未修改远程地址。
+  - SSH 切换与最终同步（2026-12-16）：验证 `ssh -T git@github.com` 成功返回 GitHub 认证问候（`Hi Girlkiller! ...`；GitHub 不提供 shell，退出码 1 属正常）；将 `origin` 改为 SSH URL 后执行 `git push -u origin main`，**成功**：`* [new branch] main -> main`，本地 `main` 已设置跟踪 `origin/main`。远程仓库已收到本地提交。

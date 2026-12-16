@@ -18,6 +18,6 @@
 
 ### Known limitations
 
-- Git 远程仓库由学习者提供地址后已配置为 `origin`（<https://github.com/Girlkiller/Project-Northfield>）；本地初始提交已完成，但首次 Push 因本机缺少 GitHub HTTPS 凭据失败（`could not read Username`），待学习者在已认证环境执行 `git push -u origin main`，详见 `state/SESSION_LOG.md`。
+- Git 远程仓库已按学习者要求改用 SSH（`git@github.com:Girlkiller/Project-Northfield.git`）；SSH 认证验证通过，首次 Push 成功，本地 `main` 已跟踪 `origin/main`，详见 `state/SESSION_LOG.md`。
 - 仅准备 Day 001；Day 002～030 为计划，后续按实际进度生成。
 - 所有学习者能力项均为未评估状态，尚无学习成果记录。

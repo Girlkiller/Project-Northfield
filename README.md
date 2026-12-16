@@ -31,7 +31,7 @@
 | 累计学习时长 | 0 分钟 |
 | 最近学习日期 | — |
 | 已启动实践项目 | 0（按课程进度创建） |
-| Git 远程仓库 | `origin` 已配置为 <https://github.com/Girlkiller/Project-Northfield>；本地提交成功，但首次 Push 因本机缺少 GitHub HTTPS 凭据未成功（待按 [SESSION_LOG.md](state/SESSION_LOG.md) S-000 的人工步骤推送）；详见 `python3 tools/northfield.py git-status` |
+| Git 远程仓库 | `origin` 已改用 SSH：`git@github.com:Girlkiller/Project-Northfield.git`；首次 Push 已成功，`main` 跟踪 `origin/main`；同步状态以 `python3 tools/northfield.py git-status` 与 [SESSION_LOG.md](state/SESSION_LOG.md) 为准 |
 
 课程准备完成不等于学习完成；只有具备学习者实际完成与考核通过的证据，学习日才会标记为 `COMPLETED`。
 

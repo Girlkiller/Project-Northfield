@@ -79,12 +79,12 @@
 | Docker | CLI 25.0.2 | 仅检测到 CLI，未验证守护进程或镜像；暂不需要 |
 | Go | PATH 中未检测到输出版本 | 不阻塞当前阶段；后续网络/分布式需要时再确认 |
 | Git | 2.50.1（Apple Git-155） | 全局用户名与邮箱已配置；初始化前无仓库、无远程 |
-| Git 远程仓库 | `origin`：<https://github.com/Girlkiller/Project-Northfield>（学习者提供） | 首次 Push 实际结果见 `state/SESSION_LOG.md` 与 Git 状态 |
+| Git 远程仓库 | `origin`：`git@github.com:Girlkiller/Project-Northfield.git`（学习者提供并确认改用 SSH） | SSH 认证与首次 Push 已成功；详见 `state/SESSION_LOG.md` 与 Git 状态 |
 
 **未安装/未修改**：初始化过程未安装任何大型软件、未使用 `sudo`、未修改系统级配置、未启用收费 API。
 
 ## 8. 待确认与维护规则
 
-- 已确认：Git 远程仓库地址为 <https://github.com/Girlkiller/Project-Northfield>（学习者于 2026-12-16 提供），已配置为 `origin`；后续首次 Push 与同步结果照实记录。
+- 已确认：Git 远程仓库为 `git@github.com:Girlkiller/Project-Northfield.git`（学习者于 2026-12-16 提供 HTTPS 地址后要求改用 SSH），已配置为 `origin`；SSH 认证与首次 Push 成功，后续同步结果照实记录。
 - 学习者随时可以反馈时间安排、学习偏好、理解困难与兴趣方向；Mentor 据此调整课程并记录重大变更。
 - 档案只记录真实信息；AI 不编造学习者姓名、经历、掌握程度或考核结果。

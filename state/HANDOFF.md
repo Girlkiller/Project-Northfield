@@ -31,7 +31,7 @@
 ## 3. 未完成内容 / 待办
 
 - **Day 001 学习尚未开始**：前置检查、轻量诊断、实验、核心考核、总结归档都等待学习者亲自参与。
-- **Git 首次 Push 未成功（本地已提交）**：学习者已提供远程地址 <https://github.com/Girlkiller/Project-Northfield> 并已配置为 `origin`；本地 `main` 已有初始提交，但 2026-12-16 尝试 `git push -u origin main` 因本机缺少 GitHub HTTPS 凭据失败（`fatal: could not read Username for 'https://github.com'`）。待学习者在有凭据的环境推送或确认改用 SSH；不阻塞学习，不将“已配置远程”当作“已同步成功”。
+- **Git 已通过 SSH 完成首次同步**：远程 `origin` 为 `git@github.com:Girlkiller/Project-Northfield.git`；SSH 认证验证通过，`git push -u origin main` 成功，本地 `main` 跟踪 `origin/main`。后续仍按规范检查 diff、只暂存相关文件、提交后再同步；不强制推送。
 - **Day 002～Day 030 仅规划未生成**：按实际进度逐日准备；不要提前批量生成；Day 002 起的内容可能在诊断后微调并记录到 `curriculum/CURRICULUM_CHANGELOG.md`。
 - **实践项目均未启动**：`Mini CPU` 计划在 Day 029～030 启动，待 Day 028 规格审查后再创建项目目录。
 - **初始能力诊断未实施**：所有领域在技能矩阵中为 `L0（未评估）`；尚无复习任务、无错题、无薄弱点记录。
@@ -42,7 +42,7 @@
 - 学习者尚未开始学习，暂未记录学习疑问。
 - 待学习者确认/提供：
   1. 首次学习时对当前时间预算、C 语言先验、终端工具的实际反馈（通过 Day 001 诊断收集，不单独发长问卷）。
-  2. Git 远程仓库地址已提供：<https://github.com/Girlkiller/Project-Northfield>；首次 Push 因本机缺少 HTTPS 凭据失败，需学习者在有凭据环境执行 `git push -u origin main` 或提供可用认证方式（不影响开始学习）。
+  2. Git 远程已按学习者要求切换为 SSH 并完成首次 Push（`git@github.com:Girlkiller/Project-Northfield.git`）；除非出现认证/网络异常，否则无需再次确认。
 - 如果学习者使用非本机环境或更换设备，重新核验 [LEARNER_PROFILE.md](../profile/LEARNER_PROFILE.md) 第 7 节环境信息。
 
 ## 5. 尚未验证的结论
@@ -50,12 +50,12 @@
 - 学习者的实际能力、薄弱点、学习速度与课程适配度：**全部未验证**，等待 Day 001 起的真实证据。
 - 学习者尚未执行 Day 001 实验或考核；LAB 中的“初始化环境预检记录”只是 AI 在初始化时对本机示例代码的验证，**不是**学习者实验结果。
 - 长期课程（M02 以后）尚未经实际教学检验，后续需基于考核与反馈迭代；不得把计划当作已验证事实。
-- Git 远程同步尚未成功：本地初始化与提交已实际验证；首次 Push 因缺少本机 GitHub HTTPS 凭据失败，远程仓库是否收到提交尚未验证，待认证后重试。
+- Git 远程同步已实际验证：SSH 认证成功，首次 Push 成功，`origin/main` 与本地 `main` 指向同一提交（以 `git log`、`git ls-remote` 与 `git status` 为准）；后续提交仍需逐次同步并如实记录结果。
 
 ## 6. 当前阻塞问题
 
 - **学习阻塞：无。** 可以直接开始 Day 001。
-- **非学习待办**：首次 Push 因本机缺少 GitHub HTTPS 凭据失败（详见 `state/SESSION_LOG.md` S-000）。本地提交已保留；请学习者执行 `git push -u origin main`（在已登录/配置凭据的环境），或告知可用认证方式/SSH 地址后再重试。此项不阻塞教学。
+- **非学习待办：无。** Git 远程已切换为 SSH 并完成首次 Push；后续每次学习结束时按规范提交并同步，失败时如实记录。
 - 环境注意：当前为 Apple Silicon macOS；C 编译器是 Apple clang（`gcc` 命令也指向 Apple clang）；Go 未在 PATH 检测到版本，但 M01 不需要，后续需要时再确认；未安装任何新软件、未使用 `sudo`。
 
 ## 7. 下一步行动（按顺序）
