@@ -65,6 +65,14 @@ checkpoints/
 datasets/raw/
 data/raw/
 
+# Day 001 learner build artifacts (source hello_layers.c stays tracked; evidence recorded in NOTES/LAB)
+daily/month-01/day-001/code/learner/hello_layers
+daily/month-01/day-001/code/learner/hello_layers_linked
+daily/month-01/day-001/code/learner/hello_layers_O2
+daily/month-01/day-001/code/learner/hello_layers.s
+daily/month-01/day-001/code/learner/hello_layers_O2.s
+daily/month-01/day-001/code/learner/hello_layers.dSYM/
+
 # Downloaded third-party source caches (record upstream URL + commit instead)
 research/source-code/upstream/
 research/source-code/cache/

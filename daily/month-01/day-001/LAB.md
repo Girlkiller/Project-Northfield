@@ -189,40 +189,133 @@ wc -l hello_layers.i
 
 ## 7. 学习者的实际结果（由学习者运行后填写）
 
-> **此区当前为空白**：由学习者亲自执行后填写，导师整理时需标注“由导师依据学习者输出整理”并保留原始输出；不得用 AI 预检内容代填。可复制关键终端输出；若有失败也如实记录错误信息与修正过程。
+> **记录说明（2026-12-21 归档）**：以下步骤 1～5 的真实命令与输出均由学习者在 2026-12-18 于 `daily/month-01/day-001/code/learner/` 亲自执行并提供，由导师按终端记录转录（不改写数值/字符串）；分析题 Q1～Q5 由学习者作答、导师转录并记录补强，**未使用第 6 节 AI 预检内容代填**。可选步骤 6 本次未执行。
 
-- **实际执行日期**：待填写
-- **实际学习耗时（本实验部分）**：待填写
-- **本机环境实际版本（`clang --version`、`uname -m` 等）**：待填写
+- **实际执行日期**：2026-12-18（步骤 1～5 命令与输出、A1 预测）；分析题回答与补强复述 2026-12-20、2026-12-21；起止时间未精确计时
+- **实际学习耗时（本实验部分）**：未单独计时；学习者自报 Day 001 累计“两个多小时”，总归档按保守下限 120 分钟记录（详见 SUMMARY 第 6 节，不虚构分项）
+- **本机环境实际版本（`clang --version`、`uname -m` 等）**：学习者 2026-12-16 D2 终端输出：`arm64`；Apple clang 21.0.0（`clang-2100.1.1.101`）；`Target: arm64-apple-darwin25.5.0`；`Thread model: posix`；`InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin`（导师转录）
 - **步骤 1｜编译运行**（实际命令、警告/错误、真实输出与退出状态）：
+
   ```text
-  （待学习者粘贴真实输出）
+  $ clang -O0 -g -Wall -Wextra -std=c17 hello_layers.c -o hello_layers
+  （无警告/错误输出）
+
+  $ ./hello_layers
+  7^2 = 49
+
+  $ ls
+  README.md         hello_layers      hello_layers.c    hello_layers.dSYM
+
+  $ echo "exit status: $?"
+  exit status: 0
   ```
+
+  > 来源：学习者本人在 `daily/month-01/day-001/code/learner/` 执行并提供（2026-12-18），导师转录。编译无警告/错误；输出与退出状态为真实结果。
 - **步骤 2｜`.s` 观察**（文件大小/行数；`_square:`、`_main:`、`bl`、`mul`、`ret` 的真实行摘录）：
+
   ```text
-  （待学习者粘贴真实输出）
+  $ clang -O0 -S -std=c17 hello_layers.c -o hello_layers.s
+  （无输出）
+
+  $ wc -l hello_layers.s
+        58 hello_layers.s
+
+  $ grep -nE '^_(square|main):|bl[[:space:]]|mul[[:space:]]|ret' hello_layers.s
+  3:      .globl  _square                         ; -- Begin function square
+  5:_square:                                ; @square
+  13:     mul     w0, w8, w9
+  15:     ret
+  18:     .globl  _main                           ; -- Begin function main
+  20:_main:                                  ; @main
+  38:     bl      _square
+  47:     bl      _printf
+  51:     ret
   ```
+
+  > 来源：学习者本人 2026-12-18 真实输出，导师转录。第一次 `grep` 命令丢失了模式中的 `|`，只显示 mul/ret 三行；重新完整执行后得到以上 9 行匹配。
 - **步骤 3｜`.o` 与 `nm -m`**（`file` 真实输出；`_main`/`_square`/`_printf` 的真实符号行）：
+
   ```text
-  （待学习者粘贴真实输出）
+  $ clang -O0 -c -std=c17 hello_layers.c -o hello_layers.o
+  （无输出）
+
+  $ file hello_layers.o
+  hello_layers.o: Mach-O 64-bit object arm64
+
+  $ nm -m hello_layers.o
+  000000000000001c (__TEXT,__text) external _main
+                   (undefined) external _printf
+  0000000000000000 (__TEXT,__text) external _square
+  000000000000007c (__TEXT,__cstring) non-external l_.str
+  0000000000000000 (__TEXT,__text) non-external ltmp0
+  000000000000007c (__TEXT,__cstring) non-external ltmp1
+  0000000000000088 (__LD,__compact_unwind) non-external ltmp2
   ```
+
+  > 来源：学习者本人 2026-12-18 真实输出，导师转录。`file` 显示 Mach-O 64-bit object arm64；`nm -m` 显示 `_main`、`_square` 为已定义外部符号，`_printf` 为 `(undefined) external`。
 - **步骤 4｜手动链接与 `file`/`otool -L`**（命令与输出；动态库真实行）：
+
   ```text
-  （待学习者粘贴真实输出）
+  $ clang hello_layers.o -o hello_layers_linked
+  （无输出）
+
+  $ ./hello_layers_linked
+  7^2 = 49
+
+  $ echo "exit status: $?"
+  exit status: 0
+
+  $ file hello_layers_linked
+  hello_layers_linked: Mach-O 64-bit executable arm64
+
+  $ otool -L hello_layers_linked
+  hello_layers_linked:
+          /usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
   ```
+
+  > 来源：学习者本人 2026-12-18 真实输出，导师转录。`.o` 链接为可执行文件成功；输出与退出状态同原始构建；`file` 显示 Mach-O executable arm64；`otool -L` 显示动态库依赖 `/usr/lib/libSystem.B.dylib` 及版本信息。
 - **步骤 5｜`-O2` 对比**（`grep`/人工查看的真实摘录；`-O0` vs `-O2` 的差异；你如何验证程序行为一致）：
+
   ```text
-  （待学习者粘贴真实输出）
+  $ clang -O2 -S -std=c17 hello_layers.c -o hello_layers_O2.s
+  （无输出）
+
+  $ grep -nE '^_(square|main):|bl[[:space:]]|mul[[:space:]]|ret' hello_layers_O2.s
+  3:      .globl  _square                         ; -- Begin function square
+  5:_square:                                ; @square
+  8:      mul     w0, w0, w0
+  9:      ret
+  12:     .globl  _main                           ; -- Begin function main
+  14:_main:                                  ; @main
+  30:     bl      _printf
+  34:     ret
+
+  $ clang -O2 -std=c17 hello_layers.c -o hello_layers_O2
+  （无输出）
+
+  $ ./hello_layers_O2
+  7^2 = 49
+
+  $ echo "exit status: $?"
+  exit status: 0
   ```
-- **步骤 6｜（可选）预处理**（`wc -l` 等真实结果）：
-  ```text
-  （待学习者粘贴真实输出）
-  ```
+
+  > 来源：学习者本人 2026-12-18 真实输出，导师转录。`-O2` 的 `_main` 中没有 `bl _square`；`_square` 仍存在但函数体为 `mul w0, w0, w0` + `ret`；`-O2` 程序输出与退出状态和 `-O0` 一致。
+- **步骤 6｜（可选）预处理**：本次未执行（可选步骤，不影响 LAB 核心完成标准）。如后续需要，可运行 `clang -E -std=c17 hello_layers.c -o hello_layers.i` 与 `wc -l hello_layers.i`，并把真实输出补入 NOTES。
 - **与预期不一致/意外的现象**：
-  - 待学习者填写（至少一处观察到的具体差异或“与预期一致，因为……”的说明，附证据）
+  - A1 预测 `.s` 不能直接运行、`.o` 不包含 `printf` 的完整实现、`-O2` 汇编不会与 `-O0` 完全相同；这些预测与实际观察一致。预测中不确定 `_printf` 在 `nm -m` 的状态，实际看到 `(undefined) external _printf`；预测 `-O2` 可能内联，实际 `_main` 中 `bl _square` 消失、`_square` 变为 `mul w0, w0, w0`。
+  - 第一次 `grep` 因模式中的 `|` 丢失，未匹配标签与 `bl` 行；重新执行后得到完整输出，详见下方错误记录。
 - **遇到的错误与修正过程**（错误信息 → 假设 → 验证 → 根因 → 修正）：
-  - 待学习者填写（没有则写“本次无错误”，但仍应记录遇到的警告或不确定现象）
-- **分析问题回答**（至少 3 题，建议全部）：见下方第 8 节；可在此处回答并注明题号。
+  - 第一次 `grep` 只返回 `mul` 与 `ret` 三行，未匹配标签与 `bl` 行；终端回显显示实际执行的模式中 `^_(square|main):` 后缺少 `|`。假设是命令复制/输入时丢失了 `|`；重新完整输入同一条 `grep` 命令后匹配到 3/5/13/15/18/20/38/47/51 行，确认根因是模式字符丢失并修正。真实 `clang`/`wc` 步骤本身未报错。
+- **分析问题回答**（学习者真实作答，导师转录；至少 3 题）：
+
+  - **第 1 题（`.s` 到输出）**：学习者回答：`.s` 不是最终可执行程序；还缺少 `.s → .o`（汇编器汇编为目标文件）、`.o → Mach-O 可执行文件`（链接器链接）、可执行文件 → 加载执行（加载器与动态链接器加载运行），以及 CPU 取指令 → 译码 → 执行 → 程序计数器取下条指令或跳转 → 重复执行 → 完成。导师补充：顺序与参与者基本正确；“译指令”应为“译码”；`Mach-O` 拼写应为 Mach-O；`.o` 是目标文件，链接后才生成可执行文件。
+  - **第 2 题（未定义符号）**：`_printf` 的完整属性是 `(undefined) external _printf`；与 `_main`、`_square` 的已定义 `external` 行关键不同是它为 `undefined`。学习者的理解：它被标记为 undefined 符号，`external` 表明符号来自外部模块、可能需要重定位，因为在该 `.o` 中没有定义地址。导师补充：`.o` 中未定义所以无定义地址；重定位信息供链接器修正引用；`_printf` 最终由系统库提供，构建时链接器记录依赖，启动时 `dyld` 完成运行时绑定。
+  - **第 3 题（调用与返回）**：学习者回答：`bl _square` 对应 C 代码的 `square(7)`，`ret` 对应 `return x * x;`；调用 `square` 后 CPU 能回到 `main` 继续执行 `printf`，是因为有寄存器存储了函数调用前的地址，`square` 返回后程序计数器指向该存储地址的下一条指令。导师补充：`mul` 负责计算 `x*x`，`ret` 负责控制返回，不是单独完成 `return` 表达式；`bl` 把**调用指令之后那条指令的地址**保存到链接寄存器，`ret` 把 PC 设为该保存地址，因此返回后执行的是 `printf` 调用，不需要再额外加“下一条”。
+  - **第 4 题（`-O2` 差异）**：`-O2` 的 `_main` 中看不到 `bl _square`；`_square` 内部从 `-O0` 的 `mul w0, w8, w9` / `ret` 变为 `mul w0, w0, w0` / `ret`。`-O0` 与 `-O2` 的运行输出和退出状态一致，说明优化改变了指令形态但不影响可观察语义；学习者通过两次运行输出相同来验证。学习者认为不能据此说“没有调用 `square`”，因为 `_square` 标签还在。导师补充：结论正确，但更关键的理由是源码中的调用被**内联**为直接计算；`_square` 标签是否保留取决于链接可见性与优化，标签存在本身不能证明调用发生。
+  - **第 5 题（`printf` 来源与时机）**：学习者回答：`printf` 的代码由动态库负责，`otool -L` 显示 `/usr/lib/libSystem.B.dylib`（compatibility 1.0.0, current 1356.0.0）；学习者最初认为它在“链接时加载/绑定”。导师纠正：构建时链接器只记录动态库依赖与外部符号引用/绑定安排，**不会把动态库加载进进程**；实际加载、映射与符号绑定发生在程序启动/运行期，由 OS 加载器与 `dyld` 完成。学习者随后复述：依赖是在运行时加载/绑定；链接器只记录动态库依赖和外部符号引用/绑定安排，运行时加载器与 `dyld` 才真正加载、映射和绑定。`printf` 是用户态库函数，负责格式化与缓冲；触发刷新时通过系统调用进入内核，内核执行实际写出，CPU 执行内核代码并把数据送到终端/设备。
+
+   - **第 6～8 题**：本次未单独作答（非必须；涉及的可执行文件与进程区别、平台迁移、故障层次定位已在核心题 C1/C3 与 Q1/Q5 中部分覆盖，后续复习/选做可继续）。**评估：核心步骤 1～5 与分析题 Q1～Q5 真实完成，LAB 001 达到核心完成标准；可选步骤 6 未执行。**
 
 ## 8. 需要观察的现象与分析问题（由学习者独立作答；本文件不附答案）
 

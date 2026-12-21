@@ -1,6 +1,6 @@
 # 考核体系（ASSESSMENTS）
 
-> 最近更新：2026-12-15（初始化）｜ 已进行考核：**0** ｜ 已通过考核：**0**
+> 最近更新：2026-12-21（Day 001 完成归档）｜ 已进行考核：**1 个学习日（Day 001）** ｜ 已通过考核：**1 个学习日（Day 001，经补强与变式/短复测）** ｜ 已完成学习日：1
 >
 > 考核的目标是收集**真实能力证据**并指导下一步学习，不是用分数制造压力。等级标准见 [AGENTS.md](../AGENTS.md) 第 4 节，考核日程见 [DAILY_SCHEDULE.md](../curriculum/DAILY_SCHEDULE.md) 与 [MILESTONES.md](../curriculum/MILESTONES.md)。
 
@@ -21,8 +21,8 @@
 
 | 类型 | 触发 | 记录位置 | 当前状态 |
 | --- | --- | --- | --- |
-| 初始能力诊断（Baseline） | Day 001 起轻量分散进行 | 方案：[baseline/DIAGNOSTIC_PLAN.md](baseline/DIAGNOSTIC_PLAN.md)；实际结果写入各学习日 `ASSESSMENT.md`、技能矩阵与档案 | 未开始 |
-| 每日考核 | 每个学习日结束前 | `daily/month-XX/day-XXX/ASSESSMENT.md` | Day 001 待作答 |
+| 初始能力诊断（Baseline） | Day 001 起轻量分散进行 | 方案：[baseline/DIAGNOSTIC_PLAN.md](baseline/DIAGNOSTIC_PLAN.md)；实际结果写入各学习日 `ASSESSMENT.md`、技能矩阵与档案 | 进行中（Day 001 D1～D3 已完成；后续窗口待进行） |
+| 每日考核 | 每个学习日结束前 | `daily/month-XX/day-XXX/ASSESSMENT.md` | Day 001 已完成（C1/C2/C3 经补强/复测通过，C4 形成性；`CS-ARCH-001` L2 首次巩固期） |
 | 周考核 | 每约 7 个学习日（M01：Day 007/014/021/028） | `assessments/weekly/WEEK-001.md` 等（首次考核时创建目录与文件）；复盘摘要写入 `reviews/weekly/` | 未进行 |
 | 月考核 | 每约 30 个学习日（M01：Day 030） | `assessments/monthly/M01.md` 等；复盘摘要写入 `reviews/monthly/` | 未进行 |
 | 阶段考核 | 每个阶段结束 | `assessments/milestones/GATE-1.md` 等；证据汇总与答辩记录 | 未进行 |
@@ -43,6 +43,7 @@
 
 ## 5. 当前状态
 
-- 初始诊断方案已准备，但**未实施**；技能矩阵所有领域为 `L0（未评估）`。
-- Day 001 考核页已准备题目与记录区，**尚无学习者回答**，不预填结果。
-- 任何后续考核结论以实际证据为准，并同步到 [profile/SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)、[profile/PROGRESS.md](../profile/PROGRESS.md)、[profile/WEAKNESSES.md](../profile/WEAKNESSES.md)、[profile/MISTAKES.md](../profile/MISTAKES.md) 与 [profile/REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)。
+- 初始诊断已完成 Day 001 D1～D3（不计分，用于调整教学），记录在 [Day 001 ASSESSMENT.md](../daily/month-01/day-001/ASSESSMENT.md) 与 [CS-ARCH-001 知识文件](../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)；其他领域仍为 `L0（未评估）`。
+- Day 001 考核页已按真实回答与实验证据填写并完成评估：C1/C2/C3 经补强与变式/短复测通过，C4 形成性完成；`CS-ARCH-001` 判定 **L2**（首次巩固期，2026-12-21）；首次复习 2026-12-22（见 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）。
+- Day 001 薄弱点/错题已登记：[WEAKNESSES.md](../profile/WEAKNESSES.md)（WK-001～WK-005）、[MISTAKES.md](../profile/MISTAKES.md)（ERR-001～ERR-005，均 `REVIEW`）；任何后续考核结论以实际证据为准，并同步到 [SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)、[PROGRESS.md](../profile/PROGRESS.md)、上述档案与复习队列。
+- Day 002～Day 030 尚未考核；周/月/阶段考核未进行；计划中的考试目录不预建空占位。

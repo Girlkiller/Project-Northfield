@@ -2,9 +2,9 @@
 
 > 学习日编号：Day 001（`day-001`，全局第 1 个学习日）｜ 所属阶段：阶段一：计算机底层基础 ｜ 所属月份：`month-01`
 >
-> 计划学习日期：待定（弹性学习日，按实际开始记录）｜ 实际学习日期：待填写 ｜ 当前状态：`READY`
+> 计划学习日期：待定（弹性学习日，按实际开始记录）｜ 实际学习日期：2026-12-16、2026-12-18、2026-12-20、2026-12-21（跨 4 个日期分次完成）｜ 当前状态：`COMPLETED`
 >
-> 课程已准备，**学习者尚未开始**。下面的任务框与结果区等待真实学习后填写。
+> **学习日已完成并通过归档（2026-12-21）**：核心讲解、诊断 D1～D3、LAB 001 核心步骤 1～5、核心题 C1～C4 均已完成；C1/C2/C3 经补强与变式/短复测后通过，C4 形成性完成。`CS-ARCH-001` 判定 **L2（首次巩固期）**，首次复习安排 2026-12-22。可选 LAB 步骤 6（`-E`）未执行；实际总时长按学习者自报“两个多小时”保守下限 120 分钟记录（未精确计时）。
 
 ## 1. 课程标题
 
@@ -28,7 +28,7 @@
 
 ## 4. 对应知识点编号
 
-- 新知识点：`CS-ARCH-001` 计算机系统全景 — [知识库文件](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（初始 L0 / 未评估）。
+- 新知识点：`CS-ARCH-001` 计算机系统全景 — [知识库文件](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-21 更新为 `status: review`、`mastery: L2`，证据与复习记录见文件；首次巩固期）。
 - 依赖位置：[KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md) M01 知识地图起点；后续直接引出 `CS-BIN-001`（Day 002）、`CS-CPU-006`、`CS-CPU-007` 等。
 
 ## 5. 今日时间安排（默认 60 分钟）
@@ -42,51 +42,53 @@
 | 52–58 分钟 | 核心考核 | 独立完成 [ASSESSMENT.md](ASSESSMENT.md) 核心题（先不看资料；需要提示时按等级记录，不直接索要答案） |
 | 58–60 分钟 | 总结、归档与下一步 | 更新 [SUMMARY.md](SUMMARY.md)、NOTES、真实状态、复习队列与技能矩阵；运行检查；如有效则提交 Git；明确下一学习日建议 |
 
-> **弹性说明**：以上是 60 分钟基准。如果边读边做实验超过 60 分钟，可在真实中断处暂停并记 `PAUSED`，下次继续使用同一 `day-001/` 目录，不跳步、不虚报完成；也可由导师根据诊断把部分阅读放到课后，但实验与考核必须由学习者亲自完成。
+> **弹性说明**：以上是 60 分钟基准。若边读边做实验超过 60 分钟，可在真实中断处暂停并记 `PAUSED`，下次继续使用同一 `day-001/` 目录，不跳步、不虚报完成；也可由导师根据诊断把部分阅读放到课后，但实验与考核必须由学习者亲自完成。本次实际跨 2026-12-16、12-18、12-20、12-21 四次进行，未精确计时；学习者自报累计“两个多小时”，归档按保守下限 120 分钟记录（非精确计时）。
 
 ## 6. 任务清单
 
-- [ ] **任务 1｜定向与初始问题**：阅读本节，告诉导师“现在开始”，用自己的话回答第一个直觉问题（源码能否被 CPU 直接执行？为什么？）。
-- [ ] **任务 2｜轻量诊断**：完成 [ASSESSMENT.md](ASSESSMENT.md) 第 2 节诊断题（允许写“不知道”）；与导师确认终端/C 基础情况。
-- [ ] **任务 3｜核心学习**：学习 [LESSON.md](LESSON.md)，在导师暂停时用自己的话复述或回答检查点问题（不要求背诵术语表）。
-- [ ] **任务 4｜实验 LAB 001**：在 `code/learner/` 完成 [LAB.md](LAB.md) 的全部核心步骤；先写预测，再运行，原样记录真实命令与输出；完成至少 3 个分析问题的回答。
-- [ ] **任务 5｜课内练习**：[EXERCISES.md](EXERCISES.md) 中课内必做题（与实验/考核整合，不额外增加时间负担；课后变式可选）。
-- [ ] **任务 6｜核心考核**：独立完成 [ASSESSMENT.md](ASSESSMENT.md) 核心题，提交给导师评估；如有提示，如实说明所需提示等级。
-- [ ] **任务 7｜复盘与归档**：核对 [SUMMARY.md](SUMMARY.md) 的完成标准；记录实际学习日期、会话与真实耗时；在导师协助下更新状态、技能矩阵、复习队列，记录 Git Commit/Push 真实结果。
-- [ ] **任务 8｜（可选）带着一个问题离开**：写下今天仍不确定的一点或想深入追问的问题，放入 NOTES 的疑问区，作为下一次复习/学习的种子。
+- [x] **任务 1｜定向与初始问题**：阅读本节，告诉导师“现在开始”，用自己的话回答第一个直觉问题（源码能否被 CPU 直接执行？为什么？）——D1 已完成。
+- [x] **任务 2｜轻量诊断**：完成 [ASSESSMENT.md](ASSESSMENT.md) 第 2 节诊断题 D1～D3（含“不知道/不确定”如实作答）；与导师确认终端/C 基础情况。
+- [x] **任务 3｜核心学习**：学习 [LESSON.md](LESSON.md)，在导师暂停时用自己的话复述或回答检查点问题；核心讲解与纠错已完成（关键误区见 ASSESSMENT/NOTES A5）。
+- [x] **任务 4｜实验 LAB 001**：在 `code/learner/` 完成 LAB 核心步骤 1～5；先写预测（NOTES A1），再运行并原样记录真实命令与输出（NOTES A3、LAB 第 7 节）；完成分析题 Q1～Q5。可选步骤 6（`-E` 预处理）本次未执行，不影响核心完成。
+- [x] **任务 5｜课内练习**：[EXERCISES.md](EXERCISES.md) 中课内核心必做部分已与实验/考核整合（见 EXERCISES 归档说明）；E1-8 与选做 E1-9～E1-11 未单独做，留作后续复习/选做。
+- [x] **任务 6｜核心考核**：独立完成 [ASSESSMENT.md](ASSESSMENT.md) 核心题 C1～C4；C1/C2/C3 经补强/复述与变式/短复测通过，C4 形成性完成；首次误区与复测记录保留。
+- [x] **任务 7｜复盘与归档**：已核对 [SUMMARY.md](SUMMARY.md)；记录实际学习日期、会话与真实（自报估计）耗时；更新状态、技能矩阵、薄弱点/错题、复习队列、知识文件；Git 结果按实际会话汇报。
+- [x] **任务 8｜（可选）带着一个问题离开**：已提出多组真实疑问（C4），转录至 NOTES A4，作为后续复习/学习种子。
 
 ## 7. 完成标准
 
 只有同时满足以下条件，Day 001 才可由导师标记为 `COMPLETED`（并由真实证据更新 `CS-ARCH-001` 等级；仅完成部分时记 `IN_PROGRESS` / `PAUSED` / `PENDING_ASSESSMENT` / `NEEDS_REVIEW`）：
 
-- [ ] **概念解释**：能不看资料、用自己的话把“从保存 `hello.c` 到终端显示 `7^2 = 49`”讲清楚，准确提到并关联至少 8 个核心环节/术语（如源文件、编译器、汇编器、目标文件、链接器、可执行文件、加载器、进程、ISA、CPU 指令周期、OS/系统调用）；没有“CPU 直接执行 C”或“编译器/链接器/加载器混为一谈”等关键错误。
-- [ ] **实验证据**：LAB 的核心步骤由学习者实际执行；`NOTES.md` 和 `LAB.md` 实际结果区记录了真实命令、输出、至少一处与预测的比较或意外发现，而不是照抄 LAB 的预检记录。
-- [ ] **观察能力**：能在自己的 `.s` 文件中指出一个函数标签与一条调用/返回指令，在 `nm -m` 输出中区分已定义的 `_main`/`_square` 与未定义的 `_printf`，并说出“未定义”在这里是什么意思。
-- [ ] **独立考核**：[ASSESSMENT.md](ASSESSMENT.md) 核心题在无提示或仅低等级提示下独立完成；若使用提示，已记录提示等级且导师确认无需额外变式复测（否则先补变式题）。关键误区为零；允许存在已记录的非关键疑问。
-- [ ] **学习过程真实**：未把 AI 生成的文字、AI 预检输出或示例代码冒充为学习者独立成果；未伪造耗时、实验结果或掌握等级。
-- [ ] **归档完整**：SUMMARY 真实填写；`state/CURRENT_STATE.json`、`profile/PROGRESS.md`、`profile/SKILL_MATRIX.md`、`profile/REVIEW_QUEUE.md`（若产生到期/新登记任务）与知识文件证据记录同步；Git 提交与同步结果如实记录。
+- [x] **概念解释**：能用自己的话把“从保存 `hello.c` 到终端显示 `7^2 = 49`”讲清楚，准确提到并关联至少 8 个核心环节/术语；没有“CPU 直接执行 C”或“编译器/链接器/加载器混为一谈”等关键错误。**依据**：C1 初答覆盖 ≥8 环节但 `bl`/`ret` 有误，经 Level 3 补强 + 2026-12-20 变式复测纠正通过；C2/C3 进一步验证职责区分与迁移。
+- [x] **实验证据**：LAB 的核心步骤由学习者实际执行；`NOTES.md` 和 `LAB.md` 实际结果区记录了真实命令、输出、与预测的比较/意外发现（含一次 `grep` 丢 `|` 的修正），而不是照抄 LAB 的预检记录。**依据**：LAB 第 7 节步骤 1～5 与 NOTES A1/A3/A5；可选步骤 6 未做。
+- [x] **观察能力**：能在自己的 `.s` 文件中指出函数标签与调用/返回指令，在 `nm -m` 输出中区分已定义的 `_main`/`_square` 与未定义的 `_printf`，并解释“未定义”与链接器/`dyld` 作用。**依据**：LAB Q1～Q5、ASSESSMENT C2；`dyld` 运行时绑定时机由初答误区经纠正后正确复述。
+- [x] **独立考核**：[ASSESSMENT.md](ASSESSMENT.md) 核心题独立完成；使用 Level 3 原理补强后均已做变式/短复测且通过，无剩余关键误区；非关键疑问（未解析符号后果等）已登记 2026-12-22 复习追问。C1/C2/C3 最终通过，C4 形成性完成。
+- [x] **学习过程真实**：未把 AI 生成的文字、AI 预检输出或示例代码冒充为学习者独立成果；未伪造耗时、实验结果或掌握等级；A2 未单独手写已如实说明，B 区明确标注 AI 整理；总耗时为自报近似值并以下限记录。
+- [x] **归档完整**：SUMMARY 真实填写；`state/CURRENT_STATE.json`、`profile/PROGRESS.md`、`profile/SKILL_MATRIX.md`、`profile/WEAKNESSES.md`、`profile/MISTAKES.md`、`profile/REVIEW_QUEUE.md`（2026-12-22 首次复习）与知识文件证据同步；Git 提交与同步结果按实际记录。
 
-> 未达到全部标准时的处理：Mentor 与 Examiner 记录具体未达标项与原因，安排补做/变式/复测，更新薄弱点与错题（若适用）；不把“时间到了”当作“学会了”。
+> 未达到全部标准时的处理：Mentor 与 Examiner 记录具体未达标项与原因，安排补做/变式/复测，更新薄弱点与错题（若适用）；不把“时间到了”当作“学会了”。本日按补强+复测路径达成标准，故标记 `COMPLETED`；`CS-ARCH-001` 为 L2 首次巩固期，仍按复习队列持续验证。
 
 ## 8. 相关材料
 
 | 文件 | 用途 | 填写者 |
 | --- | --- | --- |
 | [LESSON.md](LESSON.md) | 完整可独立阅读的教学材料（分层讲解、图解、推导、案例、权衡与术语） | 导师准备；学习者可批注/提问 |
-| [LAB.md](LAB.md) | 实验目的、环境、可执行步骤、预期结果、AI 环境预检记录、学习者实际结果填写区、分析问题 | 导师准备；实际结果由学习者填写（导师整理时标注） |
-| [EXERCISES.md](EXERCISES.md) | 与目标对应的课内练习与可选变式（不直接给答案） | 导师准备；学习者独立作答 |
-| [NOTES.md](NOTES.md) | 严格区分：学习者原始笔记 / AI 整理笔记 / AI 补充内容 | 学习者为主；AI 只补充并标注 |
-| [ASSESSMENT.md](ASSESSMENT.md) | 诊断题、核心考核题、学习者实际回答、导师评估与掌握判定（当前尚未作答/评估） | 题目导师准备；回答学习者；评估导师依据证据 |
-| [SUMMARY.md](SUMMARY.md) | 学习总结、真实耗时、未解决问题、复习安排与下一步（当前尚未学习） | 学习后与导师共同如实填写 |
+| [LAB.md](LAB.md) | 实验目的、环境、可执行步骤、预期结果、AI 环境预检记录、学习者实际结果填写区、分析问题 | 导师准备；实际结果由学习者执行、导师转录并标注 |
+| [EXERCISES.md](EXERCISES.md) | 与目标对应的课内练习与可选变式（不直接给答案） | 导师准备；学习者独立作答；已标注整合与未单独完成项 |
+| [NOTES.md](NOTES.md) | 严格区分：学习者原始笔记（A 区，含导师转录标注）/ AI 整理笔记（B 区）/ AI 补充内容（C 区） | 学习者为主；AI 只补充并标注；A2 未单独手写已说明 |
+| [ASSESSMENT.md](ASSESSMENT.md) | 诊断题、核心考核题、学习者实际回答、导师评估与掌握判定（2026-12-21 已完成评估：C1/C2/C3 通过，C4 形成性，`CS-ARCH-001` L2） | 题目导师准备；回答学习者；评估导师依据证据 |
+| [SUMMARY.md](SUMMARY.md) | 学习总结、真实耗时、未解决问题、复习安排与下一步（已完成归档） | 学习后与导师共同如实填写 |
 | [code/examples/hello_layers.c](code/examples/hello_layers.c) | 导师准备的极小 C 教学示例（源码→汇编→目标文件→可执行文件观察对象） | 导师准备并预检 |
 | [code/examples/README.md](code/examples/README.md) | 示例代码区说明（示例不等于学习者成果） | 导师维护 |
 | [code/learner/README.md](code/learner/README.md) | 学习者独立代码区说明（AI 默认不覆盖） | 导师维护；学习者在其中创建/复制自己的实验文件 |
+| [code/learner/hello_layers.c](code/learner/hello_layers.c) | 学习者复制的实际实验源文件（与示例一致，未改动） | 学习者复制；编译产物不入库 |
 | [resources/README.md](resources/README.md) | 合法参考资料、官方文档入口与查阅说明 | 导师维护；只记录合法链接，不复制受版权保护正文 |
 
 ## 9. 下一步与相关链接
 
-- **下一学习日（计划，尚未生成）**：Day 002《二进制、十六进制与数据表示》— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。只有 Day 001 达到完成标准且导师记录允许进入下一学习日，才准备 Day 002。
-- **知识库**：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md) ｜ [知识库索引](../../../knowledge/INDEX.md)
+- **下一学习日（计划，尚未生成）**：Day 002《二进制、十六进制与数据表示》— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**尚未生成课程目录**；先完成 2026-12-22 `CS-ARCH-001` 首次复习，并等待学习者说“开始/继续学习”后再准备 Day 002；不提前批量生成。
+- **首次复习**：2026-12-22（[REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md)）——重点 WK-001～WK-005、ERR-001～ERR-005；到期检查 `python3 tools/northfield.py review`。
+- **知识库**：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（`mastery: L2`，首次巩固期）｜ [知识库索引](../../../knowledge/INDEX.md)
 - **长期课程**：[M01 30 日计划](../../../curriculum/DAILY_SCHEDULE.md) ｜ [M01 知识依赖图](../../../curriculum/KNOWLEDGE_GRAPH.md) ｜ [阶段里程碑](../../../curriculum/MILESTONES.md)
 - **实践项目**：[项目索引](../../../projects/INDEX.md)（Mini CPU 计划于 Day 029～030；当前未启动）
-- **学习档案与状态**：[学习者档案](../../../profile/LEARNER_PROFILE.md) ｜ [技能矩阵](../../../profile/SKILL_MATRIX.md) ｜ [进度](../../../profile/PROGRESS.md) ｜ [复习队列](../../../profile/REVIEW_QUEUE.md) ｜ [当前状态](../../../state/CURRENT_STATE.json) ｜ [交接记录](../../../state/HANDOFF.md)
+- **学习档案与状态**：[学习者档案](../../../profile/LEARNER_PROFILE.md) ｜ [技能矩阵](../../../profile/SKILL_MATRIX.md) ｜ [进度](../../../profile/PROGRESS.md) ｜ [薄弱点](../../../profile/WEAKNESSES.md) ｜ [错题](../../../profile/MISTAKES.md) ｜ [复习队列](../../../profile/REVIEW_QUEUE.md) ｜ [当前状态](../../../state/CURRENT_STATE.json) ｜ [交接记录](../../../state/HANDOFF.md)

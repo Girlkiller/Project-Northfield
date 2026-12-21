@@ -6,23 +6,43 @@
   "currentMonth": "month-01",
   "currentDay": "day-001",
   "currentTopic": "计算机系统全景：一行代码的旅程",
-  "currentStatus": "READY",
-  "currentSession": null,
-  "currentStep": "awaiting-learner-start",
-  "lastStudyDate": null,
-  "completedDays": [],
-  "totalStudyMinutes": 0,
-  "pendingTasks": [],
-  "weakKnowledgePoints": [],
-  "nextReviewItems": [],
-  "nextAction": "开始 Day 001 交互式教学：读取 daily/month-01/day-001/README.md，完成前置检查与轻量诊断，等待学习者亲自回答与动手实验。",
+  "currentStatus": "COMPLETED",
+  "currentSession": "S-001",
+  "currentStep": "completed-awaiting-review-2026-12-22-and-day-002-preparation",
+  "lastStudyDate": "2026-12-21",
+  "completedDays": [
+    "day-001"
+  ],
+  "totalStudyMinutes": 120,
+  "pendingTasks": [
+    "2026-12-22 首次主动回忆 CS-ARCH-001（约 5～10 分钟）：重点 bl/ret 与 LR、dyld 运行时绑定、解释执行/bytecode/JIT/AOT 权衡、故障分层定位，并追问未定义符号若始终无人解决的后果（WK-005）",
+    "Day 002《二进制、十六进制与数据表示》尚未准备；待 2026-12-22 复习完成且学习者明确说继续学习后再生成，不提前批量生成",
+    "可选未执行：LAB 步骤 6 预处理 -E；EXERCISES E1-8 与选做 E1-9～E1-11 未单独完成（不阻塞）"
+  ],
+  "weakKnowledgePoints": [
+    "WK-001 CS-ARCH-001 bl/ret 与 Link Register 返回机制（MONITOR）",
+    "WK-002 CS-ARCH-001 动态库加载/绑定时机：链接器 vs 运行时加载器/dyld（MONITOR）",
+    "WK-003 CS-ARCH-001 解释执行/bytecode/JIT 与跨平台及 AOT 权衡（MONITOR）",
+    "WK-004 CS-ARCH-001 故障/性能分层归因与证据意识（MONITOR）",
+    "WK-005 CS-ARCH-001 未解析符号后果与证据清单等非关键细节（OPEN）"
+  ],
+  "nextReviewItems": [
+    {
+      "knowledgeId": "CS-ARCH-001",
+      "name": "计算机系统全景",
+      "dueDate": "2026-12-22",
+      "priority": "P1",
+      "focus": "WK-001～WK-005 / ERR-001～ERR-005：bl/ret 与 LR、dyld 运行时绑定、CPython/bytecode/JIT/AOT 权衡、故障分层与证据、未解析符号无人解决的后果"
+    }
+  ],
+  "nextAction": "先完成 2026-12-22 到期的 CS-ARCH-001 首次主动回忆与短变式复测（处理 WK/ERR，更新复习历史）；随后按学习者节奏准备 Day 002《二进制、十六进制与数据表示》——当前尚未生成 Day 002 目录。不要重做或覆盖已归档的 Day 001 记录。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
-    "learnerStarted": false,
-    "labExecuted": false,
-    "learnerCompleted": false,
-    "assessmentPassed": false
+    "learnerStarted": true,
+    "labExecuted": true,
+    "learnerCompleted": true,
+    "assessmentPassed": true
   },
-  "lastUpdatedAt": "2026-12-16T10:15:07+08:00"
+  "lastUpdatedAt": "2026-12-21T23:16:00+08:00"
 }

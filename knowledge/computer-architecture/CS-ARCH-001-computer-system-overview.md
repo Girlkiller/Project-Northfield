@@ -4,18 +4,18 @@ title: 计算机系统全景
 englishTitle: Computer System Panorama
 domain: computer-architecture
 subdomain: ARCH
-status: prepared
-mastery: L0
-masteryEvidence: none
-introducedOn: null
+status: review
+mastery: L2
+masteryEvidence: "Day 001 2026-12-21: C1/C2/C3 经补强与变式/短复测通过；LAB 步骤1～5真实输出；C4形成性；L2 首次巩固期"
+introducedOn: 2026-12-16
 lastReviewed: null
-nextReview: null
+nextReview: 2026-12-22
 ---
 
 # CS-ARCH-001 · 计算机系统全景（Computer System Panorama）
 
-> 首次课程：[Day 001](../../daily/month-01/day-001/README.md)（`READY`，学习者尚未开始）
-> 掌握等级：**L0（尚未学习 / 无证据）** ｜ 最近复习：— ｜ 下次复习：— ｜ 评估证据：无
+> 首次课程：[Day 001](../../daily/month-01/day-001/README.md)（2026-12-21 完成归档，`COMPLETED`）
+> 掌握等级：**L2（理解原理；经补强与复测达成，首次巩固期）** ｜ 最近复习：—（尚未首次间隔复习） ｜ 下次复习：**2026-12-22**（P1） ｜ 评估证据：Day 001 ASSESSMENT/LAB/NOTES（2026-12-16～21）
 
 ## 1. 身份与前置
 
@@ -111,6 +111,15 @@ flowchart TD
 
 | 日期 | 事件（学习/实验/考核/复习） | 证据链接或摘要 | 独立完成程度 / 提示等级 | 等级判定 | 下次复习 |
 | --- | --- | --- | --- | --- | --- |
-| — | 课程已准备，尚未开始 | 尚无学习者证据；初始化不构成学习成果 | — | L0（未评估） | — |
+| 2026-12-15 | 课程已准备，尚未开始 | 初始化不构成学习成果 | — | L0（未评估） | — |
+| 2026-12-16～2026-12-21 | Day 001 首次学习：核心讲解 + 诊断 D1～D3；LAB 001 步骤 1～5 与 Q1～Q5；核心题 C1～C4 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md)、[LAB.md](../../daily/month-01/day-001/LAB.md) 第 7 节、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A1/A3/A4/A5 | 学习者本人执行 LAB 与独立作答；C1/C2/C3 首次出现关键误区（call/return、`dyld` 时机、CPython/bytecode、故障层次），经 Level 3 原理补强后变式/短复测无提示正确；C4 独立提出真实疑问；未给 Level 6 完整答案 | **L2（理解原理；经补强与复测达成，首次巩固期；置信度中）** | 2026-12-22（首次 +1 天，P1） |
+
+**证据摘要与边界**
+
+- **支撑 L2 的证据**：能用自己的话串联源码→汇编→目标文件→链接→可执行文件→加载/`dyld`→进程→CPU 取指/译码/执行→`printf` 缓冲/系统调用→终端；能在本人真实输出中定位 `bl _square`/`ret`、区分 `_main`/`_square` 与 `(undefined) external _printf`、解释 `file`/`otool -L` 与 `-O2` 对比；能说明 AOT/解释/JIT 的权衡与跨平台含义；能对故障做构建/运行期与库/内存层次定位。
+- **为什么不是 L3**：首次作答多处关键机制错误，依赖导师 Level 3 原理提示补强后复测才通过；尚未独立进行源码分析、完整实现或陌生场景的独立迁移验证；初次巩固期需间隔复习。若 2026-12-22 及后续复习连续独立正确，再按规则评估是否提升。
+- **未评估/待补**：WK-005 的非关键细节（未解析符号始终无人解决的后果、故障证据清单、性能数量级具体比较）留待首次复习追问；EXERCISES 选做与 LAB 可选 `-E` 未做，不构成本知识点核心缺口。
+- **后续计划**：首次复习 2026-12-22（重点 WK-001～WK-005 / ERR-001～ERR-005）；后续按 3/7/14/30/90/180 天在 [复习队列](../../profile/REVIEW_QUEUE.md) 动态调整；后续衔接 Day 002 数据表示、`CS-CPU-006` 汇编、`CS-CPU-007` 指令周期与 M06 解释器/编译器课程。
+- **不是永久掌握**：L2 是当前证据下的临时判定；若复习失败、出现新的概念误解或长期未用，将在本表追加真实记录并按规范回调或标 `NEEDS_REVIEW`。
 
 > 更新规则：只有在学习者实际完成解释、实验、变式或复习并留下可验证记录后，才在本表追加行并修改 frontmatter 的 `mastery`、`lastReviewed`、`nextReview`、`status`，同时同步 [复习队列](../../profile/REVIEW_QUEUE.md) 与 [技能矩阵](../../profile/SKILL_MATRIX.md)。
