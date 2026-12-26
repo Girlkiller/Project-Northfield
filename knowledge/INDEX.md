@@ -1,6 +1,6 @@
 # 知识库索引（KNOWLEDGE INDEX）
 
-> 最近更新：2026-12-15（初始化）｜ 已准备知识点文件：1｜ 已有评估证据的知识点：0
+> 最近更新：2026-12-26（`CS-ARCH-001` 首次间隔复习完成）｜ 已准备知识点文件：1｜ 已有评估证据的知识点：1
 >
 > 知识库负责**长期知识沉淀**：稳定编号、核心定义、底层原理、常见误区、关联课程/实验/项目/资料、掌握等级与复习时间。每日课程负责教学过程，状态文件负责运行时恢复；不要在三处重复维护大段相同内容。
 
@@ -43,7 +43,7 @@
 
 | 知识编号 | 中文名称 | 领域 | 首次课程 | 掌握等级 | 最近复习 | 下次复习 | 文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `CS-ARCH-001` | 计算机系统全景 | computer-architecture | [Day 001](../daily/month-01/day-001/README.md)（`READY`） | L0（未评估） | — | — | [查看](computer-architecture/CS-ARCH-001-computer-system-overview.md) |
+| `CS-ARCH-001` | 计算机系统全景 | computer-architecture | [Day 001](../daily/month-01/day-001/README.md)（`COMPLETED`） | L2（首次巩固期） | 2026-12-26 | 2026-12-27 | [查看](computer-architecture/CS-ARCH-001-computer-system-overview.md) |
 
 > M01 的其余知识点已在 [知识依赖图](../curriculum/KNOWLEDGE_GRAPH.md) 登记编号与依赖，但对应学习日尚未准备，故此处不提前列出知识文件。其他 18 个领域的入口页当前仅提供范围与编号约定，待对应学习日准备后按真实进度填充。
 

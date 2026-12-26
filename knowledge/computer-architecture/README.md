@@ -23,7 +23,7 @@
 
 ## 当前状态
 
-- 已建立：`CS-ARCH-001 计算机系统全景` — [CS-ARCH-001-computer-system-overview.md](CS-ARCH-001-computer-system-overview.md)（对应 [Day 001](../../daily/month-01/day-001/README.md)，`prepared`，掌握等级 L0 / 未评估）。
+- 已建立：`CS-ARCH-001 计算机系统全景` — [CS-ARCH-001-computer-system-overview.md](CS-ARCH-001-computer-system-overview.md)（对应 [Day 001](../../daily/month-01/day-001/README.md)，`COMPLETED`，掌握等级 **L2（首次巩固期）**；最近复习 2026-12-26，下次复习 2026-12-27）。
 - M01 其余计算机组成知识点已登记在 [知识依赖图](../../curriculum/KNOWLEDGE_GRAPH.md)，对应学习日准备时再建立知识文件。
 
 ## 维护规则

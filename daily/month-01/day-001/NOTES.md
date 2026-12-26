@@ -228,6 +228,48 @@
   - 学习后我理解为：`.s` 是汇编文本，要经汇编器→链接器→加载器/`dyld` 才能成为进程中的机器码；`bl` 把返回地址存入 LR 并跳转，`ret` 用 LR 恢复 PC；链接器只在构建期记录依赖与符号安排，动态库在运行时由加载器/`dyld` 映射并绑定。
   - 依据/证据：LAB 步骤 1～5 真实输出（`file`、`nm -m`、`otool -L`、`-O2` 对比）；C1 补强复测（2026-12-20）；C2/LAB Q5 复述；C3-a/C3-b 补强短复测（2026-12-21）；详见 ASSESSMENT 与 LAB 第 7 节。
 
+### A6. 首次间隔复习中的补充实验（2026-12-26，导师按学习者提供的源码与终端输出转录）
+
+> 2026-12-26 首次间隔复习中，学习者针对 Q4“输出缓冲/刷新”自行编写并运行 `code/learner/buf.c`。以下源码与终端输出为学习者实际提供，导师转录；原始错误预测、实测纠正与状态更新见 `state/SESSION_LOG.md` S-002、[ASSESSMENT.md](ASSESSMENT.md) 第 7 节与 `profile/MISTAKES.md` ERR-005/ERR-006。
+
+- 学习者源码（`buf.c` 实际内容）：
+
+  ```c
+  #include <stdio.h>
+  #include <unistd.h>
+
+  // setvbuf(stdout, NULL, _IONBF, 0);
+  int main(void) {
+      printf("A\n");
+      fflush(stdout);
+      sleep(10);
+      printf("B\n");
+      return 0;
+  }
+  ```
+
+- 学习者实际命令与输出（2026-12-26）：
+
+  ```text
+  $ clang -Wall -Wextra buf.c -o buf
+  $ ./buf > out.txt &
+  sleep 1
+  ls -l out.txt
+  cat out.txt
+  wait
+  ls -l out.txt
+  cat out.txt
+  [1] 33725
+  -rw-r--r--@ 1 fengqiu  staff  2 Dec 26 21:35 out.txt
+  A
+  [1]  + 33725 done       ./buf > out.txt
+  -rw-r--r--@ 1 fengqiu  staff  4 Dec 26 21:35 out.txt
+  A
+  B
+  ```
+
+- 真实观察结论（导师注）：进程仍在 `sleep(10)` 时，`out.txt` 已有 2 字节且内容为 `A`；进程退出后变为 4 字节，内容为 `A`、`B`。这支持：`fflush(stdout)` 在重定向到文件时也会把用户态缓冲中的数据交给操作系统写出，而不是等到进程退出；`B` 在 10 秒后执行第二个 `printf` 并退出时才写出。注意 `fflush` 不等于 `fsync` 的“强制落盘”。
+
 ---
 
 ## B. AI 整理笔记
@@ -257,7 +299,8 @@
 
 ### B3. 后续复习入口
 
-- 首次复习：2026-12-22；重点 WK-001～WK-005、ERR-001～ERR-005（详见 `profile/REVIEW_QUEUE.md`、`WEAKNESSES.md`、`MISTAKES.md`）。
+- 首次间隔复习：原排程 2026-12-22，实际 2026-12-23 开始、2026-12-26 完成；Q1–Q3 独立正确，Q4 缓冲/刷新反复、Q5 首答误判后短复测正确（详见 `profile/REVIEW_QUEUE.md` 历史与 `state/SESSION_LOG.md` S-002）。
+- 下次短间隔复测：**2026-12-27**（重点 WK-004/ERR-005、ERR-006、WK-005/ERR-007、ERR-002；详见 `profile/WEAKNESSES.md`、`MISTAKES.md`）。
 - 学习者 C4 深层疑问（见 A4）留待 M01 后续/M02/M03/M06/M14 等相关课程逐步查证，不在 Day 001 一次展开。
 
 ---
@@ -288,5 +331,5 @@
 
 ### C3. 与知识库的关联
 
-- 知识点文件：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-21 更新：`status: review`、`mastery: L2`、`masteryEvidence` 含 Day 001 真实证据、`nextReview: 2026-12-22`；属于首次巩固期，不是永久掌握）。
+- 知识点文件：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-26 更新：`status: review`、`mastery: L2`、`lastReviewed: 2026-12-26`、`nextReview: 2026-12-27`；首次巩固期，不是永久掌握）。
 - 本文件 A 区真实记录、LAB 真实输出与 ASSESSMENT 真实回答已用于更新知识文件证据表、[技能矩阵](../../../profile/SKILL_MATRIX.md)、[薄弱点](../../../profile/WEAKNESSES.md)、[错题](../../../profile/MISTAKES.md)、[复习队列](../../../profile/REVIEW_QUEUE.md)、[进度](../../../profile/PROGRESS.md)、[会话日志](../../../state/SESSION_LOG.md) 与当日 [SUMMARY.md](SUMMARY.md)。后续复习结果将继续追加，不预填未来日期或虚假掌握。

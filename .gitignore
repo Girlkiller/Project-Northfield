@@ -73,6 +73,11 @@ daily/month-01/day-001/code/learner/hello_layers.s
 daily/month-01/day-001/code/learner/hello_layers_O2.s
 daily/month-01/day-001/code/learner/hello_layers.dSYM/
 
+# Day 001 spaced-review experiment artifacts (source buf.c stays tracked; evidence in NOTES A6 / SESSION_LOG S-002)
+daily/month-01/day-001/code/learner/buf
+daily/month-01/day-001/code/learner/out.txt
+daily/month-01/day-001/code/learner/buf.dSYM/
+
 # Downloaded third-party source caches (record upstream URL + commit instead)
 research/source-code/upstream/
 research/source-code/cache/

@@ -1,6 +1,6 @@
 # 会话日志（SESSION LOG）
 
-> 记录每次与学习相关的会话：日期、学习日编号、内容、真实学习耗时、结束位置、中断原因、下一步。初始化会话也保留，但明确标为“非学习会话，学习耗时 0”。新记录**追加在文末**，不覆盖历史。最近更新：2026-12-21。
+> 记录每次与学习相关的会话：日期、学习日编号、内容、真实学习耗时、结束位置、中断原因、下一步。初始化会话也保留，但明确标为“非学习会话，学习耗时 0”。新记录**追加在文末**，不覆盖历史。最近更新：2026-12-26。
 
 ## 记录格式
 
@@ -54,6 +54,36 @@
 - **Git 同步真实结果**：
   - 本次仅暂存与 Day 001 归档相关的文件（课程档案/评估/笔记/状态/知识库/档案/索引、`code/learner/hello_layers.c` 学习者源文件与 `.gitignore` 中学习者构建产物忽略规则；不提交二进制、`.s`/`.o`、`.dSYM` 等构建产物；不写本次 Commit Hash 到已提交文件）。
   - 本地提交与远程 Push 结果：归档操作按规范执行 `git status`/diff/测试 → 显式暂存 → commit → 尝试 push 到 SSH 远程 `origin main`；**实际成功/失败结果见本次会话最终汇报、`git status --branch` 与远程状态，不在本已提交文件内预写未发生的结果**。若 Push 失败，保留本地 Commit，记录真实原因，不强制推送、不改回 HTTPS。
+
+---
+
+## S-002 · 2026-12-23、2026-12-26 · `CS-ARCH-001` 首次间隔复习（补强与复习；跨 2 个日期）
+
+- **会话类型**：补强与复习（首次间隔复习：主动回忆 + 短变式/实验验证 + 归档）
+- **学习日编号**：`day-001`（复用原 `daily/month-01/day-001/` 目录；未重新初始化、未改编号；Day 002 未准备）
+- **对应知识点**：`CS-ARCH-001 计算机系统全景`（原排程 2026-12-22，实际逾期于 2026-12-23 开始、2026-12-26 完成；不回溯改日期）
+- **真实日期分解**（未精确计时，不虚构分钟与分项用时）：
+  - **2026-12-23**：首次间隔复习开始；Q1 `bl`/`ret`/Link Register、Q2 链接器 vs 加载器/`dyld`、Q3 CPython/bytecode/JIT/AOT、Q4 故障与性能分层及 Q4 追问（含 `printf("A\n"); sleep(3); printf("B\n");` 实验预测）。Q1–Q3 无提示独立正确；Q4(2) 非法内存访问判断正确、Q4(3) 性能方向正确；Q4(1) 输出延迟初答“输入缓冲区满卡住”错误，经导师提示后改为“文件/管道输出缓冲刷新；终端换行触发，文件/管道程序结束时触发”，仍漏“缓冲区满/`fflush`/正常退出”；对加 `fflush(stdout)` 后重定向文件中的 `A` 误判为仍在程序结束后出现。
+  - **2026-12-26**：继续并完成复习。学习者自行编写 `code/learner/buf.c`（`printf("A\n"); fflush(stdout); sleep(10); printf("B\n");`）实测：初次报告重定向文件仍在程序结束才见 `A`/`B`（疑未重新编译旧可执行文件或退出后才查看，无法事后唯一确定原因）；按导师“运行期间观察”指导实际执行 `clang -Wall -Wextra buf.c -o buf`、`./buf > out.txt &`、`sleep 1` 查看（`out.txt` 2 字节、内容 `A`）、`wait` 后复查（4 字节、`A`/`B`），据此纠正 `fflush(stdout)` 立即把用户态缓冲交给操作系统写出的理解（不等于 `fsync` 落盘）。完成 Q5 未定义符号后果追问：构建期链接错误正确；运行期动态绑定失败首答误作“非法内存访问/类似 SIGSEGV 崩溃”并提到“缓存没更新/去真正地址加载”，经导师纠正为 `dyld: Symbol not found`、通常 `SIGABRT`、加载器运行错误而非非法内存访问；随后 30 秒短复测无提示正确（`dyld: Symbol not found`、`SIGABRT`、属于加载器运行错误）。真实源码与输出转录于 [NOTES.md](../daily/month-01/day-001/NOTES.md) A6；详细评估见 [ASSESSMENT.md](../daily/month-01/day-001/ASSESSMENT.md) 第 7 节。
+- **本次学习内容**：`CS-ARCH-001` 首次间隔复习 Q1～Q5；输出缓冲/刷新与 `fflush` 的 C 小实验与运行期观察；未定义符号在构建期链接 vs 运行期动态绑定的失败表现；分层/证据意识与复习归档。
+- **学习者实际学习耗时**：**未单独精确计时**（不估算分钟数；不计入 `totalStudyMinutes=120`，该值仍为 Day 001 学习者自报“两个多小时”的保守下限）。
+- **学习者实际完成内容（真实结果）**：
+  - Q1 独立正确（PC 指向 `bl`；LR 保存 `bl` 后下一条指令地址；`ret` 将 PC 置为 LR 并返回 `_main`）→ `ERR-001`、`WK-001` 满足两次独立正确，转 `RESOLVED`。
+  - Q2 核心独立正确（链接器只记录依赖/未定义符号与绑定安排、不加载绑定；运行时由 `dyld` 映射并绑定；`.o` 中 `_printf` 为 `(undefined) external`）；导师精确化链接器记录安装名/路径、符号引用与绑定信息，不决定运行时地址（ASLR）→ `ERR-003`、`WK-002` 转 `RESOLVED`（地址细节继续观察）。
+  - Q3 独立正确（bytecode 平台无关、CPython 解释器平台相关；CPU 执行解释器当前 ISA 机器码；JIT 运行时生成当前 ISA 机器码；AOT 启动/峰值性能 vs 解释可移植/效率权衡）→ `ERR-004`、`WK-003` 转 `RESOLVED`。
+  - Q4 非法内存访问与性能方向正确；输出缓冲/刷新反复（初答“输入缓冲区满”错误；提示后部分纠正；`fflush` 对重定向文件预测错误，后经 `buf.c` 实测纠正但仍需补全全缓冲条件）→ `ERR-005` 转 `RECURRING`、`WK-004` `IN_REVIEW`；新增 `ERR-006`（`DEBUG`，未确认重编译/观察时机）`REVIEW`。
+  - Q5 构建期链接错误正确；运行期动态绑定失败首答错误，纠正后 30 秒短复测正确 → 新增 `ERR-007`（`CONCEPT`）`REVIEW`；`WK-005` `IN_REVIEW`。
+  - `ERR-002`（`.o` vs executable）本次未直接复测，保留 `REVIEW`，安排 2026-12-27 直接确认。
+  - 导师评估：`CS-ARCH-001` 维持 **L2（理解原理；首次巩固期）**，不升 L3；首次间隔复习完成，因反复错误将下次间隔缩短为 **2026-12-27**（+1 天，P1）。`REVIEW_QUEUE.md` 历史、`WEAKNESSES.md`、`MISTAKES.md`、知识文件、`CURRENT_STATE.json`、`HANDOFF.md`、`PROGRESS.md`、`SKILL_MATRIX.md`、`LEARNER_PROFILE.md`、`daily/INDEX.md`、`assessments/README.md`、Day 001 README/SUMMARY/ASSESSMENT/NOTES 与知识索引已同步。
+- **会话结束位置**：`day-001` 仍为 `COMPLETED`；`completedDays=["day-001"]`；`currentSession=S-002`；`currentStep=review-completed-cs-arch-001-awaiting-short-review-2026-12-27-and-day-002-preparation`；`currentDayProgress` 不变。Day 002《二进制、十六进制与数据表示》尚未准备。
+- **中断原因**：不适用（首次复习按真实证据完成并归档；跨日因学习节奏，不虚构中断原因）。
+- **下一步行动**：
+  1. 2026-12-27 先做 `CS-ARCH-001` 短间隔复测（约 5 分钟）：重点 WK-004/ERR-005（文件/管道全缓冲刷新条件、`fflush`、正常退出 vs 异常退出）、ERR-006（改源码后重编译与运行期观察证据）、WK-005/ERR-007（链接期 vs `dyld` 加载期失败表现/信号）、ERR-002（`.o` vs executable）；Q1–Q3 轻量抽查。通过后再按 3/7/14/30/90/180 天动态调整。
+  2. 学习者明确说“继续学习/开始今天的学习”后，再准备 Day 002《二进制、十六进制与数据表示》（`CS-BIN-001`、`CS-BIN-002`）；不提前批量生成 Day 003～030。
+  3. 可选：若学习者想补 LAB 步骤 6（`-E`）或 EXERCISES E1-8/选做，仍在原 `day-001/` 目录追加真实记录，不覆盖已归档内容。
+- **Git 同步真实结果**：
+  - 本次只暂存与首次间隔复习归档相关的文件（状态/知识/档案/复习记录与 Day 001 复盘记录、学习者复习实验源文件 `code/learner/buf.c`、`.gitignore` 更新）；可执行文件 `buf`、运行输出 `out.txt` 等构建/运行产物不提交 Git；不写本次 Commit Hash 到已提交文件，不使用 `git add .`、不强制推送、不改远程。
+  - 提交与 Push 按实际执行：先 `python3 tools/northfield.py check`/`review`/`progress` 与 diff/敏感信息检查，再显式暂存、commit、尝试 `git push origin main`；实际成功/失败结果见本次会话最终汇报与 `git status --branch`，不在已提交文件内预写未发生的结果。
 
 ---
 

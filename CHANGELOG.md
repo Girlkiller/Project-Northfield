@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+### Reviewed — 2026-12-26（`CS-ARCH-001` 首次间隔复习完成）
+
+- 学习者完成 `CS-ARCH-001 计算机系统全景` 首次间隔复习：原排程 2026-12-22，实际 2026-12-23 开始、2026-12-26 完成（跨两日；未单独计时，不虚增 `totalStudyMinutes=120`）。
+- 真实结果：Q1 `bl`/`ret`/LR、Q2 链接器 vs 加载器/`dyld`、Q3 CPython/bytecode/JIT/AOT 无提示独立正确；Q4 输出缓冲/刷新初答错误、`fflush` 预测错误后经 `buf.c` 运行期实测纠正，仍漏全缓冲刷新条件；Q5 未定义符号首答误判动态绑定失败为非法内存访问（`SIGSEGV`），纠正后 30 秒短复测正确（`dyld: Symbol not found`、`SIGABRT`）；首次 Q4 实测暴露未确认重编译/观察时机问题（事后无法唯一确定原因）。
+- 判定：`CS-ARCH-001` 维持 **L2（首次巩固期）**，不升 L3；下次短间隔复测 **2026-12-27**（因反复错误由 +3 天缩短为 +1 天）。`WK-001/002/003` 转 `RESOLVED`，`WK-004/005` `IN_REVIEW`；`ERR-001/003/004` 转 `RESOLVED`，`ERR-002` 仍 `REVIEW`，`ERR-005` 转 `RECURRING`，新增 `ERR-006`（调试/验证流程 `REVIEW`）与 `ERR-007`（未定义符号/动态绑定失败 `REVIEW`）；错误模式新增 P-002（验证流程不完整）。
+- 学习者复习实验源文件 `daily/month-01/day-001/code/learner/buf.c` 保留入库；`buf` 可执行文件、`out.txt` 等运行产物由 `.gitignore` 忽略；真实命令与输出转录于 [Day 001 NOTES](daily/month-01/day-001/NOTES.md) A6 与 [SESSION_LOG](state/SESSION_LOG.md) S-002。
+- 同步 Day 001 README/SUMMARY/ASSESSMENT/NOTES、知识文件与知识索引、技能矩阵、进度、薄弱点、错题、复习队列、运行状态、交接记录与 `.gitignore`；Day 002～Day 030 仍未生成，等待 2026-12-27 短间隔复测与学习者确认。
+
 ### Completed — 2026-12-21（Day 001 学习完成并归档）
 
 - 学习者完成 Day 001《计算机系统全景：一行代码的旅程》（`day-001`，`CS-ARCH-001`）：实际学习跨 2026-12-16、12-18、12-20、12-21 分次进行；学习者自报累计“两个多小时”（未精确计时，归档按保守下限 120 分钟记录）。

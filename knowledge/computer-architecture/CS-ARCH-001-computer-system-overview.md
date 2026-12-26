@@ -6,16 +6,16 @@ domain: computer-architecture
 subdomain: ARCH
 status: review
 mastery: L2
-masteryEvidence: "Day 001 2026-12-21: C1/C2/C3 经补强与变式/短复测通过；LAB 步骤1～5真实输出；C4形成性；L2 首次巩固期"
+masteryEvidence: "Day 001 2026-12-21 判定 L2；首次间隔复习 2026-12-23～26：Q1–Q3 独立正确，Q4 缓冲/刷新反复、Q5 首答误判后短复测正确；维持 L2（首次巩固期），2026-12-27 短间隔复测"
 introducedOn: 2026-12-16
-lastReviewed: null
-nextReview: 2026-12-22
+lastReviewed: 2026-12-26
+nextReview: 2026-12-27
 ---
 
 # CS-ARCH-001 · 计算机系统全景（Computer System Panorama）
 
 > 首次课程：[Day 001](../../daily/month-01/day-001/README.md)（2026-12-21 完成归档，`COMPLETED`）
-> 掌握等级：**L2（理解原理；经补强与复测达成，首次巩固期）** ｜ 最近复习：—（尚未首次间隔复习） ｜ 下次复习：**2026-12-22**（P1） ｜ 评估证据：Day 001 ASSESSMENT/LAB/NOTES（2026-12-16～21）
+> 掌握等级：**L2（理解原理；经补强与复测达成，首次巩固期）** ｜ 最近复习：**2026-12-23～2026-12-26**（首次间隔复习，实际跨两日） ｜ 下次复习：**2026-12-27**（P1，短间隔复测） ｜ 评估证据：Day 001 ASSESSMENT/LAB/NOTES（2026-12-16～21）与首次间隔复习记录（[ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 7 节、SESSION_LOG S-002、NOTES A6）
 
 ## 1. 身份与前置
 
@@ -113,13 +113,14 @@ flowchart TD
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-15 | 课程已准备，尚未开始 | 初始化不构成学习成果 | — | L0（未评估） | — |
 | 2026-12-16～2026-12-21 | Day 001 首次学习：核心讲解 + 诊断 D1～D3；LAB 001 步骤 1～5 与 Q1～Q5；核心题 C1～C4 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md)、[LAB.md](../../daily/month-01/day-001/LAB.md) 第 7 节、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A1/A3/A4/A5 | 学习者本人执行 LAB 与独立作答；C1/C2/C3 首次出现关键误区（call/return、`dyld` 时机、CPython/bytecode、故障层次），经 Level 3 原理补强后变式/短复测无提示正确；C4 独立提出真实疑问；未给 Level 6 完整答案 | **L2（理解原理；经补强与复测达成，首次巩固期；置信度中）** | 2026-12-22（首次 +1 天，P1） |
+| 2026-12-23～2026-12-26 | 首次间隔复习（原排程 2026-12-22，实际跨两日）：Q1 `bl`/`ret`/LR；Q2 链接器 vs `dyld`；Q3 CPython/bytecode/JIT/AOT；Q4 故障/性能分层与 `buf.c` 缓冲/`fflush` 实验；Q5 未定义符号后果 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 7 节、[SESSION_LOG.md](../../state/SESSION_LOG.md) S-002、[REVIEW_QUEUE.md](../../profile/REVIEW_QUEUE.md)、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A6 | Q1–Q3 无提示独立正确；Q4 输出延迟初答错误、`fflush` 预测错误，经运行期实测纠正，仍漏全缓冲刷新条件；Q5 首答误判为非法内存访问/`SIGSEGV`，纠正后 30 秒短复测无提示正确；未升 L3 | **维持 L2（首次巩固期；Q1–Q3 巩固，WK-004/ERR-005 与 WK-005/ERR-007 需短间隔复测；置信度中偏低）** | 2026-12-27（因出现反复错误缩短至 +1 天，P1） |
 
 **证据摘要与边界**
 
-- **支撑 L2 的证据**：能用自己的话串联源码→汇编→目标文件→链接→可执行文件→加载/`dyld`→进程→CPU 取指/译码/执行→`printf` 缓冲/系统调用→终端；能在本人真实输出中定位 `bl _square`/`ret`、区分 `_main`/`_square` 与 `(undefined) external _printf`、解释 `file`/`otool -L` 与 `-O2` 对比；能说明 AOT/解释/JIT 的权衡与跨平台含义；能对故障做构建/运行期与库/内存层次定位。
-- **为什么不是 L3**：首次作答多处关键机制错误，依赖导师 Level 3 原理提示补强后复测才通过；尚未独立进行源码分析、完整实现或陌生场景的独立迁移验证；初次巩固期需间隔复习。若 2026-12-22 及后续复习连续独立正确，再按规则评估是否提升。
-- **未评估/待补**：WK-005 的非关键细节（未解析符号始终无人解决的后果、故障证据清单、性能数量级具体比较）留待首次复习追问；EXERCISES 选做与 LAB 可选 `-E` 未做，不构成本知识点核心缺口。
-- **后续计划**：首次复习 2026-12-22（重点 WK-001～WK-005 / ERR-001～ERR-005）；后续按 3/7/14/30/90/180 天在 [复习队列](../../profile/REVIEW_QUEUE.md) 动态调整；后续衔接 Day 002 数据表示、`CS-CPU-006` 汇编、`CS-CPU-007` 指令周期与 M06 解释器/编译器课程。
-- **不是永久掌握**：L2 是当前证据下的临时判定；若复习失败、出现新的概念误解或长期未用，将在本表追加真实记录并按规范回调或标 `NEEDS_REVIEW`。
+- **支撑 L2 的证据**：能用自己的话串联源码→汇编→目标文件→链接→可执行文件→加载/`dyld`→进程→CPU 取指/译码/执行→`printf` 缓冲/系统调用→终端；能在本人真实输出中定位 `bl _square`/`ret`、区分 `_main`/`_square` 与 `(undefined) external _printf`、解释 `file`/`otool -L` 与 `-O2` 对比；能说明 AOT/解释/JIT 的权衡与跨平台含义；能对故障做构建/运行期与库/内存层次定位；首次间隔复习 Q1–Q3 无提示独立正确，说明核心调用返回、链接/加载分工与解释执行框架已初步巩固。
+- **为什么不是 L3**：首次学习多处关键机制依赖导师 Level 3 原理提示补强后才通过；首次间隔复习 Q1–Q3 可独立正确，但 Q4 输出缓冲/刷新再次出错、Q5 动态绑定失败首答误判，说明原理迁移与失败模式辨别尚未稳定；尚无源码分析、独立实现或陌生场景迁移的完整 L3 证据，因此维持 L2。
+- **首次复习后的待补**：WK-004/ERR-005 输出全缓冲刷新条件（缓冲区满、`fflush`、正常退出；异常退出不保证）与 `fflush` 语义；ERR-006 实验验证（修改源码后重编译、运行期观察证据）；WK-005/ERR-007 链接期 vs `dyld` 加载期失败表现与信号；ERR-002 `.o` vs executable 直接复测。EXERCISES 选做与 LAB 可选 `-E` 未做，不构成本知识点核心缺口。
+- **后续计划**：2026-12-27 短间隔复测（约 5 分钟，重点 WK-004/ERR-005、ERR-006、WK-005/ERR-007、ERR-002；Q1–Q3 轻量抽查）；通过后再按 3/7/14/30/90/180 天在 [复习队列](../../profile/REVIEW_QUEUE.md) 动态调整；后续衔接 Day 002 数据表示、`CS-CPU-006` 汇编、`CS-CPU-007` 指令周期与 M06 解释器/编译器课程。
+- **不是永久掌握**：L2 是当前证据下的临时判定；若后续复测失败、出现新的概念误解或长期未用，将在本表追加真实记录并按规范回调或标 `NEEDS_REVIEW`。
 
 > 更新规则：只有在学习者实际完成解释、实验、变式或复习并留下可验证记录后，才在本表追加行并修改 frontmatter 的 `mastery`、`lastReviewed`、`nextReview`、`status`，同时同步 [复习队列](../../profile/REVIEW_QUEUE.md) 与 [技能矩阵](../../profile/SKILL_MATRIX.md)。
