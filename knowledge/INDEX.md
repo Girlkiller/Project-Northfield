@@ -1,6 +1,6 @@
 # 知识库索引（KNOWLEDGE INDEX）
 
-> 最近更新：2026-12-27（`CS-ARCH-001` 短间隔复测完成）｜ 已准备知识点文件：1｜ 已有评估证据的知识点：1
+> 最近更新：2026-12-27（Day 002 课程已准备，新增 `CS-BIN-001`、`CS-BIN-002`）｜ 已准备知识点文件：3｜ 已有评估证据的知识点：1
 >
 > 知识库负责**长期知识沉淀**：稳定编号、核心定义、底层原理、常见误区、关联课程/实验/项目/资料、掌握等级与复习时间。每日课程负责教学过程，状态文件负责运行时恢复；不要在三处重复维护大段相同内容。
 
@@ -19,7 +19,7 @@
 | --- | --- | --- | --- |
 | [mathematics/](mathematics/README.md) | `MATH` | 离散、逻辑、图论、组合、数论、线代、微积分、概率统计、信息论、数值计算 | 0 |
 | [computation-theory/](computation-theory/README.md) | `CT` | 自动机、可计算性、复杂度、P/NP/NP-Complete | 0 |
-| [computer-architecture/](computer-architecture/README.md) | `CS` | 数据表示、数字逻辑、CPU、ISA、汇编、内存与存储层次 | 1（`CS-ARCH-001`） |
+| [computer-architecture/](computer-architecture/README.md) | `CS` | 数据表示、数字逻辑、CPU、ISA、汇编、内存与存储层次 | 3（`CS-ARCH-001`、`CS-BIN-001`、`CS-BIN-002`） |
 | [operating-systems/](operating-systems/README.md) | `OS` | 进程/线程、调度、虚拟内存、文件系统、I/O、IPC、内核 | 0 |
 | [data-structures/](data-structures/README.md) | `DS` | 线性结构、哈希、树、堆、图、概率型与并发数据结构 | 0 |
 | [algorithms/](algorithms/README.md) | `ALG` | 复杂度、排序搜索、分治/贪心/DP/回溯、图与字符串算法 | 0 |
@@ -44,6 +44,8 @@
 | 知识编号 | 中文名称 | 领域 | 首次课程 | 掌握等级 | 最近复习 | 下次复习 | 文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `CS-ARCH-001` | 计算机系统全景 | computer-architecture | [Day 001](../daily/month-01/day-001/README.md)（`COMPLETED`） | L2（首次巩固期） | 2026-12-27 | 2026-12-30 | [查看](computer-architecture/CS-ARCH-001-computer-system-overview.md) |
+| `CS-BIN-001` | 二进制与十六进制 | computer-architecture | [Day 002](../daily/month-01/day-002/README.md)（`READY`，尚未开始） | L0（尚未学习 / 无证据） | — | — | [查看](computer-architecture/CS-BIN-001-binary-and-hexadecimal.md) |
+| `CS-BIN-002` | 位、字节与数据表示 | computer-architecture | [Day 002](../daily/month-01/day-002/README.md)（`READY`，尚未开始） | L0（尚未学习 / 无证据） | — | — | [查看](computer-architecture/CS-BIN-002-bits-bytes-data-representation.md) |
 
 > M01 的其余知识点已在 [知识依赖图](../curriculum/KNOWLEDGE_GRAPH.md) 登记编号与依赖，但对应学习日尚未准备，故此处不提前列出知识文件。其他 18 个领域的入口页当前仅提供范围与编号约定，待对应学习日准备后按真实进度填充。
 

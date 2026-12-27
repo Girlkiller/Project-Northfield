@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+### Prepared — 2026-12-27（Day 002 课程准备）
+
+- 学习者在 `CS-ARCH-001` 短间隔复测归档后明确说“继续学习”，据此准备 Day 002，不提前生成 Day 003～030。
+- 建立 `daily/month-01/day-002/` 完整课程材料：`README.md`、`LESSON.md`、`LAB.md`、`EXERCISES.md`、`NOTES.md`、`ASSESSMENT.md`、`SUMMARY.md`、`code/examples/inspect_sizes.c`、`code/examples/README.md`、`code/learner/README.md`、`resources/README.md`；`README.md` 状态 `READY`（课程已准备，学习者尚未开始）。
+- 导师在仓库外临时目录预检 `inspect_sizes.c`（macOS 26.5.2 arm64、Apple clang 21.0.0；`-std=c17 -Wall -Wextra -Wpedantic` 编译与运行退出码均 0，无警告）；预检输出仅记录于 LAB 第 6 节，明确不是学习者实验结果；示例成功输出（`CHAR_BIT=8`、各类型 `sizeof`、`0x41`/`0xFF`/`0x1234`/`0xDEADBEEF`/`0x0123456789ABCDEF` 与定宽显示）经导师实际运行确认。
+- 建立知识文件 `CS-BIN-001 二进制与十六进制`、`CS-BIN-002 位、字节与数据表示`（初始 `status: prepared`、`mastery: L0`、`masteryEvidence: none`，无学习证据）；同步 `knowledge/INDEX.md`、`knowledge/computer-architecture/README.md`、`daily/INDEX.md`、`CURRENT_STATE.json`（`day-002`/`READY`/`S-004`，`currentDayProgress` 仅 `coursePrepared=true`）、`HANDOFF.md`、`SESSION_LOG.md` S-004、`PROGRESS.md`、`LEARNER_PROFILE.md`、`DAILY_SCHEDULE.md` 状态、`README.md` 导航与 `.gitignore`（Day 002 学习者构建产物忽略规则）。
+- 保持 `totalStudyMinutes=120`（Day 002 尚未开始，课程准备不计入学习时长）；`completedDays=["day-001"]`；`CS-ARCH-001` L2 与 2026-12-30 复习安排保持不变。学习者结果区（NOTES A 区、LAB 第 7 节、ASSESSMENT 第 3～6 节、SUMMARY 结果区）均为空白/待填。
+
 ### Reviewed — 2026-12-27（`CS-ARCH-001` 短间隔复测完成）
 
 - 学习者完成 `CS-ARCH-001 计算机系统全景` 短间隔复测（原排程 2026-12-27，实际 2026-12-27；计划约 5 分钟，未精确计时，不虚增 `totalStudyMinutes=120`）。
@@ -44,6 +52,6 @@
 ### Known limitations
 
 - Git 远程仓库已按学习者要求改用 SSH（`git@github.com:Girlkiller/Project-Northfield.git`），首次 HTTPS 认证失败记录保留；后续每次归档仍按实际 Push 结果记录，不预写成功、不强制推送。
-- Day 001 已完成；Day 002～Day 030 仅规划，后续按真实进度逐日准备，不批量生成。
+- Day 001 已完成，Day 002 已准备（`READY`，学习者尚未开始）；Day 003～Day 030 仅规划，后续按真实进度逐日准备，不批量生成。
 - 仅对 `CS-ARCH-001` 有真实评估证据（L2 首次巩固期）；其他领域仍为 `L0（未评估）`，需后续逐领域收集证据，不因开发经验假定掌握。
 - 学习总时长为学习者自报估计（“两个多小时”），未精确计时；归档按保守下限 120 分钟记录，不虚构分项分钟。

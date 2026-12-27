@@ -86,7 +86,7 @@
 
 ## 9. 下一步与相关链接
 
-- **下一学习日（计划，尚未生成）**：Day 002《二进制、十六进制与数据表示》— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**尚未生成课程目录**；首次间隔复习与 2026-12-27 短间隔复测均已完成，等待学习者明确说“继续学习/开始今天的学习”后再准备 Day 002；不提前批量生成。
+- **下一学习日（已于 2026-12-27 准备）**：[Day 002《二进制、十六进制与数据表示》](../day-002/README.md)（`CS-BIN-001`、`CS-BIN-002`）— 当前状态 `READY`（课程已准备，学习者尚未开始）；见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。Day 003～Day 030 尚未生成，不提前批量生成；Day 002 的实际学习结果待学习者开始后按真实证据记录。
 - **复习**：首次间隔复习已完成（原排程 2026-12-22，实际 2026-12-23～26）；2026-12-27 短间隔复测完成（整体通过；`ERR-002`/`ERR-007` 转 `RESOLVED`，`ERR-005` 1/2 连续正确，`ERR-006` 仍 `REVIEW`）；下次间隔复习 **2026-12-30**（+3 天，P1；重点 `ERR-005`/`ERR-006`/`WK-005`；详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md) 历史；到期检查 `python3 tools/northfield.py review`）。
 - **复习详情**：[ASSESSMENT.md](ASSESSMENT.md) 第 7 节（首次间隔复习记录）、第 8 节（2026-12-27 短间隔复测记录与掌握判定）｜ [NOTES.md](NOTES.md) A6（`buf.c` 缓冲/刷新实验原始输出）。
 - **知识库**：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（`mastery: L2`，首次巩固期）｜ [知识库索引](../../../knowledge/INDEX.md)

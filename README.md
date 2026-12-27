@@ -65,8 +65,9 @@
 ## 学习日导航
 
 - [每日课程索引](daily/INDEX.md)
-- [Day 001：计算机系统全景](daily/month-01/day-001/README.md) — `READY`
-- Day 002～Day 030 已规划，尚未生成课程目录；按实际进度逐日准备，不提前批量生成。
+- [Day 001：计算机系统全景](daily/month-01/day-001/README.md) — `COMPLETED`
+- [Day 002：二进制、十六进制与数据表示](daily/month-01/day-002/README.md) — `READY`（课程已准备，学习者尚未开始）
+- Day 003～Day 030 已规划，尚未生成课程目录；按实际进度逐日准备，不提前批量生成。
 
 ## 知识库导航
 
@@ -74,7 +75,7 @@
 
 知识库按 19 个领域组织：数学、计算理论、计算机组成、操作系统、数据结构、算法、编程语言、编译原理、计算机网络、并发、数据库、分布式系统、软件架构、安全、性能、机器学习、深度学习、大语言模型、AI Agent。
 
-当前已建立的知识点：`CS-ARCH-001 计算机系统全景`（[查看](knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)，掌握等级 `L0 / 未评估`）。后续知识点在对应学习日正式准备时按 [知识点模板](templates/KNOWLEDGE_POINT.md) 建立（初始 `L0 / 未评估`），学习与考核后只依据真实证据更新，不批量创建空占位。
+当前已建立的知识点：`CS-ARCH-001 计算机系统全景`（[查看](knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)，掌握等级 `L2 / 首次巩固期`）；`CS-BIN-001 二进制与十六进制` 与 `CS-BIN-002 位、字节与数据表示`（[查看领域入口](knowledge/computer-architecture/README.md)，课程已准备，初始 `L0 / 尚未学习 / 无证据`）。后续知识点在对应学习日正式准备时按 [知识点模板](templates/KNOWLEDGE_POINT.md) 建立（初始 `L0 / 未评估`），学习与考核后只依据真实证据更新，不批量创建空占位。
 
 ## 实践项目导航
 

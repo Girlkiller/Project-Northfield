@@ -113,4 +113,26 @@
 
 ---
 
+---
+
+## S-004 · 2026-12-27 · Day 002 课程准备与学习会话开始（进行中）
+
+- **会话类型**：课程准备 + 学习（Day 002；当前仅完成课程准备，学习者尚未开始）
+- **学习日编号**：`day-002`（新建并使用 `daily/month-01/day-002/`；未重新初始化、未改编号、未改动 Day 001 已归档成果）
+- **对应知识点**：`CS-BIN-001 二进制与十六进制`、`CS-BIN-002 位、字节与数据表示`（新建知识文件，初始 `status: prepared`、`mastery: L0`、`masteryEvidence: none`）
+- **真实日期**：2026-12-27
+- **本次学习内容（截至本记录）**：准备 Day 002 完整课程材料（`README.md`、`LESSON.md`、`LAB.md`、`EXERCISES.md`、`NOTES.md`、`ASSESSMENT.md`、`SUMMARY.md`、`code/examples/inspect_sizes.c`、`code/examples/README.md`、`code/learner/README.md`、`resources/README.md`）；在仓库外临时目录由导师预检示例 `inspect_sizes.c`（macOS 26.5.2 arm64、Apple clang 21.0.0；编译/运行退出码 0；真实输出记录于 LAB 第 6 节，仅作环境验证，**不是学习者实验结果**）；建立知识文件并同步 `knowledge/INDEX.md`、领域入口、`daily/INDEX.md`、`CURRENT_STATE.json`、`HANDOFF.md`、`PROGRESS.md` 等。尚未进行 Day 002 教学、实验或考核。
+- **学习者实际学习耗时**：**0 分钟（截至本记录，学习者尚未开始 Day 002）**；课程准备与示例预检不计入 `totalStudyMinutes`（仍为 120 分钟保守下限）。
+- **学习者实际完成内容**：无（课程已准备 `READY`；学习者尚未开始；`currentDayProgress` 仅 `coursePrepared=true`，其余为 false）。
+- **会话结束位置（当前）**：`day-002` 状态 `READY`；`currentSession=S-004`；`currentStep=day-002-course-prepared-awaiting-learner-start`；`lastStudyDate=2026-12-27`（Day 001 短间隔复测）；`completedDays=["day-001"]`。
+- **中断原因**：不适用（会话进行中；课程准备完成后开始交互式教学）。
+- **下一步行动**：
+  1. 从 Day 002 诊断题 D1～D3 与 NOTES A1 学习前预测开始交互式教学；按 LESSON 分节推进，关键节点暂停等待学习者回答。
+  2. 学习者在 `code/learner/` 亲自完成 LAB 002、课内练习与核心考核；只记录真实输出/回答，按真实证据评估并更新 `CS-BIN-001`/`CS-BIN-002`、复习队列与状态。
+  3. 2026-12-30 到期先做 `CS-ARCH-001` 间隔复习（重点 `ERR-005`、`ERR-006`、`WK-005`）。
+  4. 不提前生成 Day 003～030；不覆盖 Day 001 历史记录。
+- **Git 同步真实结果**：本记录随 Day 002 课程准备提交一起归档；只显式暂存本次相关文件，不提交构建/运行产物、不写 Commit Hash 到已提交文件、不使用 `git add .` 或强制推送；实际 commit/push 结果以本次会话最终汇报与 `git status --branch` 为准。
+
+---
+
 > 后续会话（复习/补强/考核/归档）请继续在文末追加新记录，不覆盖历史。

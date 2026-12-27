@@ -78,6 +78,12 @@ daily/month-01/day-001/code/learner/buf
 daily/month-01/day-001/code/learner/out.txt
 daily/month-01/day-001/code/learner/buf.dSYM/
 
+# Day 002 learner build artifacts (source .c files stay tracked; real output recorded in NOTES/LAB)
+daily/month-01/day-002/code/learner/inspect_sizes
+daily/month-01/day-002/code/learner/hex_table
+daily/month-01/day-002/code/learner/debug_fmt
+daily/month-01/day-002/code/learner/*.dSYM/
+
 # Downloaded third-party source caches (record upstream URL + commit instead)
 research/source-code/upstream/
 research/source-code/cache/
