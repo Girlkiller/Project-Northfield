@@ -300,7 +300,8 @@
 ### B3. 后续复习入口
 
 - 首次间隔复习：原排程 2026-12-22，实际 2026-12-23 开始、2026-12-26 完成；Q1–Q3 独立正确，Q4 缓冲/刷新反复、Q5 首答误判后短复测正确（详见 `profile/REVIEW_QUEUE.md` 历史与 `state/SESSION_LOG.md` S-002）。
-- 下次短间隔复测：**2026-12-27**（重点 WK-004/ERR-005、ERR-006、WK-005/ERR-007、ERR-002；详见 `profile/WEAKNESSES.md`、`MISTAKES.md`）。
+- 短间隔复测（2026-12-27，实际完成）：Q1 输出缓冲/刷新（含 `SIGKILL`、`fflush`/`fsync`）与追问正确；Q2 验证流程观察时机正确但重编译确认偏用 `nm`/`otool`（仍 `ERR-006` `REVIEW`）；Q3 `.o`/链接/`dyld` 失败与 Q4 机制抽查正确；`ERR-002`/`ERR-007` 转 `RESOLVED`，`ERR-005` 转 `REVIEW`（1/2 连续正确）；维持 L2（详见 [ASSESSMENT.md](ASSESSMENT.md) 第 8 节与 `state/SESSION_LOG.md` S-003）。
+- 下次间隔复习：**2026-12-30**（+3 天，P1；重点 `ERR-005` 第二次连续独立正确、`ERR-006` 直接确认重编译/运行路径、`WK-005` 证据清单/性能数量级；详见 `profile/WEAKNESSES.md`、`MISTAKES.md`、`REVIEW_QUEUE.md`）。
 - 学习者 C4 深层疑问（见 A4）留待 M01 后续/M02/M03/M06/M14 等相关课程逐步查证，不在 Day 001 一次展开。
 
 ---
@@ -331,5 +332,5 @@
 
 ### C3. 与知识库的关联
 
-- 知识点文件：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-26 更新：`status: review`、`mastery: L2`、`lastReviewed: 2026-12-26`、`nextReview: 2026-12-27`；首次巩固期，不是永久掌握）。
+- 知识点文件：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-27 更新：`status: review`、`mastery: L2`、`lastReviewed: 2026-12-27`、`nextReview: 2026-12-30`；首次巩固期，不是永久掌握）。
 - 本文件 A 区真实记录、LAB 真实输出与 ASSESSMENT 真实回答已用于更新知识文件证据表、[技能矩阵](../../../profile/SKILL_MATRIX.md)、[薄弱点](../../../profile/WEAKNESSES.md)、[错题](../../../profile/MISTAKES.md)、[复习队列](../../../profile/REVIEW_QUEUE.md)、[进度](../../../profile/PROGRESS.md)、[会话日志](../../../state/SESSION_LOG.md) 与当日 [SUMMARY.md](SUMMARY.md)。后续复习结果将继续追加，不预填未来日期或虚假掌握。

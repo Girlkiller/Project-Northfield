@@ -4,7 +4,7 @@
 >
 > 计划学习日期：待定（弹性学习日，按实际开始记录）｜ 实际学习日期：2026-12-16、2026-12-18、2026-12-20、2026-12-21（跨 4 个日期分次完成）｜ 当前状态：`COMPLETED`
 >
-> **学习日已完成并通过归档（2026-12-21）**：核心讲解、诊断 D1～D3、LAB 001 核心步骤 1～5、核心题 C1～C4 均已完成；C1/C2/C3 经补强与变式/短复测后通过，C4 形成性完成。`CS-ARCH-001` 判定 **L2（首次巩固期）**。首次间隔复习原排程 2026-12-22，实际于 2026-12-23 开始、2026-12-26 完成：Q1–Q3 独立正确，Q4 缓冲/刷新反复，Q5 首答误判后短复测正确；维持 L2，下次短间隔复测 **2026-12-27**（见 [ASSESSMENT.md](ASSESSMENT.md) 第 7 节）。可选 LAB 步骤 6（`-E`）未执行；实际总时长按学习者自报“两个多小时”保守下限 120 分钟记录（未精确计时；首次复习未计时，不计入总时长）。
+> **学习日已完成并通过归档（2026-12-21）**：核心讲解、诊断 D1～D3、LAB 001 核心步骤 1～5、核心题 C1～C4 均已完成；C1/C2/C3 经补强与变式/短复测后通过，C4 形成性完成。`CS-ARCH-001` 判定 **L2（首次巩固期）**。首次间隔复习原排程 2026-12-22，实际于 2026-12-23 开始、2026-12-26 完成；2026-12-27 完成短间隔复测：Q1 输出缓冲/刷新、Q3 `.o`/链接与 `dyld`、Q4 机制抽查独立正确，Q2 验证流程部分精确（重编译确认仍需更直接）；`ERR-002`/`ERR-007` 转 `RESOLVED`，`ERR-005` 为 `REVIEW`（1/2 连续正确），`ERR-006` 仍 `REVIEW`；维持 L2，不升 L3，下次复习 **2026-12-30**（见 [ASSESSMENT.md](ASSESSMENT.md) 第 7、8 节）。可选 LAB 步骤 6（`-E`）未执行；实际总时长按学习者自报“两个多小时”保守下限 120 分钟记录（未精确计时；两次复习均未单独计时，不计入总时长）。
 
 ## 1. 课程标题
 
@@ -28,7 +28,7 @@
 
 ## 4. 对应知识点编号
 
-- 新知识点：`CS-ARCH-001` 计算机系统全景 — [知识库文件](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-21 更新为 `status: review`、`mastery: L2`，证据与复习记录见文件；首次巩固期）。
+- 新知识点：`CS-ARCH-001` 计算机系统全景 — [知识库文件](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（2026-12-27 更新：`status: review`、`mastery: L2`，`lastReviewed: 2026-12-27`、`nextReview: 2026-12-30`，证据与复习记录见文件；首次巩固期）。
 - 依赖位置：[KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md) M01 知识地图起点；后续直接引出 `CS-BIN-001`（Day 002）、`CS-CPU-006`、`CS-CPU-007` 等。
 
 ## 5. 今日时间安排（默认 60 分钟）
@@ -62,9 +62,9 @@
 - [x] **概念解释**：能用自己的话把“从保存 `hello.c` 到终端显示 `7^2 = 49`”讲清楚，准确提到并关联至少 8 个核心环节/术语；没有“CPU 直接执行 C”或“编译器/链接器/加载器混为一谈”等关键错误。**依据**：C1 初答覆盖 ≥8 环节但 `bl`/`ret` 有误，经 Level 3 补强 + 2026-12-20 变式复测纠正通过；C2/C3 进一步验证职责区分与迁移。
 - [x] **实验证据**：LAB 的核心步骤由学习者实际执行；`NOTES.md` 和 `LAB.md` 实际结果区记录了真实命令、输出、与预测的比较/意外发现（含一次 `grep` 丢 `|` 的修正），而不是照抄 LAB 的预检记录。**依据**：LAB 第 7 节步骤 1～5 与 NOTES A1/A3/A5；可选步骤 6 未做。
 - [x] **观察能力**：能在自己的 `.s` 文件中指出函数标签与调用/返回指令，在 `nm -m` 输出中区分已定义的 `_main`/`_square` 与未定义的 `_printf`，并解释“未定义”与链接器/`dyld` 作用。**依据**：LAB Q1～Q5、ASSESSMENT C2；`dyld` 运行时绑定时机由初答误区经纠正后正确复述。
-- [x] **独立考核**：[ASSESSMENT.md](ASSESSMENT.md) 核心题独立完成；使用 Level 3 原理补强后均已做变式/短复测且通过，无剩余关键误区；非关键疑问（未解析符号后果等）已于 2026-12-23～26 首次复习追问并记录（见第 7 节）。C1/C2/C3 最终通过，C4 形成性完成。
+- [x] **独立考核**：[ASSESSMENT.md](ASSESSMENT.md) 核心题独立完成；使用 Level 3 原理补强后均已做变式/短复测且通过，无剩余关键误区；非关键疑问（未解析符号后果等）已于 2026-12-23～26 首次复习追问并记录，2026-12-27 短间隔复测进一步验证（见第 7、8 节）。C1/C2/C3 最终通过，C4 形成性完成。
 - [x] **学习过程真实**：未把 AI 生成的文字、AI 预检输出或示例代码冒充为学习者独立成果；未伪造耗时、实验结果或掌握等级；A2 未单独手写已如实说明，B 区明确标注 AI 整理；总耗时为自报近似值并以下限记录。
-- [x] **归档完整**：SUMMARY 真实填写；`state/CURRENT_STATE.json`、`profile/PROGRESS.md`、`profile/SKILL_MATRIX.md`、`profile/WEAKNESSES.md`、`profile/MISTAKES.md`、`profile/REVIEW_QUEUE.md`（首次复习已于 2026-12-26 完成，下次短间隔复测 2026-12-27）与知识文件证据同步；Git 提交与同步结果按实际记录。
+- [x] **归档完整**：SUMMARY 真实填写；`state/CURRENT_STATE.json`、`profile/PROGRESS.md`、`profile/SKILL_MATRIX.md`、`profile/WEAKNESSES.md`、`profile/MISTAKES.md`、`profile/REVIEW_QUEUE.md`（首次复习 2026-12-26 与短间隔复测 2026-12-27 已完成，下次复习 2026-12-30）与知识文件证据同步；Git 提交与同步结果按实际记录。
 
 > 未达到全部标准时的处理：Mentor 与 Examiner 记录具体未达标项与原因，安排补做/变式/复测，更新薄弱点与错题（若适用）；不把“时间到了”当作“学会了”。本日按补强+复测路径达成标准，故标记 `COMPLETED`；`CS-ARCH-001` 为 L2 首次巩固期，仍按复习队列持续验证。
 
@@ -86,9 +86,9 @@
 
 ## 9. 下一步与相关链接
 
-- **下一学习日（计划，尚未生成）**：Day 002《二进制、十六进制与数据表示》— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**尚未生成课程目录**；首次间隔复习已于 2026-12-23～26 完成，先做 2026-12-27 短间隔复测，并等待学习者明确说“开始/继续学习”后再准备 Day 002；不提前批量生成。
-- **复习**：首次间隔复习已完成（原排程 2026-12-22，实际 2026-12-23～26；[REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md) 历史）；下次短间隔复测 **2026-12-27**（重点 WK-004/ERR-005、ERR-006、WK-005/ERR-007、ERR-002；到期检查 `python3 tools/northfield.py review`）。
-- **复习详情**：[ASSESSMENT.md](ASSESSMENT.md) 第 7 节（首次间隔复习记录与掌握判定）｜ [NOTES.md](NOTES.md) A6（`buf.c` 缓冲/刷新实验原始输出）。
+- **下一学习日（计划，尚未生成）**：Day 002《二进制、十六进制与数据表示》— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**尚未生成课程目录**；首次间隔复习与 2026-12-27 短间隔复测均已完成，等待学习者明确说“继续学习/开始今天的学习”后再准备 Day 002；不提前批量生成。
+- **复习**：首次间隔复习已完成（原排程 2026-12-22，实际 2026-12-23～26）；2026-12-27 短间隔复测完成（整体通过；`ERR-002`/`ERR-007` 转 `RESOLVED`，`ERR-005` 1/2 连续正确，`ERR-006` 仍 `REVIEW`）；下次间隔复习 **2026-12-30**（+3 天，P1；重点 `ERR-005`/`ERR-006`/`WK-005`；详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md) 历史；到期检查 `python3 tools/northfield.py review`）。
+- **复习详情**：[ASSESSMENT.md](ASSESSMENT.md) 第 7 节（首次间隔复习记录）、第 8 节（2026-12-27 短间隔复测记录与掌握判定）｜ [NOTES.md](NOTES.md) A6（`buf.c` 缓冲/刷新实验原始输出）。
 - **知识库**：[CS-ARCH-001 计算机系统全景](../../../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)（`mastery: L2`，首次巩固期）｜ [知识库索引](../../../knowledge/INDEX.md)
 - **长期课程**：[M01 30 日计划](../../../curriculum/DAILY_SCHEDULE.md) ｜ [M01 知识依赖图](../../../curriculum/KNOWLEDGE_GRAPH.md) ｜ [阶段里程碑](../../../curriculum/MILESTONES.md)
 - **实践项目**：[项目索引](../../../projects/INDEX.md)（Mini CPU 计划于 Day 029～030；当前未启动）
