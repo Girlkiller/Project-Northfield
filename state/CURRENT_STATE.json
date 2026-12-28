@@ -6,16 +6,16 @@
   "currentMonth": "month-01",
   "currentDay": "day-002",
   "currentTopic": "二进制、十六进制与数据表示",
-  "currentStatus": "READY",
-  "currentSession": "S-004",
-  "currentStep": "day-002-course-prepared-awaiting-learner-start",
-  "lastStudyDate": "2026-12-27",
+  "currentStatus": "IN_PROGRESS",
+  "currentSession": "S-005",
+  "currentStep": "day-002-diagnostic-recorded-positional-value-awaiting-check",
+  "lastStudyDate": "2026-12-28",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
-    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）课程已准备（READY），等待学习者开始交互式学习；开始前完成诊断 D1～D3 与 NOTES A1 预测，之后按真实证据推进 LAB、练习、核心考核与归档，未通过前不得标记 COMPLETED",
+    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，未计时）：诊断 D1～D3 已记录（位值方向与 8 位全 1 求和错误已纠正）；继续位置记数制检查、LESSON、LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120，待真实学习时长确认后再更新",
     "2026-12-30 间隔复习 CS-ARCH-001（+3 天，P1，约 5 分钟）：ERR-005 第二次连续独立正确（输出全缓冲刷新条件、fflush/fsync、异常退出）；ERR-006 直接确认重新编译（检查时间戳/二进制并立即运行同一路径）与运行期观察；WK-005 证据清单/性能数量级；Q1–Q4 轻量变式",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
@@ -33,14 +33,14 @@
       "focus": "ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
     }
   ],
-  "nextAction": "开始 Day 002《二进制、十六进制与数据表示》交互式教学：先做诊断/前置检查（ASSESSMENT D1～D3）与 NOTES A1 学习前预测，再按 LESSON 分节推进、完成 LAB 002 与练习/核心考核；只记录学习者真实回答与输出。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005）。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：先完成位置记数制小检查（0x10 位值方向、0x2A、8 位全 1 最大值与位模式数），再按 LESSON 分节推进、完成 LAB 002（code/learner 亲自运行 inspect_sizes.c）、练习与核心考核；只记录学习者真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005）。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
-    "learnerStarted": false,
+    "learnerStarted": true,
     "labExecuted": false,
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-27T22:55:27+08:00"
+  "lastUpdatedAt": "2026-12-28T11:37:57+08:00"
 }

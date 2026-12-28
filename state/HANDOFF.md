@@ -1,39 +1,40 @@
 # 会话交接（HANDOFF）
 
-> 最近更新：2026-12-27（Day 002 课程已准备 `READY`，学习者尚未开始 Day 002）｜ 交接对象：任何接管本项目的 AI 工具与未来的自己
+> 最近更新：2026-12-28（Day 002 已开始 `IN_PROGRESS`；诊断 D1～D3 已记录，位值/求和错误已纠正，等待小检查）｜ 交接对象：任何接管本项目的 AI 工具与未来的自己
 >
-> **一句话恢复**：**Day 001 已完成并归档**（2026-12-21；`CS-ARCH-001` 判定 **L2** 首次巩固期），首次间隔复习（2026-12-23～26）与 2026-12-27 短间隔复测均已完成；**下次复习 2026-12-30**（+3 天，P1，重点 `ERR-005`/`ERR-006`/`WK-005`）。学习者已说“继续学习”，**Day 002《二进制、十六进制与数据表示》课程已完整准备（`READY`）**，对应 `CS-BIN-001`、`CS-BIN-002`（均 `L0`、无学习证据）；**学习者尚未开始 Day 002**。下一步从诊断 D1～D3 与 NOTES A1 学习前预测开始交互式教学。**不要重新初始化、不要重新生成 Day 001、不要更改编号、不要覆盖历史记录、不要虚报 Day 002 已开始/已完成、不要提前批量生成 Day 003～030。**
+> **一句话恢复**：**Day 001 已完成并归档**（2026-12-21；`CS-ARCH-001` 判定 **L2** 首次巩固期），首次间隔复习（2026-12-23～26）与 2026-12-27 短间隔复测均已完成；**下次复习 2026-12-30**（+3 天，P1，重点 `ERR-005`/`ERR-006`/`WK-005`）。**Day 002《二进制、十六进制与数据表示》已于 2026-12-28 开始（`IN_PROGRESS`，S-005）**：学习者已作答诊断 D1～D3（原话在 NOTES A1 / ASSESSMENT 第 3 节），导师已纠正 `0x10` 位值方向错误（应为 16）与 8 位全 1 求和错误（应为 255），正在等待位置记数制小检查；对应 `CS-BIN-001`、`CS-BIN-002` 仍为 `L0`、尚无核心评估证据；LAB、练习与核心考核均未完成。**不要重新初始化、不要重新生成 Day 001、不要更改编号、不要覆盖历史记录、不要虚报 Day 002 已通过/已完成、不要提前批量生成 Day 003～030。**
 
 ## 1. 当前位置
 
 | 字段 | 值 |
 | --- | --- |
 | 当前阶段 / 学习月 | 阶段一：计算机底层基础（M01～M03） / `month-01`（M01 — 数据表示与 CPU 基础） |
-| 当前学习日 | `day-002` — [Day 002 README](../daily/month-01/day-002/README.md)（`READY`，课程已准备，学习者尚未开始） |
+| 当前学习日 | `day-002` — [Day 002 README](../daily/month-01/day-002/README.md)（`IN_PROGRESS`，2026-12-28 已开始；诊断已记录） |
 | 当前主题 / 知识点 | 二进制、十六进制与数据表示 / `CS-BIN-001 二进制与十六进制`、`CS-BIN-002 位、字节与数据表示`（两知识文件均 `status: prepared`、`mastery: L0`、`masteryEvidence: none`） |
 | 最近完成学习日 | `day-001` — [Day 001 README](../daily/month-01/day-001/README.md)（`COMPLETED`，2026-12-21 归档；`CS-ARCH-001` **L2** 首次巩固期） |
-| 当前状态 | `READY`（Day 002 仅课程已准备；`completedDays=["day-001"]`；`totalStudyMinutes=120` 为 Day 001 自报“两个多小时”的保守下限；Day 002 学习时长为 0） |
-| 当前会话 / 步骤 | `S-004`；`currentStep=day-002-course-prepared-awaiting-learner-start` |
-| 当前日进度 | `coursePrepared=true`；`learnerStarted=false`；`labExecuted=false`；`learnerCompleted=false`；`assessmentPassed=false` |
+| 当前状态 | `IN_PROGRESS`（Day 002 于 2026-12-28 开始；`completedDays=["day-001"]`；`totalStudyMinutes=120` 为 Day 001 自报“两个多小时”的保守下限，Day 002 实际学习耗时未精确计时、暂不增加；`CS-BIN-001/002` 仍未评估 L0） |
+| 当前会话 / 步骤 | `S-005`；`currentStep=day-002-diagnostic-recorded-positional-value-awaiting-check` |
+| 当前日进度 | `coursePrepared=true`；`learnerStarted=true`；`labExecuted=false`；`learnerCompleted=false`；`assessmentPassed=false` |
 | 复习队列 | `CS-ARCH-001` 状态 `待复习`、L2、最近复习 2026-12-27、下次复习 **2026-12-30**（+3 天，P1）、连续正确 1、遗忘/错误次数 1（见 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）；今日 2026-12-27 到期 0 |
 | 下一学习日 | Day 003《有符号整数与补码》（`CS-BIN-003`）**仅计划，尚未生成**；待 Day 002 按真实进度完成后再准备 |
 
-## 2. Day 002 课程准备内容（真实状态：仅准备，未开始学习）
+## 2. Day 002 课程与当前进度（真实状态：`IN_PROGRESS`，2026-12-28 已开始）
 
-- 已建立完整目录 `daily/month-01/day-002/`：
-  - [README.md](../daily/month-01/day-002/README.md)：`READY`、前置、学习目标、60 分钟安排、任务清单、完成标准、材料索引（明确“课程已准备 ≠ 已开始/已通过”）。
+- 已建立完整目录 `daily/month-01/day-002/`（2026-12-27 课程准备）：
+  - [README.md](../daily/month-01/day-002/README.md)：`IN_PROGRESS`（2026-12-28 更新）、前置、学习目标、60 分钟安排、任务清单、完成标准、材料索引（明确“已开始 ≠ 已通过”）。
   - [LESSON.md](../daily/month-01/day-002/LESSON.md)：完整独立教学材料——为什么二进制/十六进制、位置记数制、十进制↔二进制↔十六进制转换、4 位分组、bit/byte/word、无符号范围、位模式与解释、常见误区、技术英语、合法参考资料。
   - [LAB.md](../daily/month-01/day-002/LAB.md)：先预测再运行；步骤 1～4 与 Q1～Q5；第 5 节概念预期、第 6 节导师预检记录、第 7 节学习者实际结果待填。
-  - [EXERCISES.md](../daily/month-01/day-002/EXERCISES.md)：E2-1～E2-9（基础理解、推导、`hex_table.c` 编程、`debug_fmt.c` Debug、变式迁移）；不直接给答案。
-  - [NOTES.md](../daily/month-01/day-002/NOTES.md)：严格区分 A 区学习者原始笔记（A1～A5 当前空白/待填）、B 区 AI 整理笔记（当前无）、C 区 AI 补充（术语卡、预检事实与课程边界）。
-  - [ASSESSMENT.md](../daily/month-01/day-002/ASSESSMENT.md)：诊断题 D1～D3（允许不知道）、核心题 C1～C4（当前未作答/未评估）。
-  - [SUMMARY.md](../daily/month-01/day-002/SUMMARY.md)：当前 `READY`，学习结果区待真实学习后填写。
+  - [EXERCISES.md](../daily/month-01/day-002/EXERCISES.md)：E2-1～E2-9（基础理解、推导、`hex_table.c` 编程、`debug_fmt` Debug、变式迁移）；不直接给答案。
+  - [NOTES.md](../daily/month-01/day-002/NOTES.md)：严格区分 A 区学习者原始笔记（A1 已记录 2026-12-28 诊断原话与预测、其余待填）、B 区 AI 整理笔记（当前无）、C 区 AI 补充（术语卡、预检事实与课程边界）。
+  - [ASSESSMENT.md](../daily/month-01/day-002/ASSESSMENT.md)：诊断题 D1～D3 已于 2026-12-28 作答并记录（不计分）；核心题 C1～C4 当前未作答/未评估。
+  - [SUMMARY.md](../daily/month-01/day-002/SUMMARY.md)：当前 `IN_PROGRESS`，学习结果区待真实学习后填写。
   - [code/examples/inspect_sizes.c](../daily/month-01/day-002/code/examples/inspect_sizes.c) 与 [code/examples/README.md](../daily/month-01/day-002/code/examples/README.md)：导师准备的 C 观察程序；`code/learner/README.md` 说明学习者独立代码区；`resources/README.md` 为合法资料索引。
+- **2026-12-28 诊断记录（原话见 ASSESSMENT 第 3 节 / NOTES A1）**：D1 有正确直觉（两种电平状态、十进制面向人、十六进制缩短书写）；D2.1 `0x10` 位值方向错误（误算 1，应为 16）；D2.2 8 位全 1 求和漏 `2^7`（误得 127，应为 255）；D2.3 预测 `sizeof(int)=4` 待 LAB 实测；D2.4 “64 位机器”被说成单条指令长度，需精确为字长/通用寄存器宽度；D3 无环境限制。导师已纠正并等待小检查。
 - **示例预检记录（AI 验证，不是学习者实验结果）**：2026-12-27 在仓库外临时目录以 `clang -std=c17 -Wall -Wextra -Wpedantic` 编译运行 `inspect_sizes.c`；环境 macOS 26.5.2（Build 25F84）、arm64、Apple clang 21.0.0（`clang-2100.1.1.101`）；编译与运行退出码均为 0，无警告；真实输出见 [LAB.md](../daily/month-01/day-002/LAB.md) 第 6 节。**学习者必须在 `code/learner/` 亲自复制、修改、编译、运行并记录真实输出，不得抄第 5/6 节。**
 - **知识文件**：
   - [CS-BIN-001 二进制与十六进制](../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`prepared`、`L0`、`masteryEvidence: none`）。
   - [CS-BIN-002 位、字节与数据表示](../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（同上）。
-- 已同步 [daily/INDEX.md](../daily/INDEX.md)、[knowledge/INDEX.md](../knowledge/INDEX.md)、[领域入口](../knowledge/computer-architecture/README.md)、[PROGRESS.md](../profile/PROGRESS.md)、[CURRENT_STATE.json](CURRENT_STATE.json)、[SESSION_LOG.md](SESSION_LOG.md) S-004 等；未生成 Day 003～030。
+- 已同步 [daily/INDEX.md](../daily/INDEX.md)、[knowledge/INDEX.md](../knowledge/INDEX.md)、[领域入口](../knowledge/computer-architecture/README.md)、[PROGRESS.md](../profile/PROGRESS.md)、[CURRENT_STATE.json](CURRENT_STATE.json)、[SESSION_LOG.md](SESSION_LOG.md) S-004/S-005 等；未生成 Day 003～030。
 - **注意**：[NOTES.md](../daily/month-01/day-002/NOTES.md) A 区、ASSESSMENT 第 3～6 节、SUMMARY 结果区、LAB 第 7 节当前均为空/待填；不要误认为已经学习或已有输出。
 
 ## 3. Day 001 已完成与复习状态摘要（历史真实证据）
@@ -47,21 +48,21 @@
 
 ## 4. 当前归档状态与文件
 
-- [Day 002 README](../daily/month-01/day-002/README.md)：`READY`；包含完整课程导航与完成标准；尚未有学习者结果。
-- [Day 002 NOTES](../daily/month-01/day-002/NOTES.md)：A 区空/待填；B 区当前无；C 区为 AI 补充（不计入掌握证据）。
+- [Day 002 README](../daily/month-01/day-002/README.md)：`IN_PROGRESS`；2026-12-28 已开始，诊断已记录；课程导航与完成标准完整。
+- [Day 002 NOTES](../daily/month-01/day-002/NOTES.md)：A1 已记录 2026-12-28 诊断原话与导师诊断摘要；A2～A5 其余待填；B 区当前无；C 区为 AI 补充（不计入掌握证据）。
 - [Day 002 LAB](../daily/month-01/day-002/LAB.md)：第 6 节预检为 AI 验证（不是学习者结果）；第 7 节待学习者执行后记录；分析题 Q1～Q5 待作答。
-- [Day 002 ASSESSMENT](../daily/month-01/day-002/ASSESSMENT.md)：D1～D3 诊断与 C1～C4 核心题已准备；第 3～6 节待真实作答/评估。
-- [Day 002 SUMMARY](../daily/month-01/day-002/SUMMARY.md)：`READY` 占位；待学习后归档。
+- [Day 002 ASSESSMENT](../daily/month-01/day-002/ASSESSMENT.md)：D1～D3 诊断已于 2026-12-28 作答并记录（不计分）；C1～C4 核心题待作答，第 4～6 节待评估。
+- [Day 002 SUMMARY](../daily/month-01/day-002/SUMMARY.md)：`IN_PROGRESS` 占位；最终结果待学习后归档。
 - [Day 001 README](../daily/month-01/day-001/README.md)、[ASSESSMENT](../daily/month-01/day-001/ASSESSMENT.md)、[LAB](../daily/month-01/day-001/LAB.md)、[NOTES](../daily/month-01/day-001/NOTES.md)、[SUMMARY](../daily/month-01/day-001/SUMMARY.md)：已完成档案，不覆盖。
 - [profile/SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)：计算机组成与数字逻辑维持 **L2**（2026-12-27 复测后置信度中）；编译原理与编程语言 **L1**；其余 `L0（未评估）`。Day 002 尚未评估，不提前更新等级。
 - [profile/REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)：`CS-ARCH-001` 下次复习 **2026-12-30**（P1）；尚未为 `CS-BIN-001/002` 登记复习（待学习/考核后按真实日期添加）。
-- [state/CURRENT_STATE.json](CURRENT_STATE.json)：当前 `day-002` / `READY` / `S-004` / `totalStudyMinutes=120` / `completedDays=["day-001"]` / `currentDayProgress` 仅 `coursePrepared=true`；`nextReviewItems` 为 2026-12-30。
-- [state/SESSION_LOG.md](SESSION_LOG.md)：S-004 记录 Day 002 课程准备与当前“进行中”状态；后续学习/考核/会话结束按实际追加或更新。
+- [state/CURRENT_STATE.json](CURRENT_STATE.json)：当前 `day-002` / `IN_PROGRESS` / `S-005` / `lastStudyDate=2026-12-28` / `totalStudyMinutes=120`（保守下限）/ `completedDays=["day-001"]` / `currentDayProgress` 为 `coursePrepared=true, learnerStarted=true`，其余 false；`nextReviewItems` 为 2026-12-30。
+- [state/SESSION_LOG.md](SESSION_LOG.md)：S-004 记录 Day 002 课程准备；S-005 记录 2026-12-28 诊断作答与纠正（进行中）；后续学习/考核/会话结束按实际追加或更新。
 - `code/learner/buf.c`（Day 001 复习实验源文件）保留入库；Day 001 构建/运行产物由 `.gitignore` 忽略；Day 002 的 `inspect_sizes`、`hex_table`、`debug_fmt` 等学习者编译产物将按 `.gitignore` 忽略，不提交 Git。
 
 ## 5. 未完成内容 / 待办（非阻塞）
 
-- **Day 002 尚未开始学习**：待诊断 D1～D3 与 A1 预测 → LESSON 交互 → LAB 002/练习 → 核心考核 C1～C4 → 归档。不能因为课程已生成就标记 `COMPLETED`。
+- **Day 002 进行中（未完成）**：诊断 D1～D3 已记录并纠正位值/求和错误，等待小检查 → LESSON 交互 → LAB 002/练习 → 核心考核 C1～C4 → 归档。`CS-BIN-001/002` 仍为 `L0`，不能因课程已开始或诊断已做就标记 `COMPLETED`。
 - **2026-12-30 间隔复习（CS-ARCH-001，+3 天，P1，约 5 分钟）**：
   1. `ERR-005` 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、`fflush`、正常退出）、异常退出不保证 stdio 清理、`fflush` 与 `fsync` 区别。
   2. `ERR-006`：修改源码后直接确认重新编译（重编并检查二进制/时间戳、立即运行同一路径）与运行期观察证据；结果不符预期时不能直接下结论。
@@ -85,16 +86,16 @@
 
 ## 8. 当前阻塞问题
 
-- 学习阻塞：无。Day 002 等待学习者开始诊断/交互学习；2026-12-30 间隔复习为计划内复习，不是阻塞。
+- 学习阻塞：无。Day 002 已开始，等待学习者完成位置记数制小检查后继续；2026-12-30 间隔复习为计划内复习，不是阻塞。
 - 非学习/环境：macOS 26.5.2 arm64（Apple Silicon），Apple clang 21.0.0（`clang-2100.1.1.101`，Target `arm64-apple-darwin25.5.0`）；未安装新软件、未用 `sudo`、未修改系统配置。
 - Git：若归档 Push 失败，保留本地 Commit、如实记录原因与人工步骤，不强制推送、不改回 HTTPS。
 
 ## 9. 下一步行动（按顺序）
 
 1. 读取 [AGENTS.md](../AGENTS.md)、`state/CURRENT_STATE.json`、`state/HANDOFF.md`、[Day 002 README](../daily/month-01/day-002/README.md)、[NOTES A1](../daily/month-01/day-002/NOTES.md)、[ASSESSMENT 第 2 节](../daily/month-01/day-002/ASSESSMENT.md)（按需，不全仓扫描）。
-2. 确认 `python3 tools/northfield.py review`（今日 2026-12-27 到期 0，下次 2026-12-30），说明恢复位置：“Day 001 已完成，`CS-ARCH-001` 为 L2 首次巩固期；2026-12-27 短间隔复测整体通过；今日无到期复习；现在开始 Day 002《二进制、十六进制与数据表示》。”
-3. 开始 Day 002 交互式教学：先让学习者回答 ASSESSMENT D1～D3 并填写 NOTES A1 预测（允许“不知道”，不计失败）；按 LESSON 分节推进，关键节点暂停提问；引导学习者亲自在 `code/learner/` 执行 LAB 002、完成练习与核心考核；**一次只推进适当内容，不在聊天窗口一次倾倒整课**。
-4. Day 002 学习过程中/结束时，按真实证据更新 `CURRENT_STATE.json`（`IN_PROGRESS`/`PAUSED`/`PENDING_ASSESSMENT`/`COMPLETED`）、`SESSION_LOG S-004`、`NOTES`、`LAB`、`ASSESSMENT`、`SUMMARY`、`README`、当前知识文件与 `REVIEW_QUEUE`（仅在真实考核后新增复习排程）；如实报告 Commit/Push 结果。
+2. 确认 `python3 tools/northfield.py review`（2026-12-28 到期 0，下次 2026-12-30），说明恢复位置：“Day 001 已完成，`CS-ARCH-001` 为 L2 首次巩固期；Day 002 已于 2026-12-28 开始（IN_PROGRESS，S-005），诊断 D1～D3 已记录并纠正位值/求和错误，等待位置记数制小检查；今日无到期复习。”
+3. 继续 Day 002 交互式教学：等待并核对位置记数制小检查 → 按 LESSON 分节推进，关键节点暂停提问；引导学习者亲自在 `code/learner/` 执行 LAB 002、完成练习与核心考核；**一次只推进适当内容，不在聊天窗口一次倾倒整课**。
+4. Day 002 学习过程中/结束时，按真实证据更新 `CURRENT_STATE.json`（`IN_PROGRESS`/`PAUSED`/`PENDING_ASSESSMENT`/`COMPLETED`）、`SESSION_LOG S-005`、`NOTES`、`LAB`、`ASSESSMENT`、`SUMMARY`、`README`、当前知识文件与 `REVIEW_QUEUE`（仅在真实考核后新增复习排程）；如实报告 Commit/Push 结果。
 5. 2026-12-30 先做 `CS-ARCH-001` 间隔复习（+3 天，P1），逐题记录真实回答与提示等级；通过后更新 QUEUE/知识文件（`lastReviewed`/`nextReview`，必要时等级）/WEAKNESSES/MISTAKES/CURRENT_STATE 与 SESSION_LOG；若再错则继续短间隔并保留原误区。
 6. 每次会话结束按规范运行 `python3 tools/northfield.py check`、检查 diff/敏感信息、只显式暂存相关文件、提交并尝试 Push，如实汇报结果（不写 Hash 到已提交文件、不强制推送）。
 
@@ -104,10 +105,10 @@
 | --- | --- |
 | [AGENTS.md](../AGENTS.md) | 执行规范、提示分级、证据与 Git 规则 |
 | [MASTER_PROMPT.md](../MASTER_PROMPT.md) | 完整主控规范（规则冲突时的最高依据） |
-| [state/CURRENT_STATE.json](CURRENT_STATE.json) | 运行时权威状态（`day-002`、`READY`、`S-004`、`completedDays=["day-001"]`、总时长下限 120、`nextReviewItems` 2026-12-30） |
+| [state/CURRENT_STATE.json](CURRENT_STATE.json) | 运行时权威状态（`day-002`、`IN_PROGRESS`、`S-005`、`lastStudyDate=2026-12-28`、`completedDays=["day-001"]`、总时长下限 120、`nextReviewItems` 2026-12-30） |
 | [state/HANDOFF.md](HANDOFF.md) | 本交接入口 |
-| [state/SESSION_LOG.md](SESSION_LOG.md) | 会话日志（S-000 初始化；S-001 Day 001；S-002 首次间隔复习；S-003 短间隔复测；S-004 Day 002 准备/进行中） |
-| [daily/INDEX.md](../daily/INDEX.md) | 每日课程索引（Day 001 `COMPLETED`；Day 002 `READY`；Day 003～030 `PLANNED`） |
+| [state/SESSION_LOG.md](SESSION_LOG.md) | 会话日志（S-000 初始化；S-001 Day 001；S-002 首次间隔复习；S-003 短间隔复测；S-004 Day 002 准备；S-005 Day 002 诊断/交互进行中） |
+| [daily/INDEX.md](../daily/INDEX.md) | 每日课程索引（Day 001 `COMPLETED`；Day 002 `IN_PROGRESS`；Day 003～030 `PLANNED`） |
 | [Day 002 README](../daily/month-01/day-002/README.md) / [LESSON](../daily/month-01/day-002/LESSON.md) / [LAB](../daily/month-01/day-002/LAB.md) / [EXERCISES](../daily/month-01/day-002/EXERCISES.md) / [NOTES](../daily/month-01/day-002/NOTES.md) / [ASSESSMENT](../daily/month-01/day-002/ASSESSMENT.md) / [SUMMARY](../daily/month-01/day-002/SUMMARY.md) | Day 002 完整课程、实验、诊断/考核与待填记录 |
 | [knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md](../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md) / [CS-BIN-002-bits-bytes-data-representation.md](../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md) | Day 002 知识点核心内容、常见误区与初始 L0 证据记录 |
 | [profile/PROGRESS.md](../profile/PROGRESS.md) / [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md) | 进度与复习状态 |
@@ -116,7 +117,7 @@
 
 ## 11. 给下一个 Agent 的提醒
 
-- 这是一个长期成长计划，不是“尽快生成完的文档工程”。Day 002 材料已准备，但学习者尚未开始；不要为了显得有进展而批量生成 Day 003～030 详细课程；一次只推进适当内容并等待学习者作答。
+- 这是一个长期成长计划，不是“尽快生成完的文档工程”。Day 002 已开始（`IN_PROGRESS`），诊断已记录、核心内容与考核尚未完成；不要为了显得有进展而批量生成 Day 003～030 详细课程；一次只推进适当内容并等待学习者作答。
 - 保持中文讲解；重要技术术语首次出现附英文；先让学习者独立尝试/作答（提示按 Level 1～6 分级记录），不代答核心题、不覆盖学习者原始记录或独立实现。
 - 如果发现状态文件不一致：以真实学习日记录、`SESSION_LOG.md` 与 Git 历史核对；不得擅自覆盖真实学习成果或更改稳定学习日编号。
 - 任何 Push 失败都如实记录并保留本地成果；不执行 `git push --force`、`git reset --hard`、`git clean -fd`，不提交构建产物/密钥/私有资料；只显式暂存本次相关文件。

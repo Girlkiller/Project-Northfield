@@ -2,9 +2,9 @@
 
 > 学习日编号：Day 002（`day-002`，全局第 2 个学习日）｜ 所属阶段：阶段一：计算机底层基础 ｜ 所属月份：`month-01`
 >
-> 计划学习日期：待定（弹性学习日，按实际开始记录）｜ 实际学习日期：待填写 ｜ 当前状态：`READY`
+> 计划学习日期：待定（弹性学习日，按实际开始记录）｜ 实际学习日期：2026-12-28 开始（未精确计时）｜ 当前状态：`IN_PROGRESS`
 >
-> **课程已准备**：本学习日材料已完整生成，**学习者尚未开始**。`READY` 只表示课程已准备；只有真实完成学习、实验与必要考核后才可标记 `COMPLETED`。本页与 [NOTES.md](NOTES.md)、[ASSESSMENT.md](ASSESSMENT.md)、[SUMMARY.md](SUMMARY.md) 中的学习者结果区当前均为空白/待填写，不预填学习成果、耗时或掌握等级。
+> **学习者已开始**：课程材料已完整准备；学习者于 2026-12-28 完成诊断题 D1～D3（原话见 [ASSESSMENT.md](ASSESSMENT.md) 第 3 节与 [NOTES.md](NOTES.md) A1），目前正在交互学习中。只有真实完成学习、实验与必要考核后才可标记 `COMPLETED`；实验输出、核心题答案、耗时与掌握等级不在真实发生前预填。
 
 ## 1. 课程标题
 
@@ -49,7 +49,7 @@
 
 ## 6. 任务清单
 
-- [ ] **任务 1｜定向与前置检查**：阅读本节；回答 [ASSESSMENT.md](ASSESSMENT.md) 诊断题 D1～D3（不计分/允许不知道）；完成 [NOTES.md](NOTES.md) A1 学习前预测。
+- [ ] **任务 1｜定向与前置检查**：阅读本节；回答 [ASSESSMENT.md](ASSESSMENT.md) 诊断题 D1～D3（已于 2026-12-28 完成，不计分/允许不知道）；完成 [NOTES.md](NOTES.md) A1 学习前预测（`sizeof(int)` 预测已记录，其余待补）。
 - [ ] **任务 2｜交互学习**：按导师节奏学习 [LESSON.md](LESSON.md)，在每个关键节点暂停并用自己的话回答检查点；记录 A2 解释与 A4 疑问。
 - [ ] **任务 3｜LAB 002**：在 `code/learner/` 复制、修改、编译、运行 `inspect_sizes.c`；先预测再观察，把真实命令与输出记入 [NOTES.md](NOTES.md) A3 与 [LAB.md](LAB.md) 第 7 节；完成 LAB 分析题 Q1～Q5。
 - [ ] **任务 4｜课内练习与编程/Debug**：完成 [EXERCISES.md](EXERCISES.md) 课内必做部分；独立创建 `code/learner/hex_table.c`；分析并可选修正 `debug_fmt.c`；记录真实输出与任何错误/修正。
@@ -87,7 +87,7 @@
 
 ## 9. 下一步与相关链接
 
-- **当前状态**：`READY`（课程已准备，学习者尚未开始）。下一步：从 [ASSESSMENT.md](ASSESSMENT.md) 诊断题 D1～D3 与 [NOTES.md](NOTES.md) A1 预测开始，按导师节奏交互学习 [LESSON.md](LESSON.md)。
+- **当前状态**：`IN_PROGRESS`（2026-12-28 学习者已开始；诊断 D1～D3 已记录，位值方向与 8 位全 1 求和错误已纠正，等待小检查后继续）。下一步：完成位置记数制检查题，按导师节奏交互学习 [LESSON.md](LESSON.md)，再进入 LAB 002、练习与核心考核。
 - **后续学习日（仅计划，尚未生成）**：Day 003《有符号整数与补码》（`CS-BIN-003`）— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**待 Day 002 按真实进度完成后再准备，不提前生成 Day 003～030。**
 - **间隔复习**：Day 001 的 `CS-ARCH-001` 当前无到期复习（今日 2026-12-27）；下次复习 **2026-12-30**（P1，+3 天，重点 `ERR-005`/`ERR-006`/`WK-005`，详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md)）。Day 002 完成并考核后，再按真实日期登记 `CS-BIN-001`/`CS-BIN-002` 的复习排程；现在不预填。
 - **知识库**：[CS-BIN-001 二进制与十六进制](../../../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`L0`，未评估）｜ [CS-BIN-002 位、字节与数据表示](../../../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（`L0`，未评估）｜ [知识库索引](../../../knowledge/INDEX.md)
