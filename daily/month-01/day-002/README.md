@@ -87,7 +87,7 @@
 
 ## 9. 下一步与相关链接
 
-- **当前状态**：`IN_PROGRESS`（2026-12-28 学习者已开始；诊断 D1～D3 已记录，位值方向与 8 位全 1 求和错误已纠正，等待小检查后继续）。下一步：完成位置记数制检查题，按导师节奏交互学习 [LESSON.md](LESSON.md)，再进入 LAB 002、练习与核心考核。
+- **当前状态**：`IN_PROGRESS`（2026-12-28 学习者已开始；诊断 D1～D3 已记录；后续位置记数制小检查中 Q1 `0x2A` 位值方向错误再次出现，正在用位值表补强，Q2 正确，Q3 核心区分正确但措辞需精确）。下一步：重做 `0x2A`、`0x3B`、`0x101` 的位值展开并复测；再按导师节奏继续 [LESSON.md](LESSON.md)、LAB 002、练习与核心考核。
 - **后续学习日（仅计划，尚未生成）**：Day 003《有符号整数与补码》（`CS-BIN-003`）— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**待 Day 002 按真实进度完成后再准备，不提前生成 Day 003～030。**
 - **间隔复习**：Day 001 的 `CS-ARCH-001` 当前无到期复习（今日 2026-12-27）；下次复习 **2026-12-30**（P1，+3 天，重点 `ERR-005`/`ERR-006`/`WK-005`，详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md)）。Day 002 完成并考核后，再按真实日期登记 `CS-BIN-001`/`CS-BIN-002` 的复习排程；现在不预填。
 - **知识库**：[CS-BIN-001 二进制与十六进制](../../../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`L0`，未评估）｜ [CS-BIN-002 位、字节与数据表示](../../../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（`L0`，未评估）｜ [知识库索引](../../../knowledge/INDEX.md)
