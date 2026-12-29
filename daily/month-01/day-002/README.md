@@ -87,7 +87,7 @@
 
 ## 9. 下一步与相关链接
 
-- **当前状态**：`IN_PROGRESS`（2026-12-28 开始；2026-12-29 位值复测 `0x2A=42`、`0x3B=59`、`0x101=257` 正确，为 1/2 连续正确；十进制→二进制练习中 Q2 `10110100₂=180` 正确，Q1 把 45 转换抄成前例 13 的 `00001101` 且漏除步，Q3 已讲解，待重做 45 并解释余数倒序读取）。下一步：完成十进制→二进制订正与位权解释，再学十六进制 4 位分组、LAB 002、练习与核心考核。
+- **当前状态**：`IN_PROGRESS`（2026-12-28 开始；2026-12-29 位值复测 `0x2A=42`、`0x3B=59`、`0x101=257` 正确，为 1/2 连续正确；十进制→二进制订正后复测 `45 = 00101101₂`、六步余数与位权验证全部正确，进入二进制↔十六进制 4 位分组）。下一步：完成 4 位分组转换练习，再学 bit/byte/word、无符号范围与位模式解释，随后 LAB 002、练习与核心考核。
 - **后续学习日（仅计划，尚未生成）**：Day 003《有符号整数与补码》（`CS-BIN-003`）— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**待 Day 002 按真实进度完成后再准备，不提前生成 Day 003～030。**
 - **间隔复习**：Day 001 的 `CS-ARCH-001` 当前无到期复习（今日 2026-12-27）；下次复习 **2026-12-30**（P1，+3 天，重点 `ERR-005`/`ERR-006`/`WK-005`，详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md)）。Day 002 完成并考核后，再按真实日期登记 `CS-BIN-001`/`CS-BIN-002` 的复习排程；现在不预填。
 - **知识库**：[CS-BIN-001 二进制与十六进制](../../../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`L0`，未评估）｜ [CS-BIN-002 位、字节与数据表示](../../../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（`L0`，未评估）｜ [知识库索引](../../../knowledge/INDEX.md)
