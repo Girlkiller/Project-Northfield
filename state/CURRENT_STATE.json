@@ -8,14 +8,14 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-002-binary-hex-practice-correction",
+  "currentStep": "day-002-bit-byte-word-ranges",
   "lastStudyDate": "2026-12-29",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
-    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值与十进制→二进制订正复测通过；4 位分组练习 Q1 正确，Q2 0x5C 二进制正确但十进制求和误算 94（应 92），Q3 位数结论正确但理由需精确；待订正 0x5C、完成 101101₂ 分组示例与位权对齐解释；继续 bit/byte/word、LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
+    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值、十进制→二进制与二进制↔十六进制 4 位分组均已订正复测通过；现进入 bit/byte/word、n 位无符号范围与位模式解释，随后 LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
     "2026-12-30 间隔复习 CS-ARCH-001（+3 天，P1，约 5 分钟）：ERR-005 第二次连续独立正确（输出全缓冲刷新条件、fflush/fsync、异常退出）；ERR-006 直接确认重新编译（检查时间戳/二进制并立即运行同一路径）与运行期观察；WK-005 证据清单/性能数量级；Q1–Q4 轻量变式",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
@@ -34,7 +34,7 @@
       "focus": "ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
     }
   ],
-  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：先让学习者订正 4 位分组练习——重算 0x5C 十进制（二进制 01011100 的位权求和应为 92，不是 94；用 5×16+12 交叉验证），把 6 位 101101₂ 从右分组并在左侧补 0 转十六进制（检验右补 0 会改变数值），用位权 16^0/16^1=2^4 精确复述从右分组原因；通过后进入 bit/byte/word、无符号范围与位模式解释，再完成 LAB 002（code/learner 亲自运行 inspect_sizes.c）、练习与核心考核；只记录真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并再安排一次独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：讲解并检查 bit/byte/word、n 位无符号范围（2^n 种模式、最大 2^n−1）与位模式/解释；随后让学习者在 code/learner 亲自执行 LAB 002（inspect_sizes.c 先预测再运行，记录真实输出）、完成 EXERCISES 与核心考核 C1～C4；只记录真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并再安排一次独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
@@ -43,5 +43,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-29T21:34:15+08:00"
+  "lastUpdatedAt": "2026-12-29T22:03:44+08:00"
 }
