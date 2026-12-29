@@ -8,14 +8,14 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-002-bit-byte-word-ranges",
+  "currentStep": "day-002-bit-byte-word-check-correction",
   "lastStudyDate": "2026-12-29",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
-    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值、十进制→二进制与二进制↔十六进制 4 位分组均已订正复测通过；现进入 bit/byte/word、n 位无符号范围与位模式解释，随后 LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
+    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值、十进制→二进制与二进制↔十六进制 4 位分组均已订正复测通过；bit/byte/word 与无符号范围小检查 Q1 正确，Q2 `2^16−1` 误算 8191（应 65535，`0xFFFF` 正确），Q3 把 64 位说成“寄存器字节宽度”（应通用寄存器/字长 64 位），Q4 误用 `sizeof(char)` 查每字节位数（应用 `CHAR_BIT`），登记 ERR-009/WK-007 待订正复测；随后学习位模式与解释、LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
     "2026-12-30 间隔复习 CS-ARCH-001（+3 天，P1，约 5 分钟）：ERR-005 第二次连续独立正确（输出全缓冲刷新条件、fflush/fsync、异常退出）；ERR-006 直接确认重新编译（检查时间戳/二进制并立即运行同一路径）与运行期观察；WK-005 证据清单/性能数量级；Q1–Q4 轻量变式",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
@@ -23,7 +23,8 @@
   "weakKnowledgePoints": [
     "WK-004 CS-ARCH-001 故障/性能分层与输出缓冲刷新、验证流程（IN_REVIEW；ERR-005 REVIEW 1/2 连续正确、ERR-006 REVIEW；2026-12-30 再验证）",
     "WK-005 CS-ARCH-001 故障证据清单与性能数量级等非关键细节（IN_REVIEW；ERR-007 已 RESOLVED；后续课程与复习继续观察）",
-    "WK-006 CS-BIN-001 位置记数制/十六进制位值与权重（IN_REVIEW；ERR-008 于 2026-12-29 第一次独立变式复测正确，1/2 连续正确；待再次独立复测确认）"
+    "WK-006 CS-BIN-001 位置记数制/十六进制位值与权重（IN_REVIEW；ERR-008 于 2026-12-29 第一次独立变式复测正确，1/2 连续正确；待再次独立复测确认）",
+    "WK-007 CS-BIN-002 位/字节/字长、无符号范围与 CHAR_BIT（IN_REVIEW；ERR-009 2026-12-29 已订正，待复测）"
   ],
   "nextReviewItems": [
     {
@@ -34,7 +35,7 @@
       "focus": "ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
     }
   ],
-  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：讲解并检查 bit/byte/word、n 位无符号范围（2^n 种模式、最大 2^n−1）与位模式/解释；随后让学习者在 code/learner 亲自执行 LAB 002（inspect_sizes.c 先预测再运行，记录真实输出）、完成 EXERCISES 与核心考核 C1～C4；只记录真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并再安排一次独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：先让学习者订正 bit/byte/word 与无符号范围小检查——重算 `2^16−1=65535` 并用 `0xFFFF` 展开验证；用“位/字节”准确说明 64 位机器的 64 指通用寄存器/字长 64 位；写出用 `sizeof(type)` 查 C 字节数、用 `<limits.h>` 的 `CHAR_BIT` 查每字节位数（位数 = `sizeof(type)×CHAR_BIT`）；通过后学习位模式/前导零/解释，再完成 LAB 002（code/learner 亲自运行 inspect_sizes.c）、练习与核心考核 C1～C4；只记录真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并安排独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
@@ -43,5 +44,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-29T22:03:44+08:00"
+  "lastUpdatedAt": "2026-12-29T22:34:34+08:00"
 }
