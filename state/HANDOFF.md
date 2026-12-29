@@ -1,8 +1,8 @@
 # 会话交接（HANDOFF）
 
-> 最近更新：2026-12-29（Day 002 位值、十进制→二进制、4 位分组均已订正通过；bit/byte/word 与无符号范围小检查暴露错误 ERR-009/WK-007，待订正）｜ 交接对象：任何接管本项目的 AI 工具与未来的自己
+> 最近更新：2026-12-29（Day 002 位值、十进制→二进制、4 位分组均已订正通过；bit/byte/word 与无符号范围小检查订正复测通过，ERR-009/WK-007 第一次独立复测正确；进入位模式与解释）｜ 交接对象：任何接管本项目的 AI 工具与未来的自己
 >
-> **一句话恢复**：**Day 001 已完成并归档**（2026-12-21；`CS-ARCH-001` 判定 **L2** 首次巩固期），首次间隔复习（2026-12-23～26）与 2026-12-27 短间隔复测均已完成；**下次复习 2026-12-30**（+3 天，P1，重点 `ERR-005`/`ERR-006`/`WK-005`）。**Day 002《二进制、十六进制与数据表示》进行中（`IN_PROGRESS`，S-006）**：2026-12-28 诊断 D1～D3 与小检查暴露位值错误（ERR-008/WK-006，2026-12-29 第一次独立复测正确，1/2 连续正确）；2026-12-29 位值、十进制→二进制与二进制↔十六进制 4 位分组均已订正复测通过；bit/byte/word 小检查 Q2 `2^16−1` 误算 8191（应 65535）、Q3 将 64 位说成“寄存器字节宽度”、Q4 误用 `sizeof(char)` 查每字节位数（应用 `CHAR_BIT`），已登记 ERR-009/WK-007，等待学习者订正复测。对应 `CS-BIN-001`、`CS-BIN-002` 仍为 `L0`、尚无核心评估证据；LAB、练习与核心考核均未完成。**不要重新初始化、不要重新生成 Day 001、不要更改编号、不要覆盖历史记录、不要虚报 Day 002 已通过/已完成、不要提前批量生成 Day 003～030。**
+> **一句话恢复**：**Day 001 已完成并归档**（2026-12-21；`CS-ARCH-001` 判定 **L2** 首次巩固期），首次间隔复习（2026-12-23～26）与 2026-12-27 短间隔复测均已完成；**下次复习 2026-12-30**（+3 天，P1，重点 `ERR-005`/`ERR-006`/`WK-005`）。**Day 002《二进制、十六进制与数据表示》进行中（`IN_PROGRESS`，S-006）**：2026-12-28 诊断 D1～D3 与小检查暴露位值错误（ERR-008/WK-006，2026-12-29 第一次独立复测正确，1/2 连续正确）；2026-12-29 位值、十进制→二进制、二进制↔十六进制 4 位分组均已订正复测通过；bit/byte/word 小检查经订正后复测通过（`2^16=65536`、最大值 `65535` 并用 `0xFFFF` 验证；64 位指通用寄存器/字长 64 位=8 字节；`sizeof(type)` 查字节数、`CHAR_BIT` 查每字节位数），ERR-009/WK-007 第一次独立复测正确（1/2 连续正确）。现进入位模式、前导零、存储宽度与解释（`0x41`=65=`'A'`）。对应 `CS-BIN-001`、`CS-BIN-002` 仍为 `L0`、尚无核心评估证据；LAB、练习与核心考核均未完成。**不要重新初始化、不要重新生成 Day 001、不要更改编号、不要覆盖历史记录、不要虚报 Day 002 已通过/已完成、不要提前批量生成 Day 003～030。**
 
 ## 1. 当前位置
 
@@ -13,7 +13,7 @@
 | 当前主题 / 知识点 | 二进制、十六进制与数据表示 / `CS-BIN-001 二进制与十六进制`、`CS-BIN-002 位、字节与数据表示`（两知识文件均 `status: prepared`、`mastery: L0`、`masteryEvidence: none`） |
 | 最近完成学习日 | `day-001` — [Day 001 README](../daily/month-01/day-001/README.md)（`COMPLETED`，2026-12-21 归档；`CS-ARCH-001` **L2** 首次巩固期） |
 | 当前状态 | `IN_PROGRESS`（Day 002 于 2026-12-28 开始、2026-12-29 继续；`completedDays=["day-001"]`；`totalStudyMinutes=120` 为 Day 001 自报“两个多小时”的保守下限，Day 002 实际学习耗时未精确计时、暂不增加；`CS-BIN-001/002` 仍未评估 L0；ERR-008/WK-006 登记跟踪） |
-| 当前会话 / 步骤 | `S-006`；`currentStep=day-002-bit-byte-word-check-correction` |
+| 当前会话 / 步骤 | `S-006`；`currentStep=day-002-bit-pattern-interpretation` |
 | 当前日进度 | `coursePrepared=true`；`learnerStarted=true`；`labExecuted=false`；`learnerCompleted=false`；`assessmentPassed=false` |
 | 复习队列 | `CS-ARCH-001` 状态 `待复习`、L2、最近复习 2026-12-27、下次复习 **2026-12-30**（+3 天，P1）、连续正确 1、遗忘/错误次数 1（见 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）；2026-12-29 到期 0（下次 2026-12-30） |
 | 下一学习日 | Day 003《有符号整数与补码》（`CS-BIN-003`）**仅计划，尚未生成**；待 Day 002 按真实进度完成后再准备 |
@@ -35,7 +35,7 @@
   - [CS-BIN-001 二进制与十六进制](../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`prepared`、`L0`、`masteryEvidence: none`）。
   - [CS-BIN-002 位、字节与数据表示](../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（同上）。
 - 已同步 [daily/INDEX.md](../daily/INDEX.md)、[knowledge/INDEX.md](../knowledge/INDEX.md)、[领域入口](../knowledge/computer-architecture/README.md)、[PROGRESS.md](../profile/PROGRESS.md)、[CURRENT_STATE.json](CURRENT_STATE.json)、[SESSION_LOG.md](SESSION_LOG.md) S-004/S-005 等；未生成 Day 003～030。
-- **2026-12-29 学习进展**：位置记数制复测（`0x2A=42`、`0x3B=59`、`0x101=257`，第一次独立正确，ERR-008 仍 `REVIEW`）、十进制→二进制订正复测（`45=00101101₂`）、二进制↔十六进制 4 位分组订正复测（`0x5C=92`、`101101₂=0x2D=45`）均通过；bit/byte/word 与无符号范围小检查 Q1 正确，Q2 `2^16−1` 误算 8191（应 65535，`0xFFFF` 正确）、Q3 “64 位=寄存器字节宽度”错误（应通用寄存器/字长 64 位；`int` 不一定 8 字节正确）、Q4 `sizeof(char)` 查每字节位数错误（应用 `CHAR_BIT`），已登记 ERR-009/WK-007，待订正复测。
+- **2026-12-29 学习进展**：位置记数制复测（`0x2A=42`、`0x3B=59`、`0x101=257`，第一次独立正确，ERR-008 仍 `REVIEW`）、十进制→二进制订正复测（`45=00101101₂`）、二进制↔十六进制 4 位分组订正复测（`0x5C=92`、`101101₂=0x2D=45`）均通过；bit/byte/word 与无符号范围小检查经订正后复测通过（`2^16 = 1024×8×8 = 65536`、最大值 `65535` 并用 `0xFFFF` 验证；64 位指寄存器宽度/字长=8 字节；`sizeof(char)` 是 char 占用字节数、每字节位数是 `CHAR_BIT`、类型字节数是 `sizeof(type)`），ERR-009/WK-007 第一次独立复测正确（1/2 连续正确，仍 `REVIEW`/`IN_REVIEW`）。
 - **注意**：[NOTES.md](../daily/month-01/day-002/NOTES.md) A3 实验输出、A2 自我解释、ASSESSMENT 核心题 C1～C4、SUMMARY 结果区、LAB 第 7 节当前仍为空/待填；不要误认为已经完成实验、全部学会或已有核心评估证据。
 
 ## 3. Day 001 已完成与复习状态摘要（历史真实证据）
@@ -63,7 +63,7 @@
 
 ## 5. 未完成内容 / 待办（非阻塞）
 
-- **Day 002 进行中（未完成）**：位值、十进制→二进制、4 位分组已订正通过；bit/byte/word 小检查待订正复测（ERR-009/WK-007）→ 位模式/前导零/解释 → LAB 002/练习 → 核心考核 C1～C4 → 归档。`CS-BIN-001/002` 仍为 `L0`，不能因课程已开始或已做非核心小检查就标记 `COMPLETED`；ERR-008/WK-006 仍需第二次独立复测。
+- **Day 002 进行中（未完成）**：位值、十进制→二进制、4 位分组已订正通过；bit/byte/word 小检查订正复测通过（ERR-009/WK-007 第一次正确，1/2）→ 位模式/前导零/解释 → LAB 002/练习 → 核心考核 C1～C4 → 归档。`CS-BIN-001/002` 仍为 `L0`，不能因课程已开始或已做非核心小检查就标记 `COMPLETED`；ERR-008/WK-006 与 ERR-009/WK-007 仍需第二次独立复测。
 - **2026-12-30 间隔复习（CS-ARCH-001，+3 天，P1，约 5 分钟）**：
   1. `ERR-005` 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、`fflush`、正常退出）、异常退出不保证 stdio 清理、`fflush` 与 `fsync` 区别。
   2. `ERR-006`：修改源码后直接确认重新编译（重编并检查二进制/时间戳、立即运行同一路径）与运行期观察证据；结果不符预期时不能直接下结论。
@@ -87,7 +87,7 @@
 
 ## 8. 当前阻塞问题
 
-- 学习阻塞：无。Day 002 进行中，等待学习者订正 bit/byte/word 小检查（ERR-009/WK-007）后继续；2026-12-30 间隔复习为计划内复习，不是阻塞。
+- 学习阻塞：无。Day 002 进行中，位模式/前导零/解释待学习，随后 LAB 002 与核心考核；2026-12-30 间隔复习为计划内复习，不是阻塞。
 - 非学习/环境：macOS 26.5.2 arm64（Apple Silicon），Apple clang 21.0.0（`clang-2100.1.1.101`，Target `arm64-apple-darwin25.5.0`）；未安装新软件、未用 `sudo`、未修改系统配置。
 - Git：若归档 Push 失败，保留本地 Commit、如实记录原因与人工步骤，不强制推送、不改回 HTTPS。
 
@@ -95,7 +95,7 @@
 
 1. 读取 [AGENTS.md](../AGENTS.md)、`state/CURRENT_STATE.json`、`state/HANDOFF.md`、[Day 002 README](../daily/month-01/day-002/README.md)、[NOTES A1](../daily/month-01/day-002/NOTES.md)、[ASSESSMENT 第 2 节](../daily/month-01/day-002/ASSESSMENT.md)（按需，不全仓扫描）。
 2. 确认 `python3 tools/northfield.py review`（2026-12-29 到期 0，下次 2026-12-30），说明恢复位置：“Day 001 已完成，`CS-ARCH-001` 为 L2 首次巩固期；Day 002 进行中（IN_PROGRESS，S-006），位值、十进制→二进制、4 位分组已订正通过；bit/byte/word 小检查已作答并记录，等待订正复测；今日无到期复习。”
-3. 继续 Day 002 交互式教学：核对 bit/byte/word 订正复测（`2^16−1=65535`、64 位为字长/通用寄存器 64 位、`sizeof` 与 `CHAR_BIT`）→ 位模式/前导零/解释 → 引导学习者亲自在 `code/learner/` 执行 LAB 002、完成练习与核心考核；**一次只推进适当内容，不在聊天窗口一次倾倒整课**。
+3. 继续 Day 002 交互式教学：讲解位模式/前导零/存储宽度与解释（`0x41`=65=`'A'`、类型/编码/上下文）并暂停检查 → 引导学习者亲自在 `code/learner/` 执行 LAB 002、完成练习与核心考核；**一次只推进适当内容，不在聊天窗口一次倾倒整课**。
 4. Day 002 学习过程中/结束时，按真实证据更新 `CURRENT_STATE.json`（`IN_PROGRESS`/`PAUSED`/`PENDING_ASSESSMENT`/`COMPLETED`）、`SESSION_LOG S-006`、`NOTES`、`LAB`、`ASSESSMENT`、`SUMMARY`、`README`、当前知识文件与 `REVIEW_QUEUE`（仅在真实考核后新增复习排程）；如实报告 Commit/Push 结果。
 5. 2026-12-30 先做 `CS-ARCH-001` 间隔复习（+3 天，P1），逐题记录真实回答与提示等级；通过后更新 QUEUE/知识文件（`lastReviewed`/`nextReview`，必要时等级）/WEAKNESSES/MISTAKES/CURRENT_STATE 与 SESSION_LOG；若再错则继续短间隔并保留原误区。
 6. 每次会话结束按规范运行 `python3 tools/northfield.py check`、检查 diff/敏感信息、只显式暂存相关文件、提交并尝试 Push，如实汇报结果（不写 Hash 到已提交文件、不强制推送）。
