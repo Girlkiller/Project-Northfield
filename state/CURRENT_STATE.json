@@ -8,14 +8,14 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-002-positional-value-retest-passed-decimal-to-binary",
+  "currentStep": "day-002-decimal-to-binary-practice-needs-correction",
   "lastStudyDate": "2026-12-29",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
-    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值错误经第二次纠正后第一次独立变式复测通过（0x2A=42、0x3B=59、0x101=257），ERR-008 仍 REVIEW（1/2 连续正确）、WK-006 仍 IN_REVIEW；继续位置记数制与十进制→二进制练习、4 位分组、LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120，待真实学习时长确认后再更新",
+    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29 继续，未计时）：位值复测通过（第一次，ERR-008/WK-006 仍跟踪）；十进制→二进制练习中 Q2 正确、Q1 把 45 误写成前例 13 的 00001101 且漏除步，Q3 已讲解，待重做 45 并解释余数倒序；继续 4 位分组、LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
     "2026-12-30 间隔复习 CS-ARCH-001（+3 天，P1，约 5 分钟）：ERR-005 第二次连续独立正确（输出全缓冲刷新条件、fflush/fsync、异常退出）；ERR-006 直接确认重新编译（检查时间戳/二进制并立即运行同一路径）与运行期观察；WK-005 证据清单/性能数量级；Q1–Q4 轻量变式",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
@@ -34,7 +34,7 @@
       "focus": "ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
     }
   ],
-  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：已通过位值第一次复测，下一步学习位置记数制通用公式与十进制→二进制（除 2 取余）并完成小练习（如 45→8 位二进制并验证）；之后按 LESSON 分节推进十六进制 4 位分组、bit/byte/word、无符号范围与位模式解释，再完成 LAB 002（code/learner 亲自运行 inspect_sizes.c）、练习与核心考核；只记录学习者真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并再安排一次独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "继续 Day 002《二进制、十六进制与数据表示》交互式学习：先让学习者订正十进制→二进制练习（完整写出 45÷2 的全部步骤，不跳步；从下往上读余数并补为 8 位，使用位权求和验证），并用自己的话复述“第 k 个余数对应 2^(k−1) 位，所以倒序读”；确认后进入十六进制 4 位分组、bit/byte/word、无符号范围与位模式解释，再完成 LAB 002（code/learner 亲自运行 inspect_sizes.c）、练习与核心考核；只记录真实回答与输出，不代答、不预填。2026-12-30 做 CS-ARCH-001 间隔复习（重点 ERR-005、ERR-006、WK-005），并再安排一次独立位值复测确认 ERR-008/WK-006。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
@@ -43,5 +43,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-29T10:50:09+08:00"
+  "lastUpdatedAt": "2026-12-29T12:22:12+08:00"
 }
