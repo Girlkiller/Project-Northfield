@@ -87,7 +87,7 @@
 
 ## 9. 下一步与相关链接
 
-- **当前状态**：`IN_PROGRESS`（2026-12-28 开始，2026-12-29 继续，2026-12-31 继续；位值、十进制→二进制、4 位分组与 bit/byte/word 小检查均已订正复测通过。2026-12-31 位模式/前导零/显示宽度小检查：Q1 除法与 16 位二进制正确但十六进制写成 `0x00AC`（应 `0x00AD`）；Q2 输出多写 `0x` 前缀且误称 `%04X`/`%08X` 改变数值或存储宽度（三者均只改变显示宽度）；Q3 解释方向正确。已登记 ERR-010/WK-008 待订正；`CS-ARCH-001` 复习已逾期（原定 2026-12-30））。下一步：先做 `CS-ARCH-001` 逾期复习并订正本小检查，再进入 LAB 002（`inspect_sizes.c` 亲自运行）、练习与核心考核。
+- **当前状态**：`IN_PROGRESS`（2026-12-28 开始，2026-12-29/12-31 继续；位值、十进制→二进制、4 位分组与 bit/byte/word 小检查均已订正复测通过；2026-12-31 位模式/前导零/显示宽度小检查也已订正复测通过：`173=0x00AD`、`%X/%04X/%08X` 输出 `AF`/`00AF`/`000000AF` 且不改变数值或存储宽度、存储宽度由类型决定而显示宽度由格式说明符决定；ERR-010/WK-008 第一次独立复测正确，1/2 连续正确）。`CS-ARCH-001` 间隔复习已逾期 1 天（原定 2026-12-30）。下一步：先完成 `CS-ARCH-001` 逾期复习，再进入 LAB 002（`inspect_sizes.c` 亲自运行）、练习与核心考核。
 - **后续学习日（仅计划，尚未生成）**：Day 003《有符号整数与补码》（`CS-BIN-003`）— 见 [DAILY_SCHEDULE.md](../../../curriculum/DAILY_SCHEDULE.md) 与 [KNOWLEDGE_GRAPH.md](../../../curriculum/KNOWLEDGE_GRAPH.md)。**待 Day 002 按真实进度完成后再准备，不提前生成 Day 003～030。**
 - **间隔复习**：Day 001 的 `CS-ARCH-001` 当前无到期复习（今日 2026-12-27）；下次复习 **2026-12-30**（P1，+3 天，重点 `ERR-005`/`ERR-006`/`WK-005`，详见 [REVIEW_QUEUE.md](../../../profile/REVIEW_QUEUE.md)）。Day 002 完成并考核后，再按真实日期登记 `CS-BIN-001`/`CS-BIN-002` 的复习排程；现在不预填。
 - **知识库**：[CS-BIN-001 二进制与十六进制](../../../knowledge/computer-architecture/CS-BIN-001-binary-and-hexadecimal.md)（`L0`，未评估）｜ [CS-BIN-002 位、字节与数据表示](../../../knowledge/computer-architecture/CS-BIN-002-bits-bytes-data-representation.md)（`L0`，未评估）｜ [知识库索引](../../../knowledge/INDEX.md)
