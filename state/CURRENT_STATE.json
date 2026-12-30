@@ -8,7 +8,7 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-002-bit-pattern-correction-passed-review-pending",
+  "currentStep": "day-001-review-overdue-in-progress",
   "lastStudyDate": "2026-12-31",
   "completedDays": [
     "day-001"
@@ -16,7 +16,7 @@
   "totalStudyMinutes": 120,
   "pendingTasks": [
     "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29/12-31 继续，未计时）：位值、十进制→二进制、4 位分组、bit/byte/word 与位模式/前导零/显示宽度小检查均已订正复测通过（173=0x00AD；%X/%04X/%08X→AF/00AF/000000AF 且不改变数值或存储宽度；存储宽度由类型决定、显示宽度由格式说明符决定）；ERR-008/009/010 各 1/2 连续正确待再确认；下一步先做逾期 CS-ARCH-001 复习，随后 LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
-    "【逾期 1 天】2026-12-30 间隔复习 CS-ARCH-001（+3 天，P1，约 5 分钟）：ERR-005 第二次连续独立正确（输出全缓冲刷新条件、fflush/fsync、异常退出）；ERR-006 直接确认重新编译（检查时间戳/二进制并立即运行同一路径）与运行期观察；WK-005 证据清单/性能数量级；Q1–Q4 轻量变式",
+    "【逾期 1 天，进行中】CS-ARCH-001 间隔复习（原定 2026-12-30，P1）：Q1 部分正确——全缓冲正确但刷新条件漏“缓冲区满”、需区分正常退出/异常退出；fflush（用户态 stdio→内核，不保证落盘）与 fsync（内核→持久存储）需精确；Q2 ERR-006 重编译确认/运行期观察、Q3 WK-005 证据清单/性能数量级、Q4 机制抽查待作答；复习未完成，ERR-005 仍 REVIEW，不计连续正确",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
   ],
@@ -37,7 +37,7 @@
       "focus": "已逾期 1 天（今天 2026-12-31），优先完成。ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
     }
   ],
-  "nextAction": "今天 2026-12-31：位模式/前导零/显示宽度小检查订正复测已通过（ERR-010/WK-008 1/2）。现在先处理逾期 1 天的 CS-ARCH-001 间隔复习（P1，约 5 分钟）：Q1 ERR-005 输出全缓冲刷新条件/fflush 与 fsync/异常退出；Q2 ERR-006 修改源码后直接确认重新编译（时间戳或二进制并立即运行同一路径）与运行期观察；Q3 WK-005 故障定位证据清单与性能数量级；Q4 轻量机制抽查（bl/ret/LR、.o vs executable、dyld 失败信号等），逐题记录真实回答与提示等级，不代答；通过后更新 REVIEW_QUEUE/知识文件/MISTAKES/WEAKNESSES/CURRENT_STATE/SESSION_LOG（ERR-005 若第二次连续独立正确可转 RESOLVED，ERR-006 直接确认后转 RESOLVED；WK-004/005 视回答更新），随后继续 Day 002：LAB 002（code/learner 亲自执行 inspect_sizes.c，先预测再运行并记录真实输出）、EXERCISES 与核心考核 C1～C4；另安排独立复测确认 ERR-008/WK-006、ERR-009/WK-007 与 ERR-010/WK-008。只记录真实回答与输出，不代答、不预填。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "今天 2026-12-31：先完成逾期 1 天的 CS-ARCH-001 间隔复习（进行中）——学习者 Q1 部分正确：请其补充刷新条件（缓冲区满、fflush、正常退出；异常终止不保证）并精确 fflush 与 fsync 的层次区别；然后请其回答 Q2（如何直接确认重新编译并运行同一路径、如何在 sleep 期间观察、结果不符预期如何处理）、Q3（故障定位证据清单至少 4 项及各自区分什么；逐字节 I/O 与一次整数乘法/单次系统调用的数量级）、Q4（bl/ret/LR；.o vs executable；运行期 dyld 失败报告与通常信号）。只记录真实回答与提示等级，不代答；完整复习后再据实更新 REVIEW_QUEUE/知识文件/MISTAKES/WEAKNESSES/CURRENT_STATE/SESSION_LOG。随后继续 Day 002：LAB 002（code/learner 亲自执行 inspect_sizes.c，先预测再运行并记录真实输出）、EXERCISES 与核心考核 C1～C4；安排第二次独立复测确认 ERR-008/WK-006、ERR-009/WK-007 与 ERR-010/WK-008。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
@@ -46,5 +46,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-31T00:26:52+08:00"
+  "lastUpdatedAt": "2026-12-31T00:32:52+08:00"
 }
