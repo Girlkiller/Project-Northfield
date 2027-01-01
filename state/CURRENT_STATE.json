@@ -8,14 +8,14 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-001-review-completed-lab-002-pending",
+  "currentStep": "day-002-lab-002-predictions-recorded-awaiting-run",
   "lastStudyDate": "2027-01-01",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
-    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29/12-31/2027-01-01 继续，未计时）：位值、十进制→二进制、4 位分组、bit/byte/word 与位模式/前导零/显示宽度小检查均已订正复测通过（173=0x00AD；%X/%04X/%08X→AF/00AF/000000AF 且不改变数值或存储宽度；存储宽度由类型决定、显示宽度由格式说明符决定）；ERR-008/009/010 各 1/2 连续正确待再确认；CS-ARCH-001 逾期间隔复习已补正后完成（非独立通过，见下），下一步 LAB 002（code/learner 亲自执行 inspect_sizes.c，先预测再运行并记录真实输出）、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
+    "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29/12-31/2027-01-01 继续，未计时）：位值、十进制→二进制、4 位分组、bit/byte/word 与位模式/前导零/显示宽度小检查均已订正复测通过（173=0x00AD；%X/%04X/%08X→AF/00AF/000000AF 且不改变数值或存储宽度；存储宽度由类型决定、显示宽度由格式说明符决定）；ERR-008/009/010 各 1/2 连续正确待再确认；CS-ARCH-001 逾期间隔复习已补正后完成（非独立通过，见下），2027-01-01 已记录 LAB 002 运行前预测（见 NOTES A1；预测中单位/十六进制权重/标准边界待实测对照），下一步由学习者在 code/learner 亲自复制、编译、运行 inspect_sizes.c 并记录真实输出，再完成 LAB 后续步骤、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
     "【已完成（补正后，非独立通过）】CS-ARCH-001 逾期间隔复习（原定 2026-12-30，2027-01-01 完成，逾期 2 天，未精确计时）：Q1 初答部分正确，补答通过（刷新条件：缓冲区满、fflush(stdout)、正常退出；异常退出不保证，缓冲区数据可能丢失且不一定触发 write；fflush 提交内核、fsync 强制磁盘持久化）；Q2.1 重编后查二进制时间戳并运行同一路径、Q2.2 运行期观察基本正确；Q2.3 补答通过（核对编译成功/最新二进制/另一终端运行观察/排除法对照实验）；Q3.1 最后补答（stdout 缓冲模式区分缓冲类型/终端 vs 文件管道/是否刷新；运行快照确认或排除输出延迟 vs 根本没输出；系统日志提供异常信号区分异常中断 vs 普通错误退出），第 2、3 项正确、第 1 项方向正确但需精确且退出状态一项由导师示例引导；Q3.2 补正通过（简单整数乘法 ~ns、单次系统调用约数百 ns～数微秒（10^2～10^3 ns，约 2–3 个数量级）、逐字节 I/O vs 缓冲/批量差约 2～3 个数量级或更多、优化优先减少系统调用/跨层调用、批量化与缓冲、减少复制并测量验证）；Q4 基本正确（bl 应说保存后一条指令地址到 LR、ret 置 PC 为 LR；.o object 不可运行 vs executable 可运行；dyld 报 Symbol not found/Library not loaded、通常 SIGABRT，SIGBRT 拼写需改）。整轮多项经反馈/示例补正，不计独立通过；维持 L2，整体连续正确归 0、遗忘/错误次数 2；ERR-005/ERR-006 仍 REVIEW（各 1/2 独立正确），WK-004/WK-005 仍 IN_REVIEW；下次短间隔独立复测 2027-01-02（+1 天，P1）",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
@@ -46,5 +46,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2027-01-01T13:51:05+08:00"
+  "lastUpdatedAt": "2027-01-01T21:18:21+08:00"
 }
