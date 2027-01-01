@@ -1,6 +1,6 @@
 # 考核体系（ASSESSMENTS）
 
-> 最近更新：2026-12-27（`CS-ARCH-001` 短间隔复测完成）｜ 已进行考核：**1 个学习日（Day 001）** ｜ 已通过考核：**1 个学习日（Day 001，经补强与变式/短复测）** ｜ 已完成学习日：1
+> 最近更新：2027-01-01（`CS-ARCH-001` 逾期间隔复习补正后完成，非独立通过；Day 002 学习进行中）｜ 已进行考核：**1 个学习日（Day 001）** ｜ 已通过考核：**1 个学习日（Day 001，经补强与变式/短复测）** ｜ 已完成学习日：1
 >
 > 考核的目标是收集**真实能力证据**并指导下一步学习，不是用分数制造压力。等级标准见 [AGENTS.md](../AGENTS.md) 第 4 节，考核日程见 [DAILY_SCHEDULE.md](../curriculum/DAILY_SCHEDULE.md) 与 [MILESTONES.md](../curriculum/MILESTONES.md)。
 
@@ -44,6 +44,6 @@
 ## 5. 当前状态
 
 - 初始诊断已完成 Day 001 D1～D3（不计分，用于调整教学），记录在 [Day 001 ASSESSMENT.md](../daily/month-01/day-001/ASSESSMENT.md) 与 [CS-ARCH-001 知识文件](../knowledge/computer-architecture/CS-ARCH-001-computer-system-overview.md)；其他领域仍为 `L0（未评估）`。
-- Day 001 考核页已按真实回答与实验证据填写并完成评估：C1/C2/C3 经补强与变式/短复测通过，C4 形成性完成；`CS-ARCH-001` 判定 **L2**（首次巩固期，2026-12-21）；首次间隔复习原排程 2026-12-22，实际 2026-12-23～26 完成（Q1–Q3 独立正确，Q4 缓冲/刷新反复，Q5 首答误判后短复测正确）；2026-12-27 短间隔复测完成（Q1/Q3/Q4 独立正确，Q2 验证流程部分精确；整体通过但 `ERR-006` 仍需直接确认）；维持 L2，不升 L3；下次复习 **2026-12-30**（+3 天，P1；见 [Day 001 ASSESSMENT](../daily/month-01/day-001/ASSESSMENT.md) 第 7、8 节与 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）。
-- Day 001 薄弱点/错题已登记：[WEAKNESSES.md](../profile/WEAKNESSES.md)（累计 WK-001～WK-005；WK-001～003 `RESOLVED`，WK-004/005 `IN_REVIEW`）、[MISTAKES.md](../profile/MISTAKES.md)（累计 ERR-001～ERR-007；ERR-001/002/003/004/007 `RESOLVED`，ERR-005/006 `REVIEW`）；任何后续考核结论以实际证据为准，并同步到 [SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)、[PROGRESS.md](../profile/PROGRESS.md)、上述档案与复习队列。
-- Day 002～Day 030 尚未考核；周/月/阶段考核未进行；计划中的考试目录不预建空占位。
+- Day 001 考核页已按真实回答与实验证据填写并完成评估：C1/C2/C3 经补强与变式/短复测通过，C4 形成性完成；`CS-ARCH-001` 判定 **L2**（首次巩固期，2026-12-21）；首次间隔复习原排程 2026-12-22，实际 2026-12-23～26 完成（Q1–Q3 独立正确，Q4 缓冲/刷新反复，Q5 首答误判后短复测正确）；2026-12-27 短间隔复测完成（Q1/Q3/Q4 独立正确，Q2 验证流程部分精确；整体通过但 `ERR-006` 仍需直接确认）；2027-01-01 原定 2026-12-30 的逾期间隔复习补正后完成，但**非独立通过**（Q1/Q2.3/Q3.1/Q3.2 经反馈/示例补正，Q4 基本正确；连续正确 0、遗忘/错误 2）；维持 L2，不升 L3；下次短间隔独立复测 **2027-01-02**（+1 天，P1；见 [Day 001 ASSESSMENT](../daily/month-01/day-001/ASSESSMENT.md) 第 7、8、9 节与 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）。
+- Day 001 薄弱点/错题已登记：[WEAKNESSES.md](../profile/WEAKNESSES.md)（累计 WK-001～WK-008；WK-001～003 `RESOLVED`，WK-004/005/006/007/008 `IN_REVIEW`）、[MISTAKES.md](../profile/MISTAKES.md)（累计 ERR-001～ERR-010；ERR-001/002/003/004/007 `RESOLVED`，ERR-005/006/008/009/010 `REVIEW`）；任何后续考核结论以实际证据为准，并同步到 [SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)、[PROGRESS.md](../profile/PROGRESS.md)、上述档案与复习队列。
+- Day 002 学习进行中（`IN_PROGRESS`）：诊断 D1～D3 与小检查已记录并完成订正复测；尚无 LAB 输出、核心 C1～C4 与掌握等级证据，`CS-BIN-001`/`CS-BIN-002` 仍为 `L0`。Day 003～Day 030 尚未考核；周/月/阶段考核未进行；计划中的考试目录不预建空占位。
