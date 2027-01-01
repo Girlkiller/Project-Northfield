@@ -8,21 +8,21 @@
   "currentTopic": "二进制、十六进制与数据表示",
   "currentStatus": "IN_PROGRESS",
   "currentSession": "S-006",
-  "currentStep": "day-001-review-overdue-in-progress",
-  "lastStudyDate": "2026-12-31",
+  "currentStep": "day-001-review-q2q4-evaluated-awaiting-corrections",
+  "lastStudyDate": "2027-01-01",
   "completedDays": [
     "day-001"
   ],
   "totalStudyMinutes": 120,
   "pendingTasks": [
     "Day 002《二进制、十六进制与数据表示》（CS-BIN-001、CS-BIN-002）进行中（2026-12-28 开始，2026-12-29/12-31 继续，未计时）：位值、十进制→二进制、4 位分组、bit/byte/word 与位模式/前导零/显示宽度小检查均已订正复测通过（173=0x00AD；%X/%04X/%08X→AF/00AF/000000AF 且不改变数值或存储宽度；存储宽度由类型决定、显示宽度由格式说明符决定）；ERR-008/009/010 各 1/2 连续正确待再确认；下一步先做逾期 CS-ARCH-001 复习，随后 LAB 002、EXERCISES 与核心考核 C1～C4；未通过前不得标记 COMPLETED；totalStudyMinutes 仍为保守下限 120",
-    "【逾期 1 天，进行中】CS-ARCH-001 间隔复习（原定 2026-12-30，P1）：Q1 部分正确——全缓冲正确但刷新条件漏“缓冲区满”、需区分正常退出/异常退出；fflush（用户态 stdio→内核，不保证落盘）与 fsync（内核→持久存储）需精确；Q2 ERR-006 重编译确认/运行期观察、Q3 WK-005 证据清单/性能数量级、Q4 机制抽查待作答；复习未完成，ERR-005 仍 REVIEW，不计连续正确",
+    "【逾期 2 天，进行中】CS-ARCH-001 间隔复习（原定 2026-12-30，P1；12-31 开始，2027-01-01 继续）：Q1 部分正确——全缓冲、无 fflush 时文件为空/fflush 后出现、SIGKILL 丢未刷新数据正确；刷新条件漏“缓冲区满”、退出需限定正常退出、fflush（用户态 stdio→内核，不保证落盘）与 fsync（内核→持久存储）层次需精确。Q2：Q2.1 重编后查二进制时间戳并运行同一路径、Q2.2 sleep 期间 ls/cat 观察基本正确；Q2.3 仅旧二进制/窗口太短，待补系统核对与对照实验。Q3：Q3.1 证据清单仅现象与崩溃日志两项，远不足 4 项；Q3.2 “几十个数量级”错误（简单整数乘法约 ns，单次系统调用约 10^2～10^3 ns，逐字节 I/O 循环比缓冲/批量 I/O 慢多个数量级而非几十个）；优化应减少系统调用/跨层调用、批量化缓冲、减少复制并测量。Q4 基本正确（bl 把后一条指令地址存 LR、ret 置 PC 为 LR；.o 为 object 不可运行 vs executable 可运行；dyld 报 Symbol not found/Library not loaded、通常 SIGABRT，拼写 SIGBRT 需改）。复习未完成，ERR-005/ERR-006 仍 REVIEW，不计连续正确；待补答 Q1 精确化、Q2.3、Q3",
     "Day 003《有符号整数与补码》及 Day 004～030 尚未准备；仅计划，待 Day 002 按真实进度完成后再逐日准备，不提前批量生成",
     "可选未执行（非阻塞）：Day 001 LAB 步骤 6 预处理 -E；Day 001 EXERCISES E1-8 与选做 E1-9～E1-11"
   ],
   "weakKnowledgePoints": [
-    "WK-004 CS-ARCH-001 故障/性能分层与输出缓冲刷新、验证流程（IN_REVIEW；ERR-005 REVIEW 1/2 连续正确、ERR-006 REVIEW；2026-12-30 再验证）",
-    "WK-005 CS-ARCH-001 故障证据清单与性能数量级等非关键细节（IN_REVIEW；ERR-007 已 RESOLVED；后续课程与复习继续观察）",
+    "WK-004 CS-ARCH-001 故障/性能分层与输出缓冲刷新、验证流程（IN_REVIEW；ERR-005 REVIEW 1/2 连续正确、ERR-006 REVIEW；2026-12-31～2027-01-01 逾期复习 Q1 部分正确、Q2.1/Q2.2 正确、Q2.3 待补；待补正后再验证）",
+    "WK-005 CS-ARCH-001 故障证据清单与性能数量级等非关键细节（IN_REVIEW；ERR-007 已 RESOLVED；2027-01-01 逾期复习 Q3.1 证据清单严重不足、Q3.2 性能数量级错误，待补正；后续课程与复习继续观察）",
     "WK-006 CS-BIN-001 位置记数制/十六进制位值与权重（IN_REVIEW；ERR-008 于 2026-12-29 第一次独立变式复测正确，1/2 连续正确；待再次独立复测确认）",
     "WK-007 CS-BIN-002 位/字节/字长、无符号范围与 CHAR_BIT（IN_REVIEW；ERR-009 于 2026-12-29 第一次独立复测正确，1/2 连续正确；待再次独立复测确认）",
     "WK-008 CS-BIN-002 位模式/前导零/显示宽度与解释（IN_REVIEW；ERR-010 于 2026-12-31 第一次独立复测正确，1/2 连续正确；待再次独立复测确认）"
@@ -34,10 +34,10 @@
       "dueDate": "2026-12-30",
       "priority": "P1",
       "status": "OVERDUE",
-      "focus": "已逾期 1 天（今天 2026-12-31），优先完成。ERR-005 第二次连续独立正确：文件/管道全缓冲刷新条件（缓冲区满、fflush、正常退出）、异常退出不保证 stdio 清理、fflush 与 fsync 区别；ERR-006：修改源码后直接确认重新编译（时间戳/二进制并立即运行同一路径）与运行期观察证据；WK-005：故障定位证据清单与性能数量级；Q1–Q4 轻量变式"
+      "focus": "已逾期 2 天（今天 2027-01-01），优先完成。Q1 待补正：刷新条件（缓冲区满、fflush、正常退出；异常终止不保证 stdio 清理）与 fflush（用户态→内核，不保证落盘）/fsync（内核→持久存储）精确区别；Q2.3 待补：结果不符预期时系统核对编译/路径/观察方式/缓冲并设计对照；Q3 待补正：至少 4 项故障证据及各自区分什么，性能数量级（算术 ns、系统调用约 10^2～10^3 ns、逐字节 I/O 比批量慢多个数量级非几十个，减少调用/批量化/减少复制并测量）；Q4 基本正确，仅 SIGBRT→SIGABRT 拼写"
     }
   ],
-  "nextAction": "今天 2026-12-31：先完成逾期 1 天的 CS-ARCH-001 间隔复习（进行中）——学习者 Q1 部分正确：请其补充刷新条件（缓冲区满、fflush、正常退出；异常终止不保证）并精确 fflush 与 fsync 的层次区别；然后请其回答 Q2（如何直接确认重新编译并运行同一路径、如何在 sleep 期间观察、结果不符预期如何处理）、Q3（故障定位证据清单至少 4 项及各自区分什么；逐字节 I/O 与一次整数乘法/单次系统调用的数量级）、Q4（bl/ret/LR；.o vs executable；运行期 dyld 失败报告与通常信号）。只记录真实回答与提示等级，不代答；完整复习后再据实更新 REVIEW_QUEUE/知识文件/MISTAKES/WEAKNESSES/CURRENT_STATE/SESSION_LOG。随后继续 Day 002：LAB 002（code/learner 亲自执行 inspect_sizes.c，先预测再运行并记录真实输出）、EXERCISES 与核心考核 C1～C4；安排第二次独立复测确认 ERR-008/WK-006、ERR-009/WK-007 与 ERR-010/WK-008。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
+  "nextAction": "今天 2027-01-01：CS-ARCH-001 逾期复习进行中（逾期 2 天）。已回复 Q2–Q4 反馈：Q4 基本正确（SIGBRT→SIGABRT），Q2.1/Q2.2 基本正确、Q2.3 部分，Q3 证据清单不足且数量级错误，Q1 仍需补精确化。等待学习者补答：(1) Q1.1 完整刷新条件（缓冲区满、fflush、正常退出，异常终止不保证）与 Q1.4 fflush/fsync 层次区别；(2) Q2.3 结果不符预期时的系统核对与对照实验（编译成功/运行路径/观察时机与方式/缓冲模式，不凭单次下结论）；(3) Q3.1 至少 4 项故障证据及各自区分什么（退出状态/信号、stdout 目标/缓冲模式与运行期文件快照、调试器/ASan/回溯、系统调用跟踪或日志等）；(4) 重写 Q3.2 性能数量级与优化优先项（减少系统调用/跨层调用、批量化缓冲、减少复制、测量验证）。只记录真实回答与提示等级，不代答；补正通过后再完成复习判定并更新 REVIEW_QUEUE/知识文件/MISTAKES（ERR-005/006）/WEAKNESSES（WK-004/005）/CURRENT_STATE/SESSION_LOG。随后继续 Day 002：LAB 002（code/learner 亲自执行 inspect_sizes.c，先预测再运行并记录真实输出）、EXERCISES 与核心考核 C1～C4；安排第二次独立复测确认 ERR-008/WK-006、ERR-009/WK-007 与 ERR-010/WK-008。不得重做或覆盖已归档的 Day 001 记录，不提前生成 Day 003～030。",
   "blockers": [],
   "currentDayProgress": {
     "coursePrepared": true,
@@ -46,5 +46,5 @@
     "learnerCompleted": false,
     "assessmentPassed": false
   },
-  "lastUpdatedAt": "2026-12-31T00:32:52+08:00"
+  "lastUpdatedAt": "2027-01-01T10:11:16+08:00"
 }

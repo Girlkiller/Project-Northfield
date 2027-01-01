@@ -6,7 +6,7 @@ domain: computer-architecture
 subdomain: ARCH
 status: review
 mastery: L2
-masteryEvidence: "Day 001 2026-12-21 判定 L2；首次间隔复习 2026-12-23～26；2026-12-27 短间隔复测：Q1 缓冲/刷新、Q3 对象文件/链接与 dyld、Q4 机制抽查独立正确，Q2 验证流程部分精确；ERR-002/ERR-007 转 RESOLVED；维持 L2（首次巩固期），2026-12-30 下次复习"
+masteryEvidence: "Day 001 2026-12-21 判定 L2；首次间隔复习 2026-12-23～26；2026-12-27 短间隔复测：Q1 缓冲/刷新、Q3 对象文件/链接与 dyld、Q4 机制抽查独立正确，Q2 验证流程部分精确；ERR-002/ERR-007 转 RESOLVED；维持 L2（首次巩固期），2026-12-30 下次复习；2026-12-31～2027-01-01 逾期间隔复习进行中（Q1 部分正确、Q2/Q4 基本正确、Q3 证据清单与性能数量级需补正），尚未完成判定"
 introducedOn: 2026-12-16
 lastReviewed: 2026-12-27
 nextReview: 2026-12-30
@@ -15,7 +15,7 @@ nextReview: 2026-12-30
 # CS-ARCH-001 · 计算机系统全景（Computer System Panorama）
 
 > 首次课程：[Day 001](../../daily/month-01/day-001/README.md)（2026-12-21 完成归档，`COMPLETED`）
-> 掌握等级：**L2（理解原理；经补强与复测达成，首次巩固期）** ｜ 最近复习：**2026-12-27**（短间隔复测） ｜ 下次复习：**2026-12-30**（P1，+3 天巩固） ｜ 评估证据：Day 001 ASSESSMENT/LAB/NOTES（2026-12-16～21）、首次间隔复习（2026-12-23～26）与短间隔复测记录（[ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 7、8 节、SESSION_LOG S-002/S-003）
+> 掌握等级：**L2（理解原理；经补强与复测达成，首次巩固期）** ｜ 最近完成复习：**2026-12-27**（短间隔复测） ｜ 下次复习：**2026-12-30**（P1，+3 天巩固；2026-12-31～2027-01-01 逾期间隔复习进行中，尚未完成判定） ｜ 评估证据：Day 001 ASSESSMENT/LAB/NOTES（2026-12-16～21）、首次间隔复习（2026-12-23～26）与短间隔复测记录（[ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 7、8 节、SESSION_LOG S-002/S-003）；逾期复习作答见 ASSESSMENT 第 9 节
 
 ## 1. 身份与前置
 
@@ -115,6 +115,7 @@ flowchart TD
 | 2026-12-16～2026-12-21 | Day 001 首次学习：核心讲解 + 诊断 D1～D3；LAB 001 步骤 1～5 与 Q1～Q5；核心题 C1～C4 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md)、[LAB.md](../../daily/month-01/day-001/LAB.md) 第 7 节、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A1/A3/A4/A5 | 学习者本人执行 LAB 与独立作答；C1/C2/C3 首次出现关键误区（call/return、`dyld` 时机、CPython/bytecode、故障层次），经 Level 3 原理补强后变式/短复测无提示正确；C4 独立提出真实疑问；未给 Level 6 完整答案 | **L2（理解原理；经补强与复测达成，首次巩固期；置信度中）** | 2026-12-22（首次 +1 天，P1） |
 | 2026-12-23～2026-12-26 | 首次间隔复习（原排程 2026-12-22，实际跨两日）：Q1 `bl`/`ret`/LR；Q2 链接器 vs `dyld`；Q3 CPython/bytecode/JIT/AOT；Q4 故障/性能分层与 `buf.c` 缓冲/`fflush` 实验；Q5 未定义符号后果 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 7 节、[SESSION_LOG.md](../../state/SESSION_LOG.md) S-002、[REVIEW_QUEUE.md](../../profile/REVIEW_QUEUE.md)、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A6 | Q1–Q3 无提示独立正确；Q4 输出延迟初答错误、`fflush` 预测错误，经运行期实测纠正，仍漏全缓冲刷新条件；Q5 首答误判为非法内存访问/`SIGSEGV`，纠正后 30 秒短复测无提示正确；未升 L3 | **维持 L2（首次巩固期；Q1–Q3 巩固，WK-004/ERR-005 与 WK-005/ERR-007 需短间隔复测；置信度中偏低）** | 2026-12-27（因出现反复错误缩短至 +1 天，P1） |
 | 2026-12-27 | 短间隔复测（约 5 分钟计划，未精确计时）：Q1 输出缓冲/刷新、`fflush`/`fsync`、`SIGKILL` 异常退出；Q2 实验验证流程（重编译确认与运行期观察）；Q3 `.o` vs executable、链接期未解析符号、运行期 `dyld` 失败/`SIGABRT`；Q4 Q1–Q3 轻量抽查（`bl`/`ret`/LR、bytecode/解释器、`dyld` 绑定） | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 8 节、[SESSION_LOG.md](../../state/SESSION_LOG.md) S-003、[REVIEW_QUEUE.md](../../profile/REVIEW_QUEUE.md)、[NOTES.md](../../daily/month-01/day-001/NOTES.md) A6 | Q1/Q3/Q4 无提示独立正确；Q2 观察时机与“不直接下结论”正确，但确认重编译偏向用 `nm`/`otool` 查符号/指令，未直接说明检查时间戳并立即运行同一路径；`ERR-002`/`ERR-007` 与先前复测构成两次独立正确转 `RESOLVED`；`ERR-005` 转 `REVIEW`（1/2 连续独立正确）；`ERR-006` 仍 `REVIEW`；`WK-004`/`WK-005` 仍 `IN_REVIEW` | **维持 L2（首次巩固期；置信度中；连续正确 1；ERR-005/ERR-006/WK-005 继续验证）** | 2026-12-30（+3 天，P1） |
+| 2026-12-31～2027-01-01 | 逾期间隔复习（进行中，原定 2026-12-30，逾期 1～2 天，未精确计时）：Q1 输出缓冲/刷新与 `fflush`/`fsync`；Q2 重编译确认与观察时机；Q3 故障证据清单与性能数量级；Q4 机制抽查 | [ASSESSMENT.md](../../daily/month-01/day-001/ASSESSMENT.md) 第 9 节、[SESSION_LOG.md](../../state/SESSION_LOG.md) S-006、[REVIEW_QUEUE.md](../../profile/REVIEW_QUEUE.md) | Q1 部分正确（全缓冲正确，漏“缓冲区满”、需限定正常退出，`fflush`/`fsync` 层次需精确）；Q2.1 查二进制时间戳并运行同一路径、Q2.2 `sleep` 期间 `ls`/`cat` 观察基本正确，Q2.3 部分；Q3.1 证据清单不足、Q3.2 “几十个数量级”错误；Q4 基本正确（`bl`/`ret`/LR、`.o` vs executable、`dyld` 失败/`SIGABRT`，拼写 `SIGBRT` 需改）；复习未完成，不计连续正确 | **未完成，暂维持 L2；待 Q1 精确化、Q2.3 与 Q3 补正后再判定** | 待完成后更新 |
 
 **证据摘要与边界**
 
