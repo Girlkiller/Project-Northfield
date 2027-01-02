@@ -198,18 +198,47 @@ clang -std=c17 -Wall -Wextra -Wpedantic inspect_sizes.c -o inspect_sizes
 
 > 以下由学习者本人执行并记录真实命令与输出；导师可按学习者提供的原文转录并标注，**不得预填或抄入第 5/6 节**。当前：**待学习者运行**。
 
-- 实际执行日期与起止时间（未精确计时可写“未计时”）：
+- 实际执行日期与起止时间（未精确计时可写“未计时”）：2027-01-02（未精确计时）
 - 实际环境命令与输出（`uname -m`、`clang --version`、`printf` 等）：
 
   ```text
-  （待填写）
+  （待学习者补充：尚未粘贴）
   ```
 
 - 步骤 1 实际命令与完整输出：
 
   ```text
-  （待填写）
+  CHAR_BIT = 8 bit(s) per byte (this implementation)
+
+  [sizeof: bytes]
+  sizeof(char)      = 1
+  sizeof(short)     = 2
+  sizeof(int)       = 4
+  sizeof(long)      = 8
+  sizeof(long long) = 8
+  sizeof(void *)    = 8
+  sizeof(size_t)    = 8
+
+  [fixed-width unsigned types]
+  sizeof(uint8_t)   = 1
+  sizeof(uint16_t)  = 2
+  sizeof(uint32_t)  = 4
+  sizeof(uint64_t)  = 8
+
+  [decimal / hex / fixed-width display]
+  uint8_t  0x41  decimal= 65  char='A'
+  uint8_t  0xFF  decimal=255
+  uint16_t 0x1234  decimal=4660
+  uint32_t 0xDEADBEEF  decimal=3735928559
+  uint64_t 0x0123456789ABCDEF  decimal=81985529216486895
+
+  [width and leading zeros]
+  uint16_t without width         = 0xAF
+  uint16_t with %04X width      = 0x00AF
+  uint32_t value in %08X width  = 0x000000AF
   ```
+
+  > 记录说明：以上为学习者 2027-01-02 在 `code/learner/` 亲自运行后粘贴的完整程序输出原文；命令回显、`uname -m`/`clang --version` 与 `exit status` 尚未粘贴，待补录。此记录不是从第 5/6 节预检抄录。
 
 - 步骤 1 与预测的对比（哪些符合、哪些不符合）：
 - 步骤 2 修改内容、实际命令与真实输出（含你选择的数值）：

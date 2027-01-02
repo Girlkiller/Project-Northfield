@@ -71,18 +71,47 @@
 
 ### A3. 实验原始观察与命令（原样记录，不改写为“理想结果”）
 
-- 实际执行日期/开始与结束时间（未精确计时可写“未计时”）：
+- 实际执行日期/开始与结束时间（未精确计时可写“未计时”）：2027-01-02（未精确计时）
 - 实际环境（`uname -m`、`clang --version` 等真实输出）：
 
   ```text
-  （待填写）
+  （待学习者补充：尚未粘贴 uname/clang 版本与 exit status）
   ```
 
 - 步骤 1 实际命令与完整输出：
 
   ```text
-  （待填写）
+  CHAR_BIT = 8 bit(s) per byte (this implementation)
+
+  [sizeof: bytes]
+  sizeof(char)      = 1
+  sizeof(short)     = 2
+  sizeof(int)       = 4
+  sizeof(long)      = 8
+  sizeof(long long) = 8
+  sizeof(void *)    = 8
+  sizeof(size_t)    = 8
+
+  [fixed-width unsigned types]
+  sizeof(uint8_t)   = 1
+  sizeof(uint16_t)  = 2
+  sizeof(uint32_t)  = 4
+  sizeof(uint64_t)  = 8
+
+  [decimal / hex / fixed-width display]
+  uint8_t  0x41  decimal= 65  char='A'
+  uint8_t  0xFF  decimal=255
+  uint16_t 0x1234  decimal=4660
+  uint32_t 0xDEADBEEF  decimal=3735928559
+  uint64_t 0x0123456789ABCDEF  decimal=81985529216486895
+
+  [width and leading zeros]
+  uint16_t without width         = 0xAF
+  uint16_t with %04X width      = 0x00AF
+  uint32_t value in %08X width  = 0x000000AF
   ```
+
+  > 备注：以上为学习者 2027-01-02 粘贴的真实运行输出原文；命令回显、环境命令输出与 `exit status` 尚未粘贴，待补录。未把第 5/6 节预检内容当作学习者结果。
 
 - 步骤 2 我修改的内容、实际命令与真实输出：
 

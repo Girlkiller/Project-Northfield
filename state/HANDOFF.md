@@ -13,7 +13,7 @@
 | 当前主题 / 知识点 | 二进制、十六进制与数据表示 / `CS-BIN-001 二进制与十六进制`、`CS-BIN-002 位、字节与数据表示`（两知识文件均 `status: prepared`、`mastery: L0`、`masteryEvidence: none`） |
 | 最近完成学习日 | `day-001` — [Day 001 README](../daily/month-01/day-001/README.md)（`COMPLETED`，2026-12-21 归档；`CS-ARCH-001` **L2** 首次巩固期） |
 | 当前状态 | `IN_PROGRESS`（Day 002 于 2026-12-28 开始、2026-12-29/12-31 与 2027-01-01 继续；`completedDays=["day-001"]`；`totalStudyMinutes=120` 为 Day 001 自报“两个多小时”的保守下限，Day 002 实际学习耗时未精确计时、暂不增加；`CS-BIN-001/002` 仍未评估 L0；ERR-008/009/010 已登记跟踪） |
-| 当前会话 / 步骤 | `S-006`；`currentStep=day-002-lab-002-predictions-recorded-awaiting-run`；`lastStudyDate=2027-01-01` |
+| 当前会话 / 步骤 | `S-006`；`currentStep=day-002-lab-step1-output-recorded-review-due`；`lastStudyDate=2027-01-02` |
 | 当前日进度 | `coursePrepared=true`；`learnerStarted=true`；`labExecuted=false`；`learnerCompleted=false`；`assessmentPassed=false` |
 | 复习队列 | `CS-ARCH-001` 状态 `待复习`、L2、最近完成复习 2027-01-01、下次 **2027-01-02**（+1 天短间隔，P1）、连续正确 0、遗忘/错误次数 2（见 [REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)）；今日 2027-01-01 无逾期；本轮补正后完成但非独立通过，`ERR-005`/`ERR-006` 仍 `REVIEW`，`WK-004`/`WK-005` 仍 `IN_REVIEW` |
 | 下一学习日 | Day 003《有符号整数与补码》（`CS-BIN-003`）**仅计划，尚未生成**；待 Day 002 按真实进度完成后再准备 |
@@ -63,7 +63,7 @@
 - [Day 001 README](../daily/month-01/day-001/README.md)、[ASSESSMENT](../daily/month-01/day-001/ASSESSMENT.md)、[LAB](../daily/month-01/day-001/LAB.md)、[NOTES](../daily/month-01/day-001/NOTES.md)、[SUMMARY](../daily/month-01/day-001/SUMMARY.md)：已完成档案，不覆盖。
 - [profile/SKILL_MATRIX.md](../profile/SKILL_MATRIX.md)：计算机组成与数字逻辑维持 **L2**（2026-12-27 复测后置信度中）；编译原理与编程语言 **L1**；其余 `L0（未评估）`。Day 002 尚未评估，不提前更新等级。
 - [profile/REVIEW_QUEUE.md](../profile/REVIEW_QUEUE.md)：`CS-ARCH-001` 原定 **2026-12-30** 的逾期间隔复习已于 **2027-01-01 补正后完成（非独立通过）**；下次 **2027-01-02（+1 天，P1）** 独立复测；连续正确 0、遗忘/错误 2；尚未为 `CS-BIN-001/002` 登记复习（待学习/考核后按真实日期添加）。
-- [state/CURRENT_STATE.json](CURRENT_STATE.json)：当前 `day-002` / `IN_PROGRESS` / `S-006` / `lastStudyDate=2027-01-01` / `totalStudyMinutes=120`（保守下限）/ `completedDays=["day-001"]` / `currentStep=day-002-lab-002-predictions-recorded-awaiting-run` / `currentDayProgress` 为 `coursePrepared=true, learnerStarted=true`，其余 false；`nextReviewItems` 为 2027-01-02（PENDING，P1）。
+- [state/CURRENT_STATE.json](CURRENT_STATE.json)：当前 `day-002` / `IN_PROGRESS` / `S-006` / `lastStudyDate=2027-01-02` / `totalStudyMinutes=120`（保守下限）/ `completedDays=["day-001"]` / `currentStep=day-002-lab-step1-output-recorded-review-due` / `currentDayProgress` 为 `coursePrepared=true, learnerStarted=true`，其余 false；`nextReviewItems` 为 2027-01-02（PENDING，P1）。
 - [state/SESSION_LOG.md](SESSION_LOG.md)：S-004 记录 Day 002 课程准备；S-005 记录 2026-12-28 诊断作答与纠正；S-006 记录 2026-12-29/12-31 与 2027-01-01 学习、复测及逾期间隔复习（已补正后完成，非独立通过）。
 - `code/learner/buf.c`（Day 001 复习实验源文件）保留入库；Day 001 构建/运行产物由 `.gitignore` 忽略；Day 002 的 `inspect_sizes`、`hex_table`、`debug_fmt` 等学习者编译产物将按 `.gitignore` 忽略，不提交 Git。
 
@@ -113,7 +113,7 @@
 | --- | --- |
 | [AGENTS.md](../AGENTS.md) | 执行规范、提示分级、证据与 Git 规则 |
 | [MASTER_PROMPT.md](../MASTER_PROMPT.md) | 完整主控规范（规则冲突时的最高依据） |
-| [state/CURRENT_STATE.json](CURRENT_STATE.json) | 运行时权威状态（`day-002`、`IN_PROGRESS`、`S-006`、`lastStudyDate=2027-01-01`、`currentStep=day-002-lab-002-predictions-recorded-awaiting-run`、`completedDays=["day-001"]`、总时长下限 120、`nextReviewItems` 2027-01-02 PENDING） |
+| [state/CURRENT_STATE.json](CURRENT_STATE.json) | 运行时权威状态（`day-002`、`IN_PROGRESS`、`S-006`、`lastStudyDate=2027-01-01`、`currentStep=day-002-lab-step1-output-recorded-review-due`、`completedDays=["day-001"]`、总时长下限 120、`nextReviewItems` 2027-01-02 PENDING） |
 | [state/HANDOFF.md](HANDOFF.md) | 本交接入口 |
 | [state/SESSION_LOG.md](SESSION_LOG.md) | 会话日志（S-000 初始化；S-001 Day 001；S-002 首次间隔复习；S-003 短间隔复测；S-004 Day 002 准备；S-005 Day 002 诊断/交互；S-006 Day 002 学习与 2027-01-01 复习收尾，进行中） |
 | [daily/INDEX.md](../daily/INDEX.md) | 每日课程索引（Day 001 `COMPLETED`；Day 002 `IN_PROGRESS`；Day 003～030 `PLANNED`） |
